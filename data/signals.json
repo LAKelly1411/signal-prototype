@@ -1,300 +1,5 @@
 [
   {
-    "id": "5943318ad4ccbfffda7414a3a6f0ef3204f7614900e6c7a6d4fea828c6bf15af",
-    "source": "gazette",
-    "source_id": "5182466",
-    "source_url": "https://www.thegazette.co.uk/notice/5182466",
-    "title": "CLARMANS HOLDINGS LIMITED",
-    "raw_summary": "Petitions to Wind Up (Companies): … A Petition to wind up the above-named Company, Registration Number 04310225, of Woodgate House, 2-8 Games Road, Barnet, England, EN4 9HN …",
-    "published_at": "2026-07-31T00:28:05+00:00",
-    "ingested_at": "2026-07-31T06:18:36.497609+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "Clarmans Holdings Limited"
-    ],
-    "newsworthiness_score": 8,
-    "why_it_matters": "A winding-up petition against this company shows no evident link to gambling, limiting relevance to the sector.",
-    "category": "winding up petition",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "Clarmans Holdings Limited moved from a winding-up petition on 31 July 2026 to a winding-up order by 16 August 2026, marking a straightforward progression through insolvency proceedings. Nothing in either filing ties the company to gambling operations.",
-    "cluster_summary_for": "fd0f09ca4666b9db:cecdc011",
-    "canonical_entities": [
-      "Clarmans"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "cluster_pattern_type": "developing_story",
-    "cluster_coherent": true,
-    "cluster_significance": 5,
-    "sector": "gambling"
-  },
-  {
-    "id": "c137e0fa834948570093683183677017324a36c01843e76295b43f62e0d678d3",
-    "source": "dcms",
-    "source_id": null,
-    "source_url": "https://www.gov.uk/guidance/community-and-engagement-survey-202526",
-    "title": "Community and Engagement Survey 2025/26",
-    "raw_summary": "The findings of the Community and Engagement Survey in 2025/26.",
-    "published_at": "2026-07-31T08:30:06+00:00",
-    "ingested_at": "2026-07-31T10:18:42.999401+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "DCMS"
-    ],
-    "newsworthiness_score": 25,
-    "why_it_matters": "DCMS survey findings could inform future gambling policy and engagement strategy, worth monitoring for regulatory signals.",
-    "category": "government survey",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "DCMS"
-    ],
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of gambling policy intensified from late August into October 2026, dominated by dozens of written questions on Financial Risk Assessments, high-street planning reform and Gambling Commission staff conflicts of interest. The BGC ran a parallel lobbying push around new minister Vicky Foxcroft, while the Gambling Commission issued new machine rules and annual sector statistics.",
-    "theme_key_points": [
-      "Councils set to gain power to reject new gambling premises; business rates relief for betting shops and AGCs under question (28 Aug)",
-      "Five near-identical written questions in early September confirm prediction markets need Gambling Commission licensing",
-      "GamReg Consulting and Sarah Fox secondment raise revolving-door concerns; government declines to tighten GC staff conflict rules",
-      "Gambling Commission's new gaming machine rules (30 Sept, score 68) mark the period's highest-impact regulatory action"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:7f55fc5dc3a5:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "f9f82758908116b7445493cc1d5e0403b09dc42658bb01fda56b4e89cbc00e59",
-    "source": "dcms",
-    "source_id": null,
-    "source_url": "https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-summary-report",
-    "title": "Community and Engagement Survey 2025/26: summary report",
-    "raw_summary": "Report covering the headline findings of the Community and Engagement Survey in 2025/26.",
-    "published_at": "2026-07-31T08:30:06+00:00",
-    "ingested_at": "2026-07-31T10:18:42.999404+00:00",
-    "signal_type": "policy",
-    "entities": [],
-    "newsworthiness_score": 15,
-    "why_it_matters": "General DCMS engagement survey with no gambling-specific findings or named operators, limited direct relevance to sector journalists.",
-    "category": "general survey data",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [],
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "a082b662c5bab0b2bcc773067eba48733e8360fa6d8fb4e2ee1ee4898254ed39",
-    "source": "dcms",
-    "source_id": null,
-    "source_url": "https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-live-sport-and-gambling",
-    "title": "Community and Engagement Survey 2025/26: live sport and gambling",
-    "raw_summary": "The findings of the Community and Engagement Survey for live sport and gambling in 2025/26.",
-    "published_at": "2026-07-31T08:30:05+00:00",
-    "ingested_at": "2026-07-31T10:18:42.999406+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "DCMS"
-    ],
-    "newsworthiness_score": 30,
-    "why_it_matters": "Government survey data on sport and gambling engagement could inform future policy or regulatory debate in the sector.",
-    "category": "public opinion/survey research",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "DCMS"
-    ],
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of gambling policy intensified from late August into October 2026, dominated by dozens of written questions on Financial Risk Assessments, high-street planning reform and Gambling Commission staff conflicts of interest. The BGC ran a parallel lobbying push around new minister Vicky Foxcroft, while the Gambling Commission issued new machine rules and annual sector statistics.",
-    "theme_key_points": [
-      "Councils set to gain power to reject new gambling premises; business rates relief for betting shops and AGCs under question (28 Aug)",
-      "Five near-identical written questions in early September confirm prediction markets need Gambling Commission licensing",
-      "GamReg Consulting and Sarah Fox secondment raise revolving-door concerns; government declines to tighten GC staff conflict rules",
-      "Gambling Commission's new gaming machine rules (30 Sept, score 68) mark the period's highest-impact regulatory action"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:7f55fc5dc3a5:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "312b3b4a03623d2ad00117516e5eb592776fe6143f4a48e942faee8eb50c6da7",
-    "source": "dcms",
-    "source_id": null,
-    "source_url": "https://www.gov.uk/government/statistics/community-and-engagement-survey-202526-supplementary-documents",
-    "title": "Community and Engagement Survey 2025/26: supplementary documents",
-    "raw_summary": "Documents accompanying the findings of the Community and Engagement Survey in 2025/26.",
-    "published_at": "2026-07-31T08:30:04+00:00",
-    "ingested_at": "2026-07-31T10:18:42.999408+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "DCMS"
-    ],
-    "newsworthiness_score": 15,
-    "why_it_matters": "Supplementary survey data may inform future DCMS policy thinking but has no direct or immediate regulatory impact on gambling operators.",
-    "category": "government survey",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "DCMS"
-    ],
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "03a39984b47ef4988c7b00b1c6a5f5dc175844ac0ee77d398afef8fd5db03ef3",
-    "source": "dcms",
-    "source_id": null,
-    "source_url": "https://www.gov.uk/government/statistics/community-and-engagement-survey-october-to-december-2025",
-    "title": "Community and Engagement Survey: October to December 2025",
-    "raw_summary": "This publication will provide quarterly results on how adults engage with DCMS sectors and their community, covering the period October to December 2025.",
-    "published_at": "2026-07-31T08:30:04+00:00",
-    "ingested_at": "2026-07-31T10:18:42.999410+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "DCMS"
-    ],
-    "newsworthiness_score": 15,
-    "why_it_matters": "General DCMS engagement data has limited direct relevance to gambling operators unless it includes gambling-specific participation figures.",
-    "category": "sector engagement statistics",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "DCMS"
-    ],
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "d795c44a2b6ac06a8eed8aea45804be91e16979238fc76cdc90d183796a1d81b",
-    "source": "dcms",
-    "source_id": null,
-    "source_url": "https://www.gov.uk/government/statistics/community-and-engagement-survey-january-to-march-2026",
-    "title": "Community and Engagement Survey: January to March 2026",
-    "raw_summary": "This publication will provide quarterly results on how adults engage with DCMS sectors and their community, covering the period January to March 2026",
-    "published_at": "2026-07-31T08:30:04+00:00",
-    "ingested_at": "2026-07-31T10:18:42.999414+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "DCMS"
-    ],
-    "newsworthiness_score": 15,
-    "why_it_matters": "General DCMS survey data offers limited direct relevance to gambling-specific regulatory or commercial developments.",
-    "category": "sector engagement statistics",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "DCMS"
-    ],
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "0429b19ee2a7e0c115adcb7d73d99185ca11a5af0d6fb5633be762dee9c4c1d9",
-    "source": "bgc",
-    "source_id": null,
-    "source_url": "https://bettingandgamingcouncil.com/news/bgc-betfred-closures-show-the-real-cost-of-government-tax-rises",
-    "title": "BGC: BETFRED CLOSURES SHOW THE REAL COST OF GOVERNMENT TAX RISES",
-    "raw_summary": "",
-    "published_at": "2026-07-31T00:00:00+00:00",
-    "ingested_at": "2026-07-31T14:18:24.387637+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "BGC",
-      "Betfred"
-    ],
-    "newsworthiness_score": 62,
-    "why_it_matters": "BGC links Betfred shop closures to government tax rises, highlighting industry pushback ahead of potential further duty changes.",
-    "category": "gambling tax policy impact",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "BGC is actively shaping the tax debate by citing Betfred closures as evidence of policy harm, while simultaneously engaging a newly appointed gambling minister. Together these signals show industry lobbying intensifying around anticipated regulatory and fiscal changes, positioning BGC to influence policy direction early in the new ministerial term.",
-    "cluster_summary_for": "f0cbcfb8c62384b1:aa9d372d",
-    "canonical_entities": [
-      "BGC",
-      "Betfred"
-    ],
-    "canonical_category": "Tax and levy",
-    "theme_id": null,
-    "theme_summary": "A sustained BGC lobbying campaign through August-October 2026 has tied shop closures, job cuts at Betfred, bet365 and Flutter, and casino investment risk directly to gambling tax rises, culminating in confirmation of a 25% remote betting duty and Entain's formal Budget statement on 28 October.",
-    "theme_key_points": [
-      "Over 540 betting shops closed and 4,500 jobs lost since the Budget tax rise, per BGC's 12 August count",
-      "Remote betting duty confirmed at 25% from 14 September, applied to greyhound racing but not horseracing",
-      "BGC warns a further casino tax hike puts a £200m UK investment drive at risk (2 October)",
-      "Entain issued a formal RNS statement on UK gambling tax increases on 28 October, the same day as BGC's Budget response"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:6bea5e2b3649:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "0db604f3ee0a5bf8d4af1ed3642a9fd6abb730e461b3a5ec80c675c8cdc95f08",
-    "source": "gazette",
-    "source_id": "5183272",
-    "source_url": "https://www.thegazette.co.uk/notice/5183272",
-    "title": "CROWN (INVERNESS) LTD",
-    "raw_summary": "Petitions to Wind Up (Companies): …ue & Customs HMRC Legal Group Queen Elizabeth House, Edinburgh for Petitioner Ref: Scotland/1272377/ …",
-    "published_at": "2026-07-31T12:00:55+00:00",
-    "ingested_at": "2026-08-03T06:18:23.210486+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "Crown (Inverness) Ltd",
-      "HM Revenue & Customs"
-    ],
-    "newsworthiness_score": 30,
-    "why_it_matters": "HMRC petition to wind up a named Inverness company could signal financial trouble for a local gambling venue.",
-    "category": "winding up petition",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "Crown",
-      "HM Revenue & Customs"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "theme_summary": "Insolvency filings across UK gambling have accelerated sharply since August, moving from isolated cases like Crown (Inverness) and Shepherd's Bush Games to a dense cluster of operators, suppliers and compliance firms collapsing within the same week in October. Land-based casinos, bookmakers, gaming-machine operators and even a compliance consultancy, Lysis Gaming, have all filed for winding-up or liquidation.",
-    "theme_key_points": [
-      "Four related firms — Multilinea Developments, Multilinea Leeds, Carnaby Gaming Machines — all entered winding-up proceedings on the same day, 1 October 2026",
-      "T33 Gaming moved from a winding-up petition (4 Sept) to a formal winding-up order within three weeks (23 Sept)",
-      "MGE Korea Limited, linked to integrated gaming facilities, went into administration 14 September, scoring highest at 55",
-      "Gaming International Limited logged three separate insolvency-related filings on 28 October alone"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Insolvency:c252a2abcdef:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "d161ebdc70230d54c9cb8e70a2ad8a8a21206383c7dad6489cf2ff27419d2e61",
-    "source": "gazette",
-    "source_id": "5181979",
-    "source_url": "https://www.thegazette.co.uk/notice/5181979",
-    "title": "APEX ALL TRADES LIMITED",
-    "raw_summary": "Petitions to Wind Up (Companies): …ue & Customs HMRC Legal Group Queen Elizabeth House, Edinburgh for Petitioner Ref: Scotland/1272372/ …",
-    "published_at": "2026-07-31T12:00:40+00:00",
-    "ingested_at": "2026-08-03T06:18:23.210491+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "APEX ALL TRADES LIMITED",
-      "HMRC"
-    ],
-    "newsworthiness_score": 3,
-    "why_it_matters": "This appears unrelated to gambling/gaming, a routine HMRC winding-up petition against a non-sector company.",
-    "category": "winding-up petition",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "APEX ALL TRADES",
-      "HMRC"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
     "id": "9e67ec68627f67f1fc2ec21bc7c96d0b75a8b1c8246941474de9e734604d67a7",
     "source": "lse_rns",
     "source_id": null,
@@ -1552,45 +1257,6 @@
     "sector": "gambling"
   },
   {
-    "id": "0588dbf085fec0a99129e1adad85cb1ef880b5b46cd59ef75febc40bc560bcb6",
-    "source": "gambling_commission",
-    "source_id": null,
-    "source_url": "https://www.gamblingcommission.gov.uk/public-register/regulatory-action/detail/339",
-    "title": "Holland Park Leisure Limited",
-    "raw_summary": "Sanction: Financial penalty",
-    "published_at": "2026-07-31T00:00:00+00:00",
-    "ingested_at": "2026-08-18T06:18:36.335457+00:00",
-    "signal_type": "enforcement",
-    "entities": [
-      "Holland Park Leisure Limited"
-    ],
-    "newsworthiness_score": 62,
-    "why_it_matters": "A Gambling Commission financial penalty signals compliance failings, useful for tracking operator enforcement trends.",
-    "category": "AML/licence enforcement",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "The Gambling Commission has hit Holland Park Leisure with a £150,000 fine for licence failings, with the enforcement action first flagged in late July and confirmed in August. The two entries track the same case moving from initial signal to finalised penalty.",
-    "cluster_summary_for": "3278b45fb45ee3b7:cecdc011",
-    "canonical_entities": [
-      "Holland Park Leisure"
-    ],
-    "canonical_category": "AML and compliance failures",
-    "theme_id": null,
-    "cluster_pattern_type": "developing_story",
-    "cluster_coherent": true,
-    "cluster_significance": 40,
-    "theme_summary": "The Gambling Commission has issued three financial penalties within six weeks, hitting Evans Amusements, Holland Park Leisure and QuinnBet (Gibraltar). QuinnBet's £609,104 settlement, announced 20 August, is the largest and most severe of the three cases.",
-    "theme_key_points": [
-      "Evans Amusements penalised 9 July; Holland Park Leisure followed 31 July, both scored in the high-50s/60s range",
-      "QuinnBet (Gibraltar) settled 20 August for £609,104, covering penalty and regulator costs",
-      "Three separate operators penalised in six weeks, spanning arcade/leisure operators to an online Gibraltar-licensed firm",
-      "QuinnBet case scored highest (78) of the three, reflecting the scale of the payout"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "AML and compliance failures:61d7143510a4:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "f51b2783c10e2e4e48e43ee5d843fd15bd6c1c83f6327ae01ce86f4550b69793",
     "source": "bgc",
     "source_id": null,
@@ -2291,7 +1957,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -2327,15 +1993,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -2792,15 +2458,15 @@
     "status": "seen",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139",
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139",
     "sector": "gambling"
   },
   {
@@ -2967,7 +2633,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -3073,7 +2739,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -3320,7 +2986,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -3359,7 +3025,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -3398,7 +3064,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -3439,7 +3105,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -3480,7 +3146,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -3620,7 +3286,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -4025,7 +3691,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -4103,15 +3769,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "7dfedc23199a57cf:cecdc011",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139",
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139",
     "sector": "gambling"
   },
   {
@@ -4373,7 +4039,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -4408,7 +4074,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -4447,7 +4113,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -4482,7 +4148,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Illegal gambling",
-    "theme_id": "Illegal gambling",
+    "theme_id": null,
     "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
     "theme_key_points": [
       "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
@@ -4517,7 +4183,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
     "theme_key_points": [
       "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
@@ -4553,15 +4219,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -4668,15 +4334,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "5d9f33895b88eb5e:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -4806,15 +4472,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -4872,15 +4538,15 @@
     "status": "seen",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139",
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139",
     "sector": "gambling"
   },
   {
@@ -5270,7 +4936,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Illegal gambling",
-    "theme_id": "Illegal gambling",
+    "theme_id": null,
     "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
     "theme_key_points": [
       "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
@@ -5383,15 +5049,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -5571,15 +5237,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "aeb0be1faf358760:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -5606,15 +5272,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -5806,15 +5472,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "0f429c76a8472b41:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -6182,15 +5848,15 @@
     "status": "seen",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139",
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139",
     "sector": "gambling"
   },
   {
@@ -6261,15 +5927,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "sector": "gambling"
   },
   {
@@ -7114,15 +6780,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "13fbdbf299e39871c46176fbbae13bc5739b02148d46fa0b283e6080771232e7",
@@ -7151,15 +6817,15 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139"
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
   },
   {
     "id": "2096805c867cf79806dab968636ccf5494ac842066650c9faafaf2172f8f5a5c",
@@ -7188,15 +6854,15 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139"
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
   },
   {
     "id": "c5e12ac52260cd0cd9f43b60e96acd083a95918d6bc3894741fe76dcbae148cb",
@@ -7340,15 +7006,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "76edd7ecc8c21e58ff5a10d5ae34b69066ab306a87c842e360f2e0187b6c5754",
@@ -7549,15 +7215,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "10c1e64aeb0d4ac5b5ecef143f54956cee4e9d136712596cd48b6a6450352514",
@@ -7684,15 +7350,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "f2b73173e7bf599ed30bfc37379fb525e2ab45dbaf6cc4eae0e033b1a2270281",
@@ -7721,15 +7387,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "618f6483fbd2d32c0b9347aff3ccac92fd963f2cfb344880601e1dee22267c03",
@@ -7752,15 +7418,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "aca773c9fb21e498f39b1340c79a42e0be0a7836d08d0c37c2f2d898568ecaa8",
@@ -7783,15 +7449,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "9931d411ac231cfabda690788f7529ffee69739adaba5a76c926c0067341e4f3",
@@ -7814,15 +7480,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "1d0a56fde072664582a2f501fa7ca25c3e1612d4df1d67814807f03585078ac5",
@@ -7851,15 +7517,15 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139"
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
   },
   {
     "id": "22ea2d12dd7861ac26e69b133d889a43a036ed2fb2e6b0414d5b46c50771b2e1",
@@ -7882,15 +7548,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "264107e8da9db3b28400d44ed9812db0dc35f971192d9f3d3a6b4e56ea551aa7",
@@ -8079,15 +7745,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "0f429c76a8472b41:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "899641b71206c44f04eb766c259fef2c6b261c3712f8e4a40299b77dde70942c",
@@ -8384,15 +8050,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "5e331b2fb5257b3f1f6fa79e415bd38895ac6053814ccab0942962fdb8c7d3e7",
@@ -8753,15 +8419,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "2f101177129541af8c78bad715305226ec98c30c9ce2d8409c7d34e2e9b6e36e",
@@ -8832,15 +8498,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "07d99554d621968a30f8734ff6dbc56444b5e0cda8c1d699510c4986bbc21fb5",
@@ -8872,15 +8538,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "6e46117f699d82e180a8631b6445bf911d17411f9db8d6867b4aee835faf5c13",
@@ -8914,15 +8580,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "6dffa9945bf05bc562b3666da7e1d565803a1d13ba0b4663b80d1851068253ed",
@@ -8956,15 +8622,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "0bf2c414b4cbaa910f8a9416e63d51edf1bf979ddf5020c6263ceb624bd23c3d",
@@ -9026,15 +8692,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "431274de07a298ed3f79465bed1b94c89bd36ca8b8bc3b425f1a3f0033ec97a2",
@@ -9057,15 +8723,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "6bbba62b2963361eb1b61c46e938f2cd5b4f6aa43b3a302756f6bb5bb87432eb",
@@ -9168,15 +8834,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "e8c74df3ff659b920f1efff3616a8eccc54a19de97b874fef9b07ffadbc1794c",
@@ -9260,15 +8926,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "c82dcff5684f2bece01056bc21c1d0c7824f2ac6cf9e07ab831b20ace1f54898",
@@ -9302,15 +8968,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "ea9bfa6c255d0e47b0244e4151fd1def1f1b5ddd8cd9ff9d5121b3abd0ebc978",
@@ -9344,15 +9010,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "1b14535547cd3d7c79cc3cb02f4f46eeec370735aa824ce38dcee8e3d83055e4",
@@ -9486,15 +9152,15 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139"
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
   },
   {
     "id": "a64004c12540f01ba1a001eb3ba18dc01846c5f32d6be43bcac8cb9dae98326e",
@@ -9565,15 +9231,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "0f429c76a8472b41:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "6d9f352bcc824d1fb885a36bb65b982f0a49b5a3ea8dbf412792b640c00b2346",
@@ -9631,15 +9297,15 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139"
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
   },
   {
     "id": "30e35f2edf15c6d88a6d429c3e2693332710aa66a6b31ac44282fe26114f4716",
@@ -9748,15 +9414,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "0fec433de024794d277f37a8dbf540bcf06e9bf10a9736a3c3b20609e0537cff",
@@ -9783,15 +9449,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "019f173be63fac4541dbf66deb10bd63d32cea75755b4c749a21565b86f0cfd6",
@@ -10010,15 +9676,15 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139"
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
   },
   {
     "id": "095a980aefa514fb5b6e814463d8f22f8af19bcadbbc5f0ed22296adc598c7c9",
@@ -10132,15 +9798,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "0c1f384a02b881a07792b207dd1e8a30c1e32bfe28d1888b8457dfff19c4178f",
@@ -10167,15 +9833,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "36ca35a0748dba31d578317d8952ccc54c2f7773179b16a5369298da0b84f4d0",
@@ -10207,15 +9873,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b0f45a7fa9de63ce:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "24e8cc1101df8834013d0b24b2c9e1966012256995fe5e07681a4e1418f2d659",
@@ -10334,15 +10000,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
     "cluster_summary": "A Gambling Commission policy director, Ian Angus, is slated to speak at two industry events in late November 2026 — the Institute of Licensing conference and the Bacta Annual Convention. Both appearances point to the regulator signalling its licensing and gaming machine policy priorities to trade audiences rather than announcing any specific action.",
     "cluster_pattern_type": "routine",
     "cluster_coherent": true,
@@ -10376,15 +10042,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "ce6977c9f265d193668290e63223839176c64dde9edc1d831aed26ecb6601548",
@@ -10479,15 +10145,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "2efcd06ccfe0d79fb9d9f0b7bbb5d85c7b747f9ea257688cea6573ce170a18af",
@@ -10615,15 +10281,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "c6ff9d74ac98b442:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "9f4a6f12b71c89ae1cc04126d10aad8f833f20a7e74a39e142e7ee1ec37646e6",
@@ -10657,15 +10323,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "c6ff9d74ac98b442:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "450e552401e0eb6a2af1cd3eee393b0b146d6e8f5d4aa001676cf1f3b2e1b975",
@@ -10688,15 +10354,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "8ac72e9dd92a1db8a213841fc22952752a77aa2b399258c8ab74214089640bb1",
@@ -10989,15 +10655,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "e23351f88d6341b31df94d37f1ee67642ebe207ad7a8ba09aaeb7de64989d2f2",
@@ -11020,15 +10686,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "7d137db26e6341ce42009de41a636279b4dafea438c156257d7feecaa7eddf46",
@@ -11099,15 +10765,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "e7026f4417c886b5964f091fc1b818c85088b2664627ac7dc8800bd17fdf1a0e",
@@ -11209,15 +10875,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "5f4956f8ef74c756:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "5d3c542ddc13a24e4aa9f716e0573978a5b4273f0fb2e476bc59fb357a7ca081",
@@ -11240,15 +10906,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "22804fbc01b136c93a5905ef13a327e5d52b1d01495051c0414752ca7dfea105",
@@ -11279,15 +10945,15 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
+    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
+      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
+      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
+      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
+      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139"
+    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
   },
   {
     "id": "af8c5c3a276ab5517077f3e789acea81e1da81dea4a85e6676e3bc0c5705fbb6",
@@ -11349,15 +11015,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139"
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
   },
   {
     "id": "b1c03fe978dd5f2f654d4df36e80d74eafc36796c888d840356876e3a7434768",
