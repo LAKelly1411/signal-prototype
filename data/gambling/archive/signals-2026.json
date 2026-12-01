@@ -12491,5 +12491,83 @@
     "theme_direction": "building",
     "theme_summary_for": "Shareholding disclosure:94be923cf7cf:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "cdc066fc129aee87a081cd8eeac1f901cbf95f3810b75ed0fb599cebb26dccd5",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/flutter-entertainment-cdi---fltr/flutter-completes-lse-delisting/9700686",
+    "title": "Flutter Entertainment: Flutter completes LSE delisting",
+    "raw_summary": "RNS announcement from Flutter Entertainment (FLTR).",
+    "published_at": "2026-08-03T08:15:00+00:00",
+    "ingested_at": "2026-08-03T10:18:12.692144+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Flutter Entertainment"
+    ],
+    "newsworthiness_score": 62,
+    "why_it_matters": "Flutter's exit from the LSE marks a major shift in where the UK's largest gambling operator trades, affecting investor access and index inclusion.",
+    "category": "listing change",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Flutter Entertainment has completed its delisting from the London Stock Exchange, confirmed by both a formal cancellation notice and the listing-change announcement on the same day. The move ends the UK's largest gambling operator's LSE presence, shifting trading and index inclusion exclusively to its US listing.",
+    "cluster_summary_for": "35eafacb07dc7232:cecdc011",
+    "canonical_entities": [
+      "Flutter Entertainment"
+    ],
+    "canonical_category": "Merger and acquisition",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 72,
+    "theme_summary": "Entain, Flutter and William Hill are each restructuring their corporate footprints through 2026, with Entain divesting 20% of its CEE business, Flutter completing its LSE delisting on 3 August, and evoke publishing a scheme document on 21 July.",
+    "theme_key_points": [
+      "Entain agreed a phased 20% divestment of its CEE business on 25 June 2026",
+      "Flutter Entertainment completed delisting from the London Stock Exchange on 3 August 2026",
+      "evoke published a formal Scheme Document on 21 July 2026, signalling restructuring or takeover terms",
+      "Three separate corporate-structure moves land within six weeks, spanning divestment, delisting and scheme processes"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Merger and acquisition:8d669f0b0c18:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "9aa24469d74ce1242eba84a3a70adf2b754c3856c859609d184c27c3bed98317",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/flutter-entertainment-cdi---fltr/cancellation-flutter-entertainment-plc/9700574",
+    "title": "Flutter Entertainment: Cancellation - Flutter Entertainment Plc",
+    "raw_summary": "RNS announcement from Flutter Entertainment (FLTR).",
+    "published_at": "2026-08-03T08:00:00+00:00",
+    "ingested_at": "2026-08-03T10:18:12.692147+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Flutter Entertainment Plc"
+    ],
+    "newsworthiness_score": 20,
+    "why_it_matters": "Routine share cancellation notice from a major operator, of limited interest beyond compliance tracking.",
+    "category": "corporate filing - share cancellation",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Flutter Entertainment"
+    ],
+    "canonical_category": "Corporate filing",
+    "theme_id": null,
+    "cluster_summary": "Flutter Entertainment has completed its delisting from the London Stock Exchange, confirmed by both a formal cancellation notice and the listing-change announcement on the same day. The move ends the UK's largest gambling operator's LSE presence, shifting trading and index inclusion exclusively to its US listing.",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 72,
+    "cluster_summary_for": "35eafacb07dc7232:cecdc011",
+    "theme_summary": "Entain, Flutter, Rank and William Hill's parent evoke worked through routine corporate reporting cycles between August and October 2026, covering interim and annual results, AGM processes and statutory filings. None of the disclosures signal distress or departure from normal governance timetables.",
+    "theme_key_points": [
+      "Rank Group ran a full cycle: Final Results Aug 13, AGM notice Sept 8, AGM result Oct 8",
+      "Entain concluded its audit tender on Aug 13 and filed UK accounts at Companies House on Oct 6",
+      "evoke (William Hill's parent) published H1 2026 interim results on Aug 12",
+      "Flutter's Aug 3 share cancellation notice was the only non-reporting filing in the group"
+    ],
+    "theme_direction": "steady",
+    "theme_summary_for": "Corporate filing:0867ef360f7a:067ec139",
+    "sector": "gambling"
   }
 ]
