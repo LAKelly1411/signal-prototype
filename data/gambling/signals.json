@@ -1,44 +1,5 @@
 [
   {
-    "id": "9e67ec68627f67f1fc2ec21bc7c96d0b75a8b1c8246941474de9e734604d67a7",
-    "source": "lse_rns",
-    "source_id": null,
-    "source_url": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/total-voting-rights/9699562",
-    "title": "evoke: Total Voting Rights",
-    "raw_summary": "RNS announcement from evoke (EVOK).",
-    "published_at": "2026-08-03T07:00:00+00:00",
-    "ingested_at": "2026-08-03T06:18:23.212820+00:00",
-    "signal_type": "corporate_filing",
-    "entities": [
-      "evoke"
-    ],
-    "newsworthiness_score": 20,
-    "why_it_matters": "Routine compliance disclosure for shareholders, offering minimal insight but confirming evoke's capital structure for market transparency.",
-    "category": "total voting rights announcement",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "Evoke's court and general meeting results in August point to a scheme of arrangement completing, alongside routine H1 results, trading updates and shareholder notifications through Q3 2026. The Intralot general meeting reference suggests some shareholding or strategic link, though details remain unspecified in the filings themselves.",
-    "cluster_summary_for": "25ef95543ac847ae:cecdc011",
-    "canonical_entities": [
-      "William Hill Limited"
-    ],
-    "canonical_category": "Shareholding disclosure",
-    "theme_id": null,
-    "cluster_pattern_type": "developing_story",
-    "cluster_coherent": true,
-    "cluster_significance": 55,
-    "theme_summary": "Entain has filed two TR-1 major-shareholder notifications since early August, while evoke has moved through a run of corporate disclosures culminating in court and general meeting results tied to Intralot. The pattern points to active ownership changes rather than routine reporting.",
-    "theme_key_points": [
-      "Entain filed TR-1 notifications on 4 and 27 August 2026, flagging two separate major-holding shifts within weeks",
-      "evoke's 17 August Court and General Meeting results point to a scheme of arrangement altering its corporate structure",
-      "18 September filing confirms Intralot's general meeting outcome, linked directly to evoke's stake",
-      "evoke also issued a routine Total Voting Rights update (3 Aug) and a Holding(s) in Company notice (26 Aug) amid the activity"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Shareholding disclosure:94be923cf7cf:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "cdc066fc129aee87a081cd8eeac1f901cbf95f3810b75ed0fb599cebb26dccd5",
     "source": "lse_rns",
     "source_id": null,
@@ -1992,7 +1953,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Policy and legislation",
-    "theme_id": "Policy and legislation",
+    "theme_id": null,
     "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
     "theme_key_points": [
       "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
@@ -2059,7 +2020,7 @@
     "newsworthiness_score": 8,
     "why_it_matters": "A ceremonial celebration of horse racing history offers little actionable regulatory or commercial insight for gambling industry professionals.",
     "category": "Other",
-    "cluster_id": "7dfedc23199a57cf",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Other",
     "theme_id": null,
@@ -3760,7 +3721,7 @@
     "newsworthiness_score": 45,
     "why_it_matters": "BGC warning highlights black market risks around a major racing event, relevant to regulators and licensed operators alike.",
     "category": "Illegal gambling",
-    "cluster_id": "7dfedc23199a57cf",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
@@ -4219,15 +4180,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "sector": "gambling"
   },
   {
@@ -4334,15 +4295,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "5d9f33895b88eb5e:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "sector": "gambling"
   },
   {
@@ -4472,15 +4433,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "sector": "gambling"
   },
   {
@@ -5049,15 +5010,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "sector": "gambling"
   },
   {
@@ -5237,15 +5198,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "aeb0be1faf358760:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "sector": "gambling"
   },
   {
@@ -5272,15 +5233,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "sector": "gambling"
   },
   {
@@ -5472,15 +5433,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "0f429c76a8472b41:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "sector": "gambling"
   },
   {
@@ -5927,15 +5888,15 @@
     "status": "seen",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "sector": "gambling"
   },
   {
@@ -6780,15 +6741,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "13fbdbf299e39871c46176fbbae13bc5739b02148d46fa0b283e6080771232e7",
@@ -7006,15 +6967,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "76edd7ecc8c21e58ff5a10d5ae34b69066ab306a87c842e360f2e0187b6c5754",
@@ -7215,15 +7176,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "10c1e64aeb0d4ac5b5ecef143f54956cee4e9d136712596cd48b6a6450352514",
@@ -7350,15 +7311,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "f2b73173e7bf599ed30bfc37379fb525e2ab45dbaf6cc4eae0e033b1a2270281",
@@ -7387,15 +7348,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "618f6483fbd2d32c0b9347aff3ccac92fd963f2cfb344880601e1dee22267c03",
@@ -7418,15 +7379,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "aca773c9fb21e498f39b1340c79a42e0be0a7836d08d0c37c2f2d898568ecaa8",
@@ -7449,15 +7410,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "9931d411ac231cfabda690788f7529ffee69739adaba5a76c926c0067341e4f3",
@@ -7480,15 +7441,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "1d0a56fde072664582a2f501fa7ca25c3e1612d4df1d67814807f03585078ac5",
@@ -7548,15 +7509,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "264107e8da9db3b28400d44ed9812db0dc35f971192d9f3d3a6b4e56ea551aa7",
@@ -7745,15 +7706,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "0f429c76a8472b41:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "899641b71206c44f04eb766c259fef2c6b261c3712f8e4a40299b77dde70942c",
@@ -8050,15 +8011,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "5e331b2fb5257b3f1f6fa79e415bd38895ac6053814ccab0942962fdb8c7d3e7",
@@ -8419,15 +8380,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "2f101177129541af8c78bad715305226ec98c30c9ce2d8409c7d34e2e9b6e36e",
@@ -8498,15 +8459,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "07d99554d621968a30f8734ff6dbc56444b5e0cda8c1d699510c4986bbc21fb5",
@@ -8538,15 +8499,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "6e46117f699d82e180a8631b6445bf911d17411f9db8d6867b4aee835faf5c13",
@@ -8580,15 +8541,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "6dffa9945bf05bc562b3666da7e1d565803a1d13ba0b4663b80d1851068253ed",
@@ -8622,15 +8583,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "0bf2c414b4cbaa910f8a9416e63d51edf1bf979ddf5020c6263ceb624bd23c3d",
@@ -8692,15 +8653,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "431274de07a298ed3f79465bed1b94c89bd36ca8b8bc3b425f1a3f0033ec97a2",
@@ -8723,15 +8684,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "6bbba62b2963361eb1b61c46e938f2cd5b4f6aa43b3a302756f6bb5bb87432eb",
@@ -8834,15 +8795,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "e8c74df3ff659b920f1efff3616a8eccc54a19de97b874fef9b07ffadbc1794c",
@@ -8926,15 +8887,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "c82dcff5684f2bece01056bc21c1d0c7824f2ac6cf9e07ab831b20ace1f54898",
@@ -8968,15 +8929,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "ea9bfa6c255d0e47b0244e4151fd1def1f1b5ddd8cd9ff9d5121b3abd0ebc978",
@@ -9010,15 +8971,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "1b14535547cd3d7c79cc3cb02f4f46eeec370735aa824ce38dcee8e3d83055e4",
@@ -9231,15 +9192,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "0f429c76a8472b41:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "6d9f352bcc824d1fb885a36bb65b982f0a49b5a3ea8dbf412792b640c00b2346",
@@ -9414,15 +9375,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "0fec433de024794d277f37a8dbf540bcf06e9bf10a9736a3c3b20609e0537cff",
@@ -9449,15 +9410,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "019f173be63fac4541dbf66deb10bd63d32cea75755b4c749a21565b86f0cfd6",
@@ -9798,15 +9759,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "0c1f384a02b881a07792b207dd1e8a30c1e32bfe28d1888b8457dfff19c4178f",
@@ -9833,15 +9794,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "36ca35a0748dba31d578317d8952ccc54c2f7773179b16a5369298da0b84f4d0",
@@ -9863,25 +9824,25 @@
     "newsworthiness_score": 42,
     "why_it_matters": "Government response signals continued scrutiny of gambling advertising's effect on children, hinting at future regulatory action.",
     "category": "Policy and legislation",
-    "cluster_id": null,
+    "cluster_id": "eb8aabd2b8ba3f7c",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "cluster_summary": "BGC's claim that Premier League black-market betting could hit £1bn a season feeds directly into the parliamentary debate over gambling advertising restrictions, with government responses signalling continued scrutiny of ads' effect on children. Both point to the same unresolved tension between tightening marketing rules and fears of pushing bettors offshore.",
-    "cluster_pattern_type": "developing_story",
+    "cluster_summary": "UK parliamentary written questions on gambling advertising, including football-specific ad volumes and child protection concerns, drew government responses through November 2026. No operator is named; the responses signal ongoing scrutiny rather than any concrete policy change.",
+    "cluster_pattern_type": "routine",
     "cluster_coherent": true,
-    "cluster_significance": 55,
-    "cluster_summary_for": "b0f45a7fa9de63ce:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "cluster_significance": 25,
+    "cluster_summary_for": "eb8aabd2b8ba3f7c:cecdc011",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "24e8cc1101df8834013d0b24b2c9e1966012256995fe5e07681a4e1418f2d659",
@@ -10000,15 +9961,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139",
     "cluster_summary": "A Gambling Commission policy director, Ian Angus, is slated to speak at two industry events in late November 2026 — the Institute of Licensing conference and the Bacta Annual Convention. Both appearances point to the regulator signalling its licensing and gaming machine policy priorities to trade audiences rather than announcing any specific action.",
     "cluster_pattern_type": "routine",
     "cluster_coherent": true,
@@ -10042,15 +10003,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "ce6977c9f265d193668290e63223839176c64dde9edc1d831aed26ecb6601548",
@@ -10145,15 +10106,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "2efcd06ccfe0d79fb9d9f0b7bbb5d85c7b747f9ea257688cea6573ce170a18af",
@@ -10281,15 +10242,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "c6ff9d74ac98b442:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "9f4a6f12b71c89ae1cc04126d10aad8f833f20a7e74a39e142e7ee1ec37646e6",
@@ -10323,15 +10284,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "c6ff9d74ac98b442:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "450e552401e0eb6a2af1cd3eee393b0b146d6e8f5d4aa001676cf1f3b2e1b975",
@@ -10354,15 +10315,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "8ac72e9dd92a1db8a213841fc22952752a77aa2b399258c8ab74214089640bb1",
@@ -10655,15 +10616,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "e23351f88d6341b31df94d37f1ee67642ebe207ad7a8ba09aaeb7de64989d2f2",
@@ -10686,15 +10647,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "7d137db26e6341ce42009de41a636279b4dafea438c156257d7feecaa7eddf46",
@@ -10765,15 +10726,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "9bbc1ff17e7183f3:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "e7026f4417c886b5964f091fc1b818c85088b2664627ac7dc8800bd17fdf1a0e",
@@ -10875,15 +10836,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "5f4956f8ef74c756:cecdc011",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "5d3c542ddc13a24e4aa9f716e0573978a5b4273f0fb2e476bc59fb357a7ca081",
@@ -10906,15 +10867,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "22804fbc01b136c93a5905ef13a327e5d52b1d01495051c0414752ca7dfea105",
@@ -11015,15 +10976,15 @@
     "sector": "gambling",
     "canonical_category": "Policy and legislation",
     "theme_id": "Policy and legislation",
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
     "theme_key_points": [
-      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
-      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
-      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
-      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139"
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   },
   {
     "id": "b1c03fe978dd5f2f654d4df36e80d74eafc36796c888d840356876e3a7434768",
@@ -11073,5 +11034,113 @@
     "sector": "gambling",
     "canonical_category": "Other",
     "theme_id": null
+  },
+  {
+    "id": "5e635cbcf7b7d6d4fa6632c6ebcf884cf643074e484b4321d9e970e16be704fb",
+    "source": "parliament",
+    "source_id": "1959212",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-11/HL5270",
+    "title": "Written question: Gambling: Addictions",
+    "raw_summary": "Q: To ask His Majesty's Government what plans they have, if any, to introduce statutory restrictions on the (1) advertising, (2) marketing, and (3) sponsorship, of gambling in light of the report of the House of Lords Liaison Committee, Gambling Harm—Time fo\nA: The Government is not considering legislation for a comprehensive ban on gambling advertising, marketing or sponsorship at this time. The Government will continue to assess evidence in this space, including the House of Lords Liaison Committee report, and...",
+    "published_at": "2026-11-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-01T07:19:27.949492+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "House of Lords Liaison Committee"
+    ],
+    "canonical_entities": [
+      "House of Lords Liaison Committee"
+    ],
+    "newsworthiness_score": 45,
+    "why_it_matters": "Government confirms no current plans for a statutory ban on gambling advertising, sponsorship or marketing, signalling policy direction.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
+    "theme_key_points": [
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
+  },
+  {
+    "id": "e8a95d62205b9b2556b8991d371fa135169c72e0e782547259f4c6314e47ed42",
+    "source": "parliament",
+    "source_id": "1962456",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45326",
+    "title": "Written question: Football: Gambling",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential implications for her policies of recent University of Bristol research identifying 15,571 gambling advertising messages during the opening w\nA: Government considers a wide range of evidence, including the University of Bristol’s report on gambling advertising in the Premier League, when making policy and regulatory decisions. We continue to work with a wide range of stakeholders to identify ways ...",
+    "published_at": "2026-11-20T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-01T07:19:27.949495+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "University of Bristol",
+      "Premier League"
+    ],
+    "canonical_entities": [
+      "University of Bristol",
+      "Premier League"
+    ],
+    "newsworthiness_score": 40,
+    "why_it_matters": "Government response signals continued scrutiny of football gambling advertising volumes, relevant to future ad policy changes.",
+    "category": "Policy and legislation",
+    "cluster_id": "eb8aabd2b8ba3f7c",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation",
+    "cluster_summary": "UK parliamentary written questions on gambling advertising, including football-specific ad volumes and child protection concerns, drew government responses through November 2026. No operator is named; the responses signal ongoing scrutiny rather than any concrete policy change.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "cluster_summary_for": "eb8aabd2b8ba3f7c:cecdc011",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
+    "theme_key_points": [
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
+  },
+  {
+    "id": "4d11c550bbb8849e3cb6032cd6d73886ab9976a9a8443c1cdd4decba482cbe17",
+    "source": "parliament",
+    "source_id": "1962454",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-11-20/45325",
+    "title": "Written question: Football: Gambling",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, whether she has considered introducing restrictions on gambling sponsorship on football shirt sleeves and training kits.\nA: The Government supports the sporting sector’s freedom to enter into sponsorship arrangements with licensed gambling operators.However, we recognise that the relationship between sport and gambling must be handled carefully. We have welcomed the commenceme...",
+    "published_at": "2026-11-20T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-01T07:19:27.949498+00:00",
+    "signal_type": "policy",
+    "entities": [],
+    "canonical_entities": [],
+    "newsworthiness_score": 40,
+    "why_it_matters": "Signals government stance against further restricting gambling sponsorship on football kits, relevant to operators' sports marketing strategies.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation",
+    "theme_summary": "Westminster's gambling in-tray filled through autumn 2026, with a planned consultation to scrap the 'aim to permit' licensing duty, new planning-permission requirements for adult gaming centres, and a confirmed government rejection of a blanket advertising ban. Parliamentary questions on gambling harm, the statutory levy and NHS treatment commissioning ran almost weekly, while the BGC lobbied hard against tighter advertising rules.",
+    "theme_key_points": [
+      "Government confirmed on 20 November it will not impose a blanket gambling ad ban, after BGC lobbying since 21 September.",
+      "DCMS moved toward consultation on repealing the 'aim to permit' licensing principle, flagged 15 October and reiterated 13 and 18 November.",
+      "11 November written answer signals planning permission will be required for new adult gaming centres; 18 November flags cuts to their business rates relief.",
+      "Over a dozen written questions between 20 October and 11 November probed NHS England's statutory levy commissioning for gambling harm treatment, showing governance still being built."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Policy and legislation:10d262abc09b:067ec139"
   }
 ]

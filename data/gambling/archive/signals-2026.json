@@ -12452,5 +12452,44 @@
     "theme_direction": "building",
     "theme_summary_for": "AML and compliance failures:61d7143510a4:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "9e67ec68627f67f1fc2ec21bc7c96d0b75a8b1c8246941474de9e734604d67a7",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/total-voting-rights/9699562",
+    "title": "evoke: Total Voting Rights",
+    "raw_summary": "RNS announcement from evoke (EVOK).",
+    "published_at": "2026-08-03T07:00:00+00:00",
+    "ingested_at": "2026-08-03T06:18:23.212820+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "evoke"
+    ],
+    "newsworthiness_score": 20,
+    "why_it_matters": "Routine compliance disclosure for shareholders, offering minimal insight but confirming evoke's capital structure for market transparency.",
+    "category": "total voting rights announcement",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Evoke's court and general meeting results in August point to a scheme of arrangement completing, alongside routine H1 results, trading updates and shareholder notifications through Q3 2026. The Intralot general meeting reference suggests some shareholding or strategic link, though details remain unspecified in the filings themselves.",
+    "cluster_summary_for": "25ef95543ac847ae:cecdc011",
+    "canonical_entities": [
+      "William Hill Limited"
+    ],
+    "canonical_category": "Shareholding disclosure",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 55,
+    "theme_summary": "Entain has filed two TR-1 major-shareholder notifications since early August, while evoke has moved through a run of corporate disclosures culminating in court and general meeting results tied to Intralot. The pattern points to active ownership changes rather than routine reporting.",
+    "theme_key_points": [
+      "Entain filed TR-1 notifications on 4 and 27 August 2026, flagging two separate major-holding shifts within weeks",
+      "evoke's 17 August Court and General Meeting results point to a scheme of arrangement altering its corporate structure",
+      "18 September filing confirms Intralot's general meeting outcome, linked directly to evoke's stake",
+      "evoke also issued a routine Total Voting Rights update (3 Aug) and a Holding(s) in Company notice (26 Aug) amid the activity"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Shareholding disclosure:94be923cf7cf:067ec139",
+    "sector": "gambling"
   }
 ]
