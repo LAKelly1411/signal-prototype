@@ -1,44 +1,5 @@
 [
   {
-    "id": "3fa75423e465100a751297b463e289a9d499bb62449eca12caade9ec61105f54",
-    "source": "lse_rns",
-    "source_id": null,
-    "source_url": "https://www.investegate.co.uk/announcement/rns/entain--ent/tr-1-notification-of-major-holdings/9703519",
-    "title": "Entain: TR-1: Notification of major holdings",
-    "raw_summary": "RNS announcement from Entain (ENT).",
-    "published_at": "2026-08-04T09:30:00+00:00",
-    "ingested_at": "2026-08-04T10:18:09.258715+00:00",
-    "signal_type": "corporate_filing",
-    "entities": [
-      "Entain"
-    ],
-    "newsworthiness_score": 25,
-    "why_it_matters": "Shifts in major shareholder stakes can signal investor sentiment or potential influence over Entain's strategic direction.",
-    "category": "major shareholding notification",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "Entain's Q3 reporting cycle lands alongside two regulatory pressure points: FY26 EBITDA guidance held despite the Brazil market ban, and a formal statement responds to UK gambling tax rises. Routine items—TR-1 filings, Companies House officer and accounts filings, audit tender conclusion—round out a busy but largely procedural corporate calendar.",
-    "cluster_summary_for": "6ea36ea84dea060e:cecdc011",
-    "canonical_entities": [
-      "Entain Holdings (UK) Limited"
-    ],
-    "canonical_category": "Shareholding disclosure",
-    "theme_id": null,
-    "cluster_pattern_type": "developing_story",
-    "cluster_coherent": true,
-    "cluster_significance": 58,
-    "theme_summary": "Entain filed two separate TR-1 major shareholding notifications in August, while evoke pushed through a scheme of arrangement via court and general meetings, followed by holdings disclosures and an Intralot general meeting tied to the restructuring. The two threads run in parallel: routine Entain ownership shifts alongside a structural reorganisation linking evoke and Intralot.",
-    "theme_key_points": [
-      "Entain lodged TR-1 notifications on 4 and 27 August, both flagged as major holding changes",
-      "evoke's Court and General Meeting on 17 August confirmed a scheme of arrangement altering its corporate structure",
-      "evoke disclosed a further holdings change on 26 August, days after the scheme vote",
-      "Intralot's general meeting result, reported via evoke on 18 September, closes a six-week sequence tying the two firms' ownership together"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Shareholding disclosure:96ec1f70a3c5:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "dc2f3bb539aec7620d0dec8f6d6549be9a4a2d9eac55254002a89482b792b6f3",
     "source": "gazette",
     "source_id": "5185917",
