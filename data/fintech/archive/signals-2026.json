@@ -3308,5 +3308,45 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Board and director changes:93ced7d4c18b:4975febf"
+  },
+  {
+    "id": "c7c1d93d2314a6849d0310861fcd2b07fe557b62cb73d5a6faaf7a67deace45c",
+    "source": "companies_house",
+    "source_id": "MzUzNjkzMjc5MGFkaXF6a2N4",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/08804411/filing-history/MzUzNjkzMjc5MGFkaXF6a2N4/document?format=pdf&download=0",
+    "title": "Revolut Ltd: Officers filed",
+    "raw_summary": "Type: AP01 · Description: Appoint person director company with name date",
+    "published_at": "2026-08-04T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.593951+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Revolut Ltd"
+    ],
+    "canonical_entities": [
+      "Revolut Ltd"
+    ],
+    "newsworthiness_score": 22,
+    "why_it_matters": "A new director appointment at Revolut signals leadership changes worth tracking at a major UK fintech.",
+    "category": "Board and director changes",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Board and director changes",
+    "theme_id": null,
+    "theme_summary": "Director and board changes have hit most of the UK's largest fintechs and their regulators within weeks of each other: Revolut, Monzo, Wise and Klarna have all filed officer changes since August, while the Bank of England and FCA have both refreshed their boards in September.",
+    "theme_key_points": [
+      "Revolut filed officer changes twice, on 2026-08-04 and 2026-10-12",
+      "Monzo had a director departure on 2026-09-10 followed by a new appointment on 2026-10-21",
+      "Klarna's UK regulated entity recorded a director termination on 2026-10-06",
+      "FCA board appointments (2026-09-30) followed Bank of England non-executive appointments announced 2026-09-16"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Board and director changes:6adce726717d:4975febf",
+    "cluster_summary": "Revolut Ltd filed two routine Companies House officer updates in August and October 2026, recording director changes at the UK fintech. No details on who joined or left, or the reason, are given in the filings themselves.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "cluster_summary_for": "c3ae93a9bfedc71a:642be20c"
   }
 ]
