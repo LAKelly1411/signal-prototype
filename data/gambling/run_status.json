@@ -1,7 +1,7 @@
 {
   "sector": "gambling",
-  "started_at": "2026-12-03T07:20:05.891944+00:00",
-  "finished_at": "2026-12-03T07:20:57.027912+00:00",
+  "started_at": "2026-12-03T11:18:22.576145+00:00",
+  "finished_at": "2026-12-03T11:18:52.366209+00:00",
   "sources": {
     "GamblingCommissionCollector": {
       "items": 262,
@@ -52,8 +52,8 @@
   "healthy_sources": 7,
   "total_sources": 9,
   "raw_items": 526,
-  "new_signals": 1,
+  "new_signals": 0,
   "unscored": 0,
-  "live_signals": 321,
+  "live_signals": 319,
   "clusters": 29
 }
