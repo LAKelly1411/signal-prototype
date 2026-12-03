@@ -3348,5 +3348,35 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "c3ae93a9bfedc71a:642be20c"
+  },
+  {
+    "id": "76f3dff83f14fab20eb29ebb37397e0bc4d68030d054917cf96d74e5a4d05e89",
+    "source": "asa",
+    "source_id": null,
+    "source_url": "https://www.asa.org.uk/rulings/costcutter-supermarkets-group-ltd-a26-1329510-costcutter-supermarkets-group-ltd.html",
+    "title": "Costcutter Supermarkets Group Ltd t/a Costcutter and Mondelez Europe Services GmbH – UK branch t/a Cadbury (Mondelez)",
+    "raw_summary": "Upheld in part / Social media (paid ad), Website (own site): A webpage for Costcutter and Cadburys broke the rules by featuring an identifiable less healthy food product. Another ad was investigated but it didn’t break our rules.",
+    "published_at": "2026-08-05T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.595051+00:00",
+    "signal_type": "regulatory",
+    "entities": [
+      "Costcutter Supermarkets Group Ltd",
+      "Mondelez Europe Services GmbH",
+      "Cadbury"
+    ],
+    "canonical_entities": [
+      "Costcutter Supermarkets",
+      "Mondelez Europe Services GmbH",
+      "Cadbury"
+    ],
+    "newsworthiness_score": 5,
+    "why_it_matters": "An ASA ruling on food advertising has no relevance to UK fintech or payments industry readers.",
+    "category": "Other",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Other",
+    "theme_id": null
   }
 ]
