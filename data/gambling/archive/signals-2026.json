@@ -12746,5 +12746,75 @@
     "theme_direction": "building",
     "theme_summary_for": "Insolvency:a6965be178b9:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "afed6a7378347cd8e23ab82f548d507de1cb4461b07499da53205b55a0b6e9ff",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/public-register/regulatory-action/detail/337",
+    "title": "Maxwell Taylor and Pamela Taylor",
+    "raw_summary": "Settlement: Commission costs, Public statement and Payment in lieu of financial penalty",
+    "published_at": "2026-08-06T00:00:00+00:00",
+    "ingested_at": "2026-08-06T06:18:39.653279+00:00",
+    "signal_type": "enforcement",
+    "entities": [
+      "Maxwell Taylor",
+      "Pamela Taylor"
+    ],
+    "newsworthiness_score": 45,
+    "why_it_matters": "A Gambling Commission settlement involving costs and a penalty-in-lieu payment signals ongoing compliance enforcement against named individuals.",
+    "category": "regulatory settlement",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Maxwell Taylor",
+      "Pamela Taylor"
+    ],
+    "canonical_category": "Enforcement action",
+    "theme_id": null,
+    "theme_summary": "The Gambling Commission issued enforcement actions against at least nine operators and individuals between August and October 2026, escalating from smaller personal-licence fines to a £5m settlement covering land-based casino failures at Grosvenor Casinos and Rank Group. Separately, the general election betting scandal continued to generate guilty pleas and sentencing.",
+    "theme_key_points": [
+      "Rank Group and Grosvenor Casinos concluded a joint £5m Gambling Commission settlement on 7 October 2026 for land-based compliance failures.",
+      "L & L Europe paid £900,000 on 21 October for failures including customer withdrawal delays, the second-largest penalty in the run.",
+      "Individual licence holders Maxwell Taylor, Pamela Taylor and Anthony Francis Lane were separately fined or warned, alongside operator Sladders Limited.",
+      "General election betting scandal cases progressed with two more guilty pleas (10 September) and three sentencings (23 October), plus a parliamentary question on possible insider political betting."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Enforcement action:1b7af39de39d:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "6501613c5c03990c5ee10a84ead7c5cd7ac1bb77c5abe41c192b90f409c89074",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/public-register/regulatory-action/detail/338",
+    "title": "Galgerud, Zura Adam",
+    "raw_summary": "Sanction: Revoked",
+    "published_at": "2026-08-06T00:00:00+00:00",
+    "ingested_at": "2026-08-17T06:18:35.195300+00:00",
+    "signal_type": "enforcement",
+    "entities": [
+      "Zura Adam Galgerud"
+    ],
+    "newsworthiness_score": 32,
+    "why_it_matters": "A named individual's gambling personal licence was revoked, signalling continued regulatory enforcement against personal management licence holders.",
+    "category": "personal licence revocation",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Zura Adam Galgerud"
+    ],
+    "canonical_category": "Licence action",
+    "theme_id": null,
+    "theme_summary": "The Gambling Commission has taken licence action against eight parties since early August, spanning personal management licence revocations and operator suspensions. Holland Park Leisure was fined £150,000, while BresBet, Bet St George, Tom Horn Gaming and Targetlocal all had licences suspended within a seven-week span.",
+    "theme_key_points": [
+      "Two operators, BresBet Ltd and Bet St George Ltd, had licences suspended together on 2026-08-28.",
+      "Tom Horn Gaming's suspension (2026-09-08) hits a B2B supplier, extending enforcement beyond consumer-facing operators.",
+      "Three individuals — Galgerud, Ayeni Ibukun Samson and De Sa Nogueira — lost personal licences between August 6 and October 5.",
+      "Holland Park Leisure's £150,000 fine on 2026-08-18 is the only financial penalty among the seven actions."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Licence action:22cbc852d0ff:067ec139",
+    "sector": "gambling"
   }
 ]
