@@ -11097,5 +11097,31 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+  },
+  {
+    "id": "ea0fe290fb2866ca09691d60161131f02d0af8558354052d6b1c5b6898925cce",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/news/article/commission-supports-innovative-work-experience-event",
+    "title": "Commission supports innovative work experience event",
+    "raw_summary": "Students from a wide range of academic disciplines came together to explore how different professional skills can be combined to tackle complex real-world challenges at an interactive work experience event.",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-04T15:20:30.155714+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Gambling Commission"
+    ],
+    "canonical_entities": [
+      "Gambling Commission"
+    ],
+    "newsworthiness_score": 8,
+    "why_it_matters": "A student outreach event has minimal direct relevance or impact for gambling industry operators or compliance professionals.",
+    "category": "Other",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Other",
+    "theme_id": null
   }
 ]
