@@ -1,96 +1,5 @@
 [
   {
-    "id": "7e0766a82ca991a74c34ac9cfec919112c76b1fb7e822f45c8eaba824f628890",
-    "source": "gazette",
-    "source_id": "5186862",
-    "source_url": "https://www.thegazette.co.uk/notice/5186862",
-    "title": "MAB BOOKMAKERS LIMITED",
-    "raw_summary": "Appointment of Liquidators: …kers Limited by virtue of the deemed consent procedure. The nature of the business of the company is Gambling and betting activities. …",
-    "published_at": "2026-08-07T12:01:15+00:00",
-    "ingested_at": "2026-08-10T06:18:31.126197+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "MAB Bookmakers Limited"
-    ],
-    "newsworthiness_score": 35,
-    "why_it_matters": "A licensed bookmaker entering liquidation signals possible operator exit, affecting staff, creditors and market consolidation in UK betting.",
-    "category": "insolvency/liquidation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "MAB Bookmakers"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "cluster_summary": "MAB Bookmakers Limited faced a winding-up petition in May 2026 and by August had entered liquidation. The progression points to a licensed UK bookmaker exiting the market, with implications for staff, creditors and betting-shop consolidation.",
-    "cluster_pattern_type": "escalation",
-    "cluster_coherent": true,
-    "cluster_significance": 45,
-    "cluster_summary_for": "0f2d325e6abed882:cecdc011",
-    "theme_summary": "Insolvency filings have run through UK gambling since early August, touching bookmakers, casinos, compliance advisers and gaming-machine suppliers alike. The pace has quickened through October, with Multilinea's Leeds and Developments arms, Carnaby Gaming Machines, Casino MK, Bet St George and Gaming International all filing within weeks of each other.",
-    "theme_key_points": [
-      "Multilinea Leeds traded previously as Global Gaming Ventures (Leeds), linking its collapse to an earlier operator identity",
-      "Equusform's creditors' meetings (Sept 18) and liquidation (Oct 1) point to strain reaching racing data suppliers, not just operators",
-      "Casino MK (Oct 9) and Bet St George (Oct 12) mark land-based casino and betting operators hit within days of each other",
-      "October alone produced nine separate filings across six companies, the sharpest concentration since the first MAB Bookmakers case in August"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Insolvency:a30ca4818509:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "ece54cd62ef31a281b69aa785bb7b9ca4ca487b89b33b694486085e0a3008c7a",
-    "source": "gazette",
-    "source_id": "5186864",
-    "source_url": "https://www.thegazette.co.uk/notice/5186864",
-    "title": "NOVELTY CARE UK LTD",
-    "raw_summary": "Petitions to Wind Up (Companies): …ue & Customs HMRC Legal Group Queen Elizabeth House, Edinburgh for Petitioner Ref: Scotland/1203995/ …",
-    "published_at": "2026-08-07T12:01:17+00:00",
-    "ingested_at": "2026-08-10T06:18:31.126263+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "Novelty Care UK Ltd",
-      "HM Revenue & Customs"
-    ],
-    "newsworthiness_score": 5,
-    "why_it_matters": "A non-gambling care company facing an HMRC winding-up petition has no relevance to the gambling sector.",
-    "category": "winding-up petition",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "Novelty Care",
-      "HM Revenue & Customs"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "34d9d81eb7a15bf083de17fd40b533249b21b14be4b9e651bc5393feccba6d04",
-    "source": "gazette",
-    "source_id": "5188258",
-    "source_url": "https://www.thegazette.co.uk/notice/5188258",
-    "title": "MEDLAND ASSOCIATES LIMITED/n ",
-    "raw_summary": "Petitions to Wind Up (Companies): In the COUNTY COURT AT BRIGHTON No 0062 of 2026 In the Matter of MEDLAND ASSOCIATES LIMITED (Company Number 07169977 ) and in the Matter of the INSOLVENCY ACT 1986 A petition to wind up the above-name…",
-    "published_at": "2026-08-07T14:30:28+00:00",
-    "ingested_at": "2026-08-10T06:18:31.126580+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "Medland Associates Limited"
-    ],
-    "newsworthiness_score": 5,
-    "why_it_matters": "A winding-up petition against an unidentified company has no clear connection to the UK gambling sector.",
-    "category": "winding-up petition",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "Medland Associates"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
     "id": "079a6dde051b38cb60380f737152e47150258f521ada9c3ae47750c1f8fe047d",
     "source": "gambling_commission",
     "source_id": null,
@@ -2050,7 +1959,7 @@
     "newsworthiness_score": 62,
     "why_it_matters": "A new Gambling Commission Chair can influence the regulator's priorities and approach to industry oversight and policy.",
     "category": "Board and director changes",
-    "cluster_id": "ffeb315fc29883cf",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Board and director changes",
     "theme_id": null,
@@ -2093,7 +2002,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Illegal gambling",
-    "theme_id": "Illegal gambling",
+    "theme_id": null,
     "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
     "theme_key_points": [
       "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
@@ -2129,7 +2038,7 @@
     "newsworthiness_score": 48,
     "why_it_matters": "A new Gambling Commission Chair signals potential shifts in regulatory tone affecting all UK licensed operators.",
     "category": "Board and director changes",
-    "cluster_id": "ffeb315fc29883cf",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Board and director changes",
     "theme_id": null,
@@ -2537,7 +2446,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Tax and levy",
-    "theme_id": "Tax and levy",
+    "theme_id": null,
     "cluster_summary": "Bet365 filed a routine confirmation statement at Companies House, drawing no news beyond confirming its corporate status. Separately, the Betting and Gaming Council cited bet365's job and cost cuts to lobby against further UK gambling tax rises ahead of the budget.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
@@ -3363,15 +3272,15 @@
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -3405,15 +3314,16 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "7dfedc23199a57cf:cecdc011",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139",
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139",
     "sector": "gambling"
   },
   {
@@ -3890,15 +3800,15 @@
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "cluster_summary": "Equusform Limited, a horse racing data supplier to bookmakers, has moved from creditors' meetings in mid-September 2026 to liquidation by early October, pointing to a clean insolvency process reaching its conclusion rather than a drawn-out dispute.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
@@ -4073,15 +3983,15 @@
     "status": "seen",
     "canonical_category": "Licence action",
     "theme_id": "Licence action",
-    "theme_summary": "The Gambling Commission suspended two operator licences in September 2026 — Tom Horn Gaming and Targetlocal — before moving to revoke two personal licences, Solange Juellato De Sa Nogueira in October and Saha Santanu in November, extending enforcement from corporate to individual level.",
+    "theme_summary": "The Gambling Commission moved from suspending Targetlocal Ltd's operating licence in September to a run of personal licence revocations through October, November and December, with Santanu Saha's case appearing twice under different name orderings.",
     "theme_key_points": [
-      "Tom Horn Gaming Limited licence suspended 8 September 2026, score 72, the highest-weighted action in the run",
-      "Targetlocal Ltd suspended 21 September 2026, two weeks after Tom Horn Gaming",
-      "Personal licence revocations follow in October and November: De Sa Nogueira then Saha Santanu",
-      "Enforcement shifts from supplier-level suspensions to individual licence revocations over a two-month span"
+      "Targetlocal Ltd licence suspended 21 September 2026, the only corporate action in the group",
+      "Solange Juellato De Sa Nogueira's personal licence revoked 5 October 2026",
+      "Santanu Saha revoked twice in Commission records: 3 November and again 4 December 2026",
+      "Four enforcement actions land in consecutive months from September to December, one per month"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Licence action:8af2785356e9:067ec139",
+    "theme_summary_for": "Licence action:a3494b787a9b:067ec139",
     "sector": "gambling"
   },
   {
@@ -4143,15 +4053,15 @@
     "status": "seen",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139",
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139",
     "sector": "gambling"
   },
   {
@@ -4174,15 +4084,16 @@
     "status": "seen",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139",
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139",
     "sector": "gambling"
   },
   {
@@ -4214,15 +4125,15 @@
     "cluster_coherent": true,
     "cluster_significance": 40,
     "cluster_summary_for": "79ee6c333a759caf:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -4248,7 +4159,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Licence action",
-    "theme_id": "Licence action",
+    "theme_id": null,
     "theme_summary": "The Gambling Commission suspended two operator licences in September 2026 — Tom Horn Gaming and Targetlocal — before moving to revoke two personal licences, Solange Juellato De Sa Nogueira in October and Saha Santanu in November, extending enforcement from corporate to individual level.",
     "theme_key_points": [
       "Tom Horn Gaming Limited licence suspended 8 September 2026, score 72, the highest-weighted action in the run",
@@ -4320,15 +4231,15 @@
     "cluster_coherent": false,
     "cluster_significance": 2,
     "cluster_summary_for": "6dddf90984997240:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -4386,15 +4297,15 @@
     "status": "seen",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139",
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139",
     "sector": "gambling"
   },
   {
@@ -4650,15 +4561,15 @@
     "status": "seen",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139",
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139",
     "sector": "gambling"
   },
   {
@@ -5064,15 +4975,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8932c6012be5f9f4:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -5143,15 +5054,15 @@
     "status": "seen",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139",
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139",
     "sector": "gambling"
   },
   {
@@ -5187,15 +5098,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -5281,15 +5192,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "615cd328b3491de8:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -5321,15 +5232,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "615cd328b3491de8:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -5365,15 +5276,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -5409,15 +5320,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -5453,15 +5364,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling"
   },
   {
@@ -5484,15 +5395,16 @@
     "status": "seen",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139",
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139",
     "sector": "gambling"
   },
   {
@@ -5739,15 +5651,15 @@
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139",
     "sector": "gambling",
     "cluster_summary": "Casino MK Limited faced a winding-up petition in October, followed by Luxury Leisure MK Limited entering liquidation in December. The shared 'MK' naming and timing suggest both entities relate to the same Milton Keynes casino operation, pointing to a corporate restructuring or collapse within the Luxury Leisure group.",
     "cluster_pattern_type": "escalation",
@@ -5962,15 +5874,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "9927f864c5afa5be7ad5c9ede426cbedf935eac20539b9b7bad9310c908d52ec",
@@ -5997,15 +5909,15 @@
     "sector": "gambling",
     "canonical_category": "Licence action",
     "theme_id": "Licence action",
-    "theme_summary": "The Gambling Commission suspended two operator licences in September 2026 — Tom Horn Gaming and Targetlocal — before moving to revoke two personal licences, Solange Juellato De Sa Nogueira in October and Saha Santanu in November, extending enforcement from corporate to individual level.",
+    "theme_summary": "The Gambling Commission moved from suspending Targetlocal Ltd's operating licence in September to a run of personal licence revocations through October, November and December, with Santanu Saha's case appearing twice under different name orderings.",
     "theme_key_points": [
-      "Tom Horn Gaming Limited licence suspended 8 September 2026, score 72, the highest-weighted action in the run",
-      "Targetlocal Ltd suspended 21 September 2026, two weeks after Tom Horn Gaming",
-      "Personal licence revocations follow in October and November: De Sa Nogueira then Saha Santanu",
-      "Enforcement shifts from supplier-level suspensions to individual licence revocations over a two-month span"
+      "Targetlocal Ltd licence suspended 21 September 2026, the only corporate action in the group",
+      "Solange Juellato De Sa Nogueira's personal licence revoked 5 October 2026",
+      "Santanu Saha revoked twice in Commission records: 3 November and again 4 December 2026",
+      "Four enforcement actions land in consecutive months from September to December, one per month"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Licence action:8af2785356e9:067ec139"
+    "theme_summary_for": "Licence action:a3494b787a9b:067ec139"
   },
   {
     "id": "a5731280fc4b1307970efa0ac2d29d044c50848eca0fc08912f2a8983d64ff1a",
@@ -6068,15 +5980,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b36ad0533035e18f:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "a97d57eac7dc20b51ed80d5037cdd682518c08f405192148367ec3d07423164b",
@@ -6103,15 +6015,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "f01d8ce85fe242117a172ad8c81fd0112b8ebfea315409d382a5c210b323f21b",
@@ -6276,15 +6188,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "b62b756b1db92b8752b9271c4f6b945dc44c831cae242983ee56c04f26c95300",
@@ -6313,15 +6225,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139",
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139",
     "cluster_summary": "UK parliamentary answers confirm remote betting duty climbing to 25% for greyhound racing and Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, squeezing bookmaker margins and the levy funding that underpins greyhound racing.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
@@ -6353,15 +6265,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "a623126320941320f0fc432f8cc231e7978c0fc33c6f765308b982144188af38",
@@ -6458,15 +6370,16 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139"
   },
   {
     "id": "2096805c867cf79806dab968636ccf5494ac842066650c9faafaf2172f8f5a5c",
@@ -6495,15 +6408,16 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139"
   },
   {
     "id": "c5e12ac52260cd0cd9f43b60e96acd083a95918d6bc3894741fe76dcbae148cb",
@@ -6532,15 +6446,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "d5e3708b4f793336ba8acaf92623ad4bf0a477633dfff8df7c574ecad119a9c6",
@@ -6821,15 +6735,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "60372307d53d27e2b717b6f3b89342545dd8e8da6affc0e2b8172fe830352e2f",
@@ -6891,15 +6805,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "ed13c7f12a675df231a276bad5577478397540c56d90be1f10760584ee38796b",
@@ -6926,15 +6840,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "edbf4251d07e8b0a98c8078b3a46f574a0b0c248118ac499596399cfb74e5c1f",
@@ -7158,15 +7072,16 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139"
   },
   {
     "id": "22ea2d12dd7861ac26e69b133d889a43a036ed2fb2e6b0414d5b46c50771b2e1",
@@ -7262,15 +7177,15 @@
     "cluster_coherent": false,
     "cluster_significance": 25,
     "cluster_summary_for": "09ce3c86704682e4:cecdc011",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "baeeee272e9cd6a698e2f9668de094034fc0873fb6eff941d6e734602b69651c",
@@ -7447,15 +7362,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "58be0e224fc22784fb5ba1d65bf675d14390e07cc8c4072b7376f6186040e143",
@@ -7484,15 +7399,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "76b515f1cdffaf8a34a357798a692e1aa2aa8afe260e862b19005cd71cfc7078",
@@ -7590,15 +7505,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "4774be45ff27089f14de89fc3207d2a7bce37201955692bca133717cac2eefd3",
@@ -7830,15 +7745,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "1b3b88cd9371d643e2b73668436d384289999f90fd9df7d4ccfeff40fd82c1d9",
@@ -7870,15 +7785,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "5c573b30cdd0f8c21cf2f3340c2c4ca670fbac855c4f24394dc2f5a44d331376",
@@ -7910,15 +7825,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "24a2d627cf26fa8b1c93f72fc95d0a927f5507f0604c659ca3e395a9c2a5d7e2",
@@ -7945,15 +7860,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "3dac43cc26234388e050cdaeba4d721387df59de06d1e2c2094f4e2a946b6e48",
@@ -7985,15 +7900,15 @@
     "cluster_coherent": true,
     "cluster_significance": 72,
     "cluster_summary_for": "c5bd0d1dd0b17cf3:cecdc011",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "adb7ab775eed1f64430af5188c1e5913efb3fc764a4cc619eb18b5c50904890e",
@@ -8025,15 +7940,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "aeb0be1faf358760:cecdc011",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "f9b4cfada04a97d7a92827fb410342dedef726e1c3228a6c2017801b4e995d3e",
@@ -8095,15 +8010,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "0a77273326c90369f3c289413e8665e1e2946dc4961a49efdb56eab85f846187",
@@ -8693,15 +8608,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "4342a6f47e724300:cecdc011",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "ea37b1ba17771d6d5d195d829ccc01f73e7eb76064260043eb7d98f4230142c0",
@@ -8793,15 +8708,16 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139"
   },
   {
     "id": "a64004c12540f01ba1a001eb3ba18dc01846c5f32d6be43bcac8cb9dae98326e",
@@ -8830,15 +8746,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "ed837e6b9fe07c84f125dd8f7ca75b92a3aa842d8d65a554b70f9d8dcc5221a5",
@@ -8938,15 +8854,16 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139"
   },
   {
     "id": "30e35f2edf15c6d88a6d429c3e2693332710aa66a6b31ac44282fe26114f4716",
@@ -8978,15 +8895,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "b608567cde6d0c6c:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "88a038ddb808d4a67bd9e6867db0bc277e8a6ee193cb580a9cdc11c98920653d",
@@ -9018,15 +8935,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "b608567cde6d0c6c:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "93354ae9de21beb493129c85d99c7ee4607dcd45f3c14056cc26bd992bbce5b4",
@@ -9156,15 +9073,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b36ad0533035e18f:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "4397adc33d380c39bf3e472fcffbe8ecd6042ad132fd1b011659b7d4526a55c2",
@@ -9254,15 +9171,15 @@
     "sector": "gambling",
     "canonical_category": "Licence action",
     "theme_id": "Licence action",
-    "theme_summary": "The Gambling Commission suspended two operator licences in September 2026 — Tom Horn Gaming and Targetlocal — before moving to revoke two personal licences, Solange Juellato De Sa Nogueira in October and Saha Santanu in November, extending enforcement from corporate to individual level.",
+    "theme_summary": "The Gambling Commission moved from suspending Targetlocal Ltd's operating licence in September to a run of personal licence revocations through October, November and December, with Santanu Saha's case appearing twice under different name orderings.",
     "theme_key_points": [
-      "Tom Horn Gaming Limited licence suspended 8 September 2026, score 72, the highest-weighted action in the run",
-      "Targetlocal Ltd suspended 21 September 2026, two weeks after Tom Horn Gaming",
-      "Personal licence revocations follow in October and November: De Sa Nogueira then Saha Santanu",
-      "Enforcement shifts from supplier-level suspensions to individual licence revocations over a two-month span"
+      "Targetlocal Ltd licence suspended 21 September 2026, the only corporate action in the group",
+      "Solange Juellato De Sa Nogueira's personal licence revoked 5 October 2026",
+      "Santanu Saha revoked twice in Commission records: 3 November and again 4 December 2026",
+      "Four enforcement actions land in consecutive months from September to December, one per month"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Licence action:8af2785356e9:067ec139"
+    "theme_summary_for": "Licence action:a3494b787a9b:067ec139"
   },
   {
     "id": "7b4316c5f5bda643ae3b737a8706d4155e51ef8a8ac5a46ead9b303ac7cb6c20",
@@ -9317,15 +9234,16 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139"
   },
   {
     "id": "095a980aefa514fb5b6e814463d8f22f8af19bcadbbc5f0ed22296adc598c7c9",
@@ -9715,16 +9633,16 @@
     "newsworthiness_score": 8,
     "why_it_matters": "A real estate agency's liquidation appears unrelated to the gambling sector and has minimal relevance to industry journalists.",
     "category": "Insolvency",
-    "cluster_id": "2d008e50c86a42d8",
+    "cluster_id": "24396bed9040af5a",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": null,
-    "cluster_summary": "Two Gazette notices record winding-up proceedings against Team N Limited, a company with no apparent tie to gambling or gaming — the entries describe a real estate agency insolvency rather than an operator event.",
+    "cluster_summary": "Gazette filings show winding-up notices against Team N Limited, a real estate agency with no clear tie to gambling operations. One later filing frames it as supply-chain-adjacent, but the underlying entity and facts remain unrelated to the sector.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
-    "cluster_significance": 3,
-    "cluster_summary_for": "2d008e50c86a42d8:cecdc011"
+    "cluster_significance": 5,
+    "cluster_summary_for": "24396bed9040af5a:cecdc011"
   },
   {
     "id": "34335bf944cdbdc119d40c6e38677ac31958a0e5191008618b6b91bf4e726979",
@@ -9748,16 +9666,16 @@
     "newsworthiness_score": 3,
     "why_it_matters": "This winding-up notice concerns a company with no apparent connection to the gambling or gaming industry.",
     "category": "Insolvency",
-    "cluster_id": "2d008e50c86a42d8",
+    "cluster_id": "24396bed9040af5a",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": null,
-    "cluster_summary": "Two Gazette notices record winding-up proceedings against Team N Limited, a company with no apparent tie to gambling or gaming — the entries describe a real estate agency insolvency rather than an operator event.",
+    "cluster_summary": "Gazette filings show winding-up notices against Team N Limited, a real estate agency with no clear tie to gambling operations. One later filing frames it as supply-chain-adjacent, but the underlying entity and facts remain unrelated to the sector.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
-    "cluster_significance": 3,
-    "cluster_summary_for": "2d008e50c86a42d8:cecdc011"
+    "cluster_significance": 5,
+    "cluster_summary_for": "24396bed9040af5a:cecdc011"
   },
   {
     "id": "8768ed849537b97ed3520b290778abbbd85b47d31f3bc732428cbf231341fce6",
@@ -9823,15 +9741,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "93bc67987c9cd58219f6f07f9ca5c25f34544b0a2829446eb14fb125e6c55f04",
@@ -9858,15 +9776,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "d8642480d0476b6db181d1e49537e1e921b912226b7de4f3f876b5e06c6e807b",
@@ -10221,15 +10139,15 @@
     "cluster_coherent": true,
     "cluster_significance": 30,
     "cluster_summary_for": "31f148808f0e22ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "dca16ff30cc6d08b02be02eb95f4312f3cf1c3dd145d796216db8de40d32f192",
@@ -10261,15 +10179,15 @@
     "cluster_coherent": true,
     "cluster_significance": 30,
     "cluster_summary_for": "31f148808f0e22ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "de2977a5e11bbca30f6cd14adc150d1ebcb3b8c73e1a8a88bc957ef94467c135",
@@ -10362,15 +10280,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "BGC's lobbying campaign against gambling tax rises ran from September through November, but the Autumn Budget confirmed the increases anyway: Remote Betting Duty rises to 25% and Machine Games Duty rises from 20% to 25% on higher-stake machines from 2027. Entain, Rank and Betfred have since issued financial statements or announced closures tied to the changes.",
+    "theme_summary": "Gambling tax policy moved from lobbying to confirmed action between September and November 2026: the Budget set Machine Games Duty rising from 20% to 25% on higher-stake machines and remote betting duty at 25%, excluding horseracing but hitting greyhound tracks. Operators Entain and Rank issued formal market statements, and Betfred has since closed more shops.",
     "theme_key_points": [
-      "Horseracing is exempted from the 25% Remote Betting Duty rise but greyhound racing is not, per parliamentary answers on 14 and 21 October.",
-      "BGC cited bet365, Flutter and Betfred job cuts in near-weekly statements from September through November to oppose further rises.",
-      "Entain (28 Oct) and Rank Group (29 Oct) issued formal RNS statements on the Budget's financial impact within a day of each other.",
-      "Betfred announced further shop closures on 20 November, after the tax rises had already been confirmed in the Budget."
+      "BGC published near-weekly warnings from 21 Sept to 28 Oct, escalating in frequency ahead of the Budget.",
+      "Budget (28 Oct) confirmed MGD rising from 20% to 25% on Category B machines from April 2027.",
+      "Remote betting duty set at 25% applies to greyhound racing (Romford cited) while horseracing is exempted.",
+      "Entain and Rank both filed LSE RNS statements on the tax rises; Betfred announced further closures by 20 November."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:31eb477a254d:067ec139"
+    "theme_summary_for": "Tax and levy:e83f6cc32586:067ec139"
   },
   {
     "id": "72b3b65e8867fd1ae5214b85e52e83dcd9754ff751b89022b39e21cabfaf583a",
@@ -10586,15 +10504,16 @@
     "sector": "gambling",
     "canonical_category": "Illegal gambling",
     "theme_id": "Illegal gambling",
-    "theme_summary": "Enforcement against unlicensed gambling operators intensified through autumn 2026, with Gambling Commission raids, arrests and sentencing running alongside a shift toward seizing illegal operators' financial assets. Parliament repeatedly questioned the Illegal Gambling Taskforce, while BGC data put black-market betting at roughly £500m during jump racing season alone.",
+    "theme_summary": "Enforcement against unlicensed gambling has intensified since September, with Gambling Commission raids, arrests and a sentencing, followed by a November shift toward seizing illegal operators' profits and assets. Parliament has repeatedly questioned the Illegal Gambling Taskforce's scope, while the BGC pushes figures on black-market betting around racing's St Leger and jump season.",
     "theme_key_points": [
-      "Gambling Commission seized £20,000 and made four arrests on 23 September; two men sentenced over an illegal gambling den on 5 October.",
-      "Commission announced a shift to asset seizure against illegal gambling profits on 9 November, following new survey data published 5 November.",
-      "BGC put black-market jump racing bets at £500m (13 November) after earlier flagging St Leger's 250th anniversary as a black-market target.",
-      "Parliament raised the Illegal Gambling Taskforce in written questions on 9 October and 23 November, and separately scrutinised crypto platform Tether.bet."
+      "20 September raids yielded four arrests and £20,000 seized; two men sentenced over an illegal gambling den on 5 October",
+      "9 November: Gambling Commission announces move to target illegal gambling profits and assets directly",
+      "Crypto platform Tether.bet named in a parliamentary written question on 9 October alongside Taskforce queries",
+      "BGC estimates black-market bets at half a billion pounds for jump racing season, following earlier St Leger warning",
+      "Parliament raised the Illegal Gambling Taskforce's structure three times between 9 October and 23 November"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:122706703b31:067ec139"
+    "theme_summary_for": "Illegal gambling:479d2a51f931:067ec139"
   },
   {
     "id": "af8c5c3a276ab5517077f3e789acea81e1da81dea4a85e6676e3bc0c5705fbb6",
@@ -11046,15 +10965,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "35d8a28f0c771548:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "98b49384263a409561d8c4b8203159123643ea03315d04a443710ae4a5f48eda",
@@ -11088,15 +11007,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "35d8a28f0c771548:cecdc011",
-    "theme_summary": "Insolvency filings have hit twenty UK gambling-linked firms since mid-September, running from racing data supplier Equusform through casino operators Casino MK and Luxury Leisure MK to licensed bookmakers Bet St George and Bresbet. The pace has not slowed since an October cluster of corporate-group collapses, with fresh filings still landing into December.",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed winding-up notices on the same day, 1 October 2026",
-      "Bet St George entered administration 12 October, followed by Bresbet on 10 November — both licensed betting operators",
-      "Gaming International Limited logged three separate Gazette entries on 28 October, suggesting overlapping creditor and liquidation processes",
-      "Luxury Leisure MK's casino and gaming-machine subsidiaries both wound up on 2 December, pointing to group-wide restructuring"
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8529decc1207:067ec139"
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   },
   {
     "id": "ea0fe290fb2866ca09691d60161131f02d0af8558354052d6b1c5b6898925cce",
@@ -11123,5 +11042,117 @@
     "sector": "gambling",
     "canonical_category": "Other",
     "theme_id": null
+  },
+  {
+    "id": "a5f4169fbcfae422c2bc24d6a6a7af1fd73fcccfec70d507c3851988068f7ff1",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/public-register/regulatory-action/detail/355",
+    "title": "Saha, Santanu",
+    "raw_summary": "Sanction: Revoked",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-07T07:19:50.976033+00:00",
+    "signal_type": "regulatory",
+    "entities": [
+      "Saha, Santanu"
+    ],
+    "canonical_entities": [
+      "Saha, Santanu"
+    ],
+    "newsworthiness_score": 45,
+    "why_it_matters": "A personal gambling licence revocation signals Gambling Commission enforcement against an individual, relevant to compliance teams tracking regulatory action.",
+    "category": "Licence action",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Licence action",
+    "theme_id": "Licence action",
+    "theme_summary": "The Gambling Commission moved from suspending Targetlocal Ltd's operating licence in September to a run of personal licence revocations through October, November and December, with Santanu Saha's case appearing twice under different name orderings.",
+    "theme_key_points": [
+      "Targetlocal Ltd licence suspended 21 September 2026, the only corporate action in the group",
+      "Solange Juellato De Sa Nogueira's personal licence revoked 5 October 2026",
+      "Santanu Saha revoked twice in Commission records: 3 November and again 4 December 2026",
+      "Four enforcement actions land in consecutive months from September to December, one per month"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Licence action:a3494b787a9b:067ec139"
+  },
+  {
+    "id": "359ef988b4095cdd45cd7e63a3ab9bc69210088b12e2c4fef56f3652055165be",
+    "source": "gazette",
+    "source_id": "5268016",
+    "source_url": "https://www.thegazette.co.uk/notice/5268016",
+    "title": "CLUB GAMING LIMITED",
+    "raw_summary": "Petitions to Wind Up (Companies): …Court of Justice (Chancery Division) Companies Court No CR-2026-008510 of 2026 In the Matter of CLUB GAMING LIMITED …",
+    "published_at": "2026-12-04T13:20:32+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-07T07:19:50.976757+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Club Gaming Limited"
+    ],
+    "canonical_entities": [
+      "Club Gaming"
+    ],
+    "newsworthiness_score": 55,
+    "why_it_matters": "A winding-up petition against a gambling operator signals potential financial distress affecting creditors, staff and licensing status.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": "Insolvency",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
+    "theme_key_points": [
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
+  },
+  {
+    "id": "43aa04cfdcd4dab61226185d2cf09ab22861b502c104fa1835dacf646a50d71a",
+    "source": "gazette",
+    "source_id": "5268004",
+    "source_url": "https://www.thegazette.co.uk/notice/5268004",
+    "title": "TEAM N LIMITED",
+    "raw_summary": "Petitions to Wind Up (Companies): …376, of CMB PARTNERS UK LTD, 49 Tabernacle Street, London, EC2A 4AA (formerly at Woodgate House, 2-8 Games Road, Cockfosters, Herts, England, EN4 9HN) …",
+    "published_at": "2026-12-04T13:20:16+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-07T07:19:50.976760+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "TEAM N LIMITED",
+      "CMB PARTNERS UK LTD"
+    ],
+    "canonical_entities": [
+      "TEAM N",
+      "CMB PARTNERS"
+    ],
+    "newsworthiness_score": 20,
+    "why_it_matters": "A winding-up petition signals financial distress at a company linked to the gambling sector supply chain.",
+    "category": "Insolvency",
+    "cluster_id": "24396bed9040af5a",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": "Insolvency",
+    "cluster_summary": "Gazette filings show winding-up notices against Team N Limited, a real estate agency with no clear tie to gambling operations. One later filing frames it as supply-chain-adjacent, but the underlying entity and facts remain unrelated to the sector.",
+    "cluster_pattern_type": "unrelated",
+    "cluster_coherent": false,
+    "cluster_significance": 5,
+    "cluster_summary_for": "24396bed9040af5a:cecdc011",
+    "theme_summary": "Insolvency filings against UK gambling-linked companies have run almost weekly since mid-September, spanning betting operators, casinos, machine suppliers and gaming studios. Bet St George and Bresbet both entered administration, while Club Gaming, Casino MK and Luxury Leisure MK face winding-up petitions, pointing to stress across land-based and licensed betting operations.",
+    "theme_key_points": [
+      "Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration as licensed betting operators",
+      "Multilinea Developments and Multilinea Leeds, the latter formerly Global Gaming Ventures (Leeds), wound up on the same day, 1 Oct",
+      "Luxury Leisure MK filed two separate liquidation notices on 2 Dec covering its casino and gaming-machine subsidiaries",
+      "Filing pace accelerated from single events in September to multiple companies per week by November-December, including Club Gaming's 4 Dec petition scoring 55"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:ff921ad48f64:067ec139"
   }
 ]

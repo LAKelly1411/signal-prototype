@@ -12816,5 +12816,96 @@
     "theme_direction": "building",
     "theme_summary_for": "Licence action:22cbc852d0ff:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "7e0766a82ca991a74c34ac9cfec919112c76b1fb7e822f45c8eaba824f628890",
+    "source": "gazette",
+    "source_id": "5186862",
+    "source_url": "https://www.thegazette.co.uk/notice/5186862",
+    "title": "MAB BOOKMAKERS LIMITED",
+    "raw_summary": "Appointment of Liquidators: …kers Limited by virtue of the deemed consent procedure. The nature of the business of the company is Gambling and betting activities. …",
+    "published_at": "2026-08-07T12:01:15+00:00",
+    "ingested_at": "2026-08-10T06:18:31.126197+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "MAB Bookmakers Limited"
+    ],
+    "newsworthiness_score": 35,
+    "why_it_matters": "A licensed bookmaker entering liquidation signals possible operator exit, affecting staff, creditors and market consolidation in UK betting.",
+    "category": "insolvency/liquidation",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "MAB Bookmakers"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "MAB Bookmakers Limited faced a winding-up petition in May 2026 and by August had entered liquidation. The progression points to a licensed UK bookmaker exiting the market, with implications for staff, creditors and betting-shop consolidation.",
+    "cluster_pattern_type": "escalation",
+    "cluster_coherent": true,
+    "cluster_significance": 45,
+    "cluster_summary_for": "0f2d325e6abed882:cecdc011",
+    "theme_summary": "Insolvency filings have run through UK gambling since early August, touching bookmakers, casinos, compliance advisers and gaming-machine suppliers alike. The pace has quickened through October, with Multilinea's Leeds and Developments arms, Carnaby Gaming Machines, Casino MK, Bet St George and Gaming International all filing within weeks of each other.",
+    "theme_key_points": [
+      "Multilinea Leeds traded previously as Global Gaming Ventures (Leeds), linking its collapse to an earlier operator identity",
+      "Equusform's creditors' meetings (Sept 18) and liquidation (Oct 1) point to strain reaching racing data suppliers, not just operators",
+      "Casino MK (Oct 9) and Bet St George (Oct 12) mark land-based casino and betting operators hit within days of each other",
+      "October alone produced nine separate filings across six companies, the sharpest concentration since the first MAB Bookmakers case in August"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:a30ca4818509:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "ece54cd62ef31a281b69aa785bb7b9ca4ca487b89b33b694486085e0a3008c7a",
+    "source": "gazette",
+    "source_id": "5186864",
+    "source_url": "https://www.thegazette.co.uk/notice/5186864",
+    "title": "NOVELTY CARE UK LTD",
+    "raw_summary": "Petitions to Wind Up (Companies): …ue & Customs HMRC Legal Group Queen Elizabeth House, Edinburgh for Petitioner Ref: Scotland/1203995/ …",
+    "published_at": "2026-08-07T12:01:17+00:00",
+    "ingested_at": "2026-08-10T06:18:31.126263+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Novelty Care UK Ltd",
+      "HM Revenue & Customs"
+    ],
+    "newsworthiness_score": 5,
+    "why_it_matters": "A non-gambling care company facing an HMRC winding-up petition has no relevance to the gambling sector.",
+    "category": "winding-up petition",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Novelty Care",
+      "HM Revenue & Customs"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "sector": "gambling"
+  },
+  {
+    "id": "34d9d81eb7a15bf083de17fd40b533249b21b14be4b9e651bc5393feccba6d04",
+    "source": "gazette",
+    "source_id": "5188258",
+    "source_url": "https://www.thegazette.co.uk/notice/5188258",
+    "title": "MEDLAND ASSOCIATES LIMITED/n ",
+    "raw_summary": "Petitions to Wind Up (Companies): In the COUNTY COURT AT BRIGHTON No 0062 of 2026 In the Matter of MEDLAND ASSOCIATES LIMITED (Company Number 07169977 ) and in the Matter of the INSOLVENCY ACT 1986 A petition to wind up the above-name…",
+    "published_at": "2026-08-07T14:30:28+00:00",
+    "ingested_at": "2026-08-10T06:18:31.126580+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Medland Associates Limited"
+    ],
+    "newsworthiness_score": 5,
+    "why_it_matters": "A winding-up petition against an unidentified company has no clear connection to the UK gambling sector.",
+    "category": "winding-up petition",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Medland Associates"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "sector": "gambling"
   }
 ]
