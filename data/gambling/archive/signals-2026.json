@@ -12907,5 +12907,39 @@
     "canonical_category": "Insolvency",
     "theme_id": null,
     "sector": "gambling"
+  },
+  {
+    "id": "079a6dde051b38cb60380f737152e47150258f521ada9c3ae47750c1f8fe047d",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/news/article/commission-supports-police-action-targeting-illegal-gambling-activity",
+    "title": "Commission supports police action targeting illegal gambling activity",
+    "raw_summary": "",
+    "published_at": "2026-08-10T00:00:00+00:00",
+    "ingested_at": "2026-08-10T10:19:00.654099+00:00",
+    "signal_type": "enforcement",
+    "entities": [
+      "Gambling Commission"
+    ],
+    "newsworthiness_score": 58,
+    "why_it_matters": "Shows regulator actively backing police action against unlicensed operators, signalling continued crackdown on the black market.",
+    "category": "illegal gambling enforcement",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Gambling Commission"
+    ],
+    "canonical_category": "Illegal gambling",
+    "theme_id": null,
+    "theme_summary": "Gambling Commission enforcement against unlicensed operators has run continuously since August, with arrests, seizures and a sentencing, while parliamentary scrutiny of the Illegal Gambling Taskforce and named platforms like Tether.bet intensified through October. BGC warnings have escalated from a £1bn Premier League black market forecast to a $50bn global estimate.",
+    "theme_key_points": [
+      "Gambling Commission made four arrests and seized £20,000 in raids on 2026-09-23, then secured a sentencing by 2026-10-05",
+      "Three parliamentary written questions landed on a single day, 2026-10-09, including one naming crypto platform Tether.bet directly",
+      "BGC escalated its black-market framing from £1bn Premier League betting (Aug 24) to a $50bn global estimate (Sept 7) to St Leger's 250th anniversary (Sept 14)",
+      "Gambling Commission issued new survey data on 2026-11-05 to guide future illegal gambling enforcement priorities"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Illegal gambling:b84cd7e7d0c8:067ec139",
+    "sector": "gambling"
   }
 ]

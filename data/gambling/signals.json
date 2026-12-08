@@ -1,39 +1,5 @@
 [
   {
-    "id": "079a6dde051b38cb60380f737152e47150258f521ada9c3ae47750c1f8fe047d",
-    "source": "gambling_commission",
-    "source_id": null,
-    "source_url": "https://www.gamblingcommission.gov.uk/news/article/commission-supports-police-action-targeting-illegal-gambling-activity",
-    "title": "Commission supports police action targeting illegal gambling activity",
-    "raw_summary": "",
-    "published_at": "2026-08-10T00:00:00+00:00",
-    "ingested_at": "2026-08-10T10:19:00.654099+00:00",
-    "signal_type": "enforcement",
-    "entities": [
-      "Gambling Commission"
-    ],
-    "newsworthiness_score": 58,
-    "why_it_matters": "Shows regulator actively backing police action against unlicensed operators, signalling continued crackdown on the black market.",
-    "category": "illegal gambling enforcement",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "Gambling Commission"
-    ],
-    "canonical_category": "Illegal gambling",
-    "theme_id": null,
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators has run continuously since August, with arrests, seizures and a sentencing, while parliamentary scrutiny of the Illegal Gambling Taskforce and named platforms like Tether.bet intensified through October. BGC warnings have escalated from a £1bn Premier League black market forecast to a $50bn global estimate.",
-    "theme_key_points": [
-      "Gambling Commission made four arrests and seized £20,000 in raids on 2026-09-23, then secured a sentencing by 2026-10-05",
-      "Three parliamentary written questions landed on a single day, 2026-10-09, including one naming crypto platform Tether.bet directly",
-      "BGC escalated its black-market framing from £1bn Premier League betting (Aug 24) to a $50bn global estimate (Sept 7) to St Leger's 250th anniversary (Sept 14)",
-      "Gambling Commission issued new survey data on 2026-11-05 to guide future illegal gambling enforcement priorities"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:b84cd7e7d0c8:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "eac48fb8f29544fc98efb7701a052a01f2e27dd5c00c51183b7dc96632dbc8ab",
     "source": "dcms",
     "source_id": null,
@@ -2316,7 +2282,7 @@
     "newsworthiness_score": 15,
     "why_it_matters": "A winding-up resolution signals company failure, but no clear gambling-industry link is evident from this notice.",
     "category": "Insolvency",
-    "cluster_id": "edf19d5cf7d29ad2",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": null,
@@ -2347,7 +2313,7 @@
     "newsworthiness_score": 8,
     "why_it_matters": "A liquidator appointment for a company with no clear gambling-sector link has minimal relevance to the UK gambling trade audience.",
     "category": "Insolvency",
-    "cluster_id": "edf19d5cf7d29ad2",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": null,
@@ -2409,7 +2375,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Advertising ruling",
-    "theme_id": "Advertising ruling",
+    "theme_id": null,
     "theme_summary": "The ASA has upheld five rulings against UK gambling operators and affiliates between September and November 2026, covering irresponsible targeting, youth protection breaches and misleading profit claims. Only White Hat Gaming's Casimba and Grand Ivy ads were cleared. The spread across affiliates, data apps and operators points to compliance gaps beyond any single business model.",
     "theme_key_points": [
       "Five upheld rulings across six months: Smart Gravity, Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk, Casumo",
@@ -3512,15 +3478,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "3cae1668c5f7e0c6:cecdc011",
-    "theme_summary": "The ASA has upheld five rulings against UK gambling operators and affiliates between September and November 2026, covering irresponsible targeting, youth protection breaches and misleading profit claims. Only White Hat Gaming's Casimba and Grand Ivy ads were cleared. The spread across affiliates, data apps and operators points to compliance gaps beyond any single business model.",
+    "theme_summary": "The ASA upheld four complaints against gambling advertisers between September and November 2026, covering youth protection, misleading profit claims, irresponsible targeting and socially irresponsible content. Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk and Casumo were all found in breach, while White Hat Gaming's Casimba and Grand Ivy ads were cleared.",
     "theme_key_points": [
-      "Five upheld rulings across six months: Smart Gravity, Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk, Casumo",
-      "Midnite breached youth protection rules using an under-25 model in a TikTok ad (16 Sept 2026)",
-      "AI Scorecast's ruling (14 Oct) centred on misleading claims of guaranteed betting profits, not targeting",
-      "Two affiliate sites (top10onlinecasinoreviews.co.uk, bestbookiesandbettingsites.co.uk) hit for irresponsible paid search targeting"
+      "Midnite (Dribble Media) upheld 16 September for using an under-25 model in a TikTok gambling ad",
+      "AI Scorecast (HRY Games) upheld 14 October over claims implying guaranteed betting profits",
+      "Affiliate Optival's bestbookiesandbettingsites.co.uk upheld 28 October for irresponsibly targeted paid search ads",
+      "Casumo (Recro Ltd) upheld 11 November for encouraging socially irresponsible gambling"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:d382a57abe62:067ec139",
+    "theme_summary_for": "Advertising ruling:a9ae3536076e:067ec139",
     "sector": "gambling"
   },
   {
@@ -3551,15 +3517,15 @@
     "status": "seen",
     "canonical_category": "Advertising ruling",
     "theme_id": "Advertising ruling",
-    "theme_summary": "The ASA has upheld five rulings against UK gambling operators and affiliates between September and November 2026, covering irresponsible targeting, youth protection breaches and misleading profit claims. Only White Hat Gaming's Casimba and Grand Ivy ads were cleared. The spread across affiliates, data apps and operators points to compliance gaps beyond any single business model.",
+    "theme_summary": "The ASA upheld four complaints against gambling advertisers between September and November 2026, covering youth protection, misleading profit claims, irresponsible targeting and socially irresponsible content. Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk and Casumo were all found in breach, while White Hat Gaming's Casimba and Grand Ivy ads were cleared.",
     "theme_key_points": [
-      "Five upheld rulings across six months: Smart Gravity, Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk, Casumo",
-      "Midnite breached youth protection rules using an under-25 model in a TikTok ad (16 Sept 2026)",
-      "AI Scorecast's ruling (14 Oct) centred on misleading claims of guaranteed betting profits, not targeting",
-      "Two affiliate sites (top10onlinecasinoreviews.co.uk, bestbookiesandbettingsites.co.uk) hit for irresponsible paid search targeting"
+      "Midnite (Dribble Media) upheld 16 September for using an under-25 model in a TikTok gambling ad",
+      "AI Scorecast (HRY Games) upheld 14 October over claims implying guaranteed betting profits",
+      "Affiliate Optival's bestbookiesandbettingsites.co.uk upheld 28 October for irresponsibly targeted paid search ads",
+      "Casumo (Recro Ltd) upheld 11 November for encouraging socially irresponsible gambling"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:d382a57abe62:067ec139",
+    "theme_summary_for": "Advertising ruling:a9ae3536076e:067ec139",
     "sector": "gambling"
   },
   {
@@ -6125,15 +6091,15 @@
     "sector": "gambling",
     "canonical_category": "Advertising ruling",
     "theme_id": "Advertising ruling",
-    "theme_summary": "The ASA has upheld five rulings against UK gambling operators and affiliates between September and November 2026, covering irresponsible targeting, youth protection breaches and misleading profit claims. Only White Hat Gaming's Casimba and Grand Ivy ads were cleared. The spread across affiliates, data apps and operators points to compliance gaps beyond any single business model.",
+    "theme_summary": "The ASA upheld four complaints against gambling advertisers between September and November 2026, covering youth protection, misleading profit claims, irresponsible targeting and socially irresponsible content. Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk and Casumo were all found in breach, while White Hat Gaming's Casimba and Grand Ivy ads were cleared.",
     "theme_key_points": [
-      "Five upheld rulings across six months: Smart Gravity, Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk, Casumo",
-      "Midnite breached youth protection rules using an under-25 model in a TikTok ad (16 Sept 2026)",
-      "AI Scorecast's ruling (14 Oct) centred on misleading claims of guaranteed betting profits, not targeting",
-      "Two affiliate sites (top10onlinecasinoreviews.co.uk, bestbookiesandbettingsites.co.uk) hit for irresponsible paid search targeting"
+      "Midnite (Dribble Media) upheld 16 September for using an under-25 model in a TikTok gambling ad",
+      "AI Scorecast (HRY Games) upheld 14 October over claims implying guaranteed betting profits",
+      "Affiliate Optival's bestbookiesandbettingsites.co.uk upheld 28 October for irresponsibly targeted paid search ads",
+      "Casumo (Recro Ltd) upheld 11 November for encouraging socially irresponsible gambling"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:d382a57abe62:067ec139"
+    "theme_summary_for": "Advertising ruling:a9ae3536076e:067ec139"
   },
   {
     "id": "385ddcdd94383bdf9f9d8b677ebac7bb32398d68f53d93cfd4f74f5bc64f44cc",
@@ -7643,15 +7609,15 @@
     "sector": "gambling",
     "canonical_category": "Advertising ruling",
     "theme_id": "Advertising ruling",
-    "theme_summary": "The ASA has upheld five rulings against UK gambling operators and affiliates between September and November 2026, covering irresponsible targeting, youth protection breaches and misleading profit claims. Only White Hat Gaming's Casimba and Grand Ivy ads were cleared. The spread across affiliates, data apps and operators points to compliance gaps beyond any single business model.",
+    "theme_summary": "The ASA upheld four complaints against gambling advertisers between September and November 2026, covering youth protection, misleading profit claims, irresponsible targeting and socially irresponsible content. Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk and Casumo were all found in breach, while White Hat Gaming's Casimba and Grand Ivy ads were cleared.",
     "theme_key_points": [
-      "Five upheld rulings across six months: Smart Gravity, Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk, Casumo",
-      "Midnite breached youth protection rules using an under-25 model in a TikTok ad (16 Sept 2026)",
-      "AI Scorecast's ruling (14 Oct) centred on misleading claims of guaranteed betting profits, not targeting",
-      "Two affiliate sites (top10onlinecasinoreviews.co.uk, bestbookiesandbettingsites.co.uk) hit for irresponsible paid search targeting"
+      "Midnite (Dribble Media) upheld 16 September for using an under-25 model in a TikTok gambling ad",
+      "AI Scorecast (HRY Games) upheld 14 October over claims implying guaranteed betting profits",
+      "Affiliate Optival's bestbookiesandbettingsites.co.uk upheld 28 October for irresponsibly targeted paid search ads",
+      "Casumo (Recro Ltd) upheld 11 November for encouraging socially irresponsible gambling"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:d382a57abe62:067ec139"
+    "theme_summary_for": "Advertising ruling:a9ae3536076e:067ec139"
   },
   {
     "id": "c91f8ffd97517312c9bfd898b497cabad9122751ddc513bfdd9009051b572005",
@@ -9110,15 +9076,15 @@
     "sector": "gambling",
     "canonical_category": "Advertising ruling",
     "theme_id": "Advertising ruling",
-    "theme_summary": "The ASA has upheld five rulings against UK gambling operators and affiliates between September and November 2026, covering irresponsible targeting, youth protection breaches and misleading profit claims. Only White Hat Gaming's Casimba and Grand Ivy ads were cleared. The spread across affiliates, data apps and operators points to compliance gaps beyond any single business model.",
+    "theme_summary": "The ASA upheld four complaints against gambling advertisers between September and November 2026, covering youth protection, misleading profit claims, irresponsible targeting and socially irresponsible content. Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk and Casumo were all found in breach, while White Hat Gaming's Casimba and Grand Ivy ads were cleared.",
     "theme_key_points": [
-      "Five upheld rulings across six months: Smart Gravity, Midnite, AI Scorecast, bestbookiesandbettingsites.co.uk, Casumo",
-      "Midnite breached youth protection rules using an under-25 model in a TikTok ad (16 Sept 2026)",
-      "AI Scorecast's ruling (14 Oct) centred on misleading claims of guaranteed betting profits, not targeting",
-      "Two affiliate sites (top10onlinecasinoreviews.co.uk, bestbookiesandbettingsites.co.uk) hit for irresponsible paid search targeting"
+      "Midnite (Dribble Media) upheld 16 September for using an under-25 model in a TikTok gambling ad",
+      "AI Scorecast (HRY Games) upheld 14 October over claims implying guaranteed betting profits",
+      "Affiliate Optival's bestbookiesandbettingsites.co.uk upheld 28 October for irresponsibly targeted paid search ads",
+      "Casumo (Recro Ltd) upheld 11 November for encouraging socially irresponsible gambling"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:d382a57abe62:067ec139"
+    "theme_summary_for": "Advertising ruling:a9ae3536076e:067ec139"
   },
   {
     "id": "dfcae8773cc159e26a5b1f50f528477720c2698c3db198d0c2a0e6e42d76a641",
@@ -11196,5 +11162,245 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Policy and legislation:9045e1113985:067ec139"
+  },
+  {
+    "id": "3d915eb82f8f0a85e3e75cf8f6ea514a1ea4f9232d65952b9cb41f8295a59166",
+    "source": "gazette",
+    "source_id": "5269044",
+    "source_url": "https://www.thegazette.co.uk/notice/5269044",
+    "title": "YSRL LTD",
+    "raw_summary": "Appointment of Liquidators: …usiness: Sales consultancy within the precious metal industry Registered office: Woodgate House, 2-8 Games Road, Barnet, EN4 9HN …",
+    "published_at": "2026-12-08T01:03:38+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-08T07:20:20.511059+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "YSRL LTD"
+    ],
+    "canonical_entities": [
+      "YSRL"
+    ],
+    "newsworthiness_score": 3,
+    "why_it_matters": "This liquidation notice concerns a precious metals sales consultancy, not a gambling or gaming industry entity.",
+    "category": "Insolvency",
+    "cluster_id": "52d9314f176ae19e",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "YSRL Ltd, a precious metals sales consultancy, has filed a winding-up resolution, with the gazette notice appearing twice. Neither signal shows any connection to gambling or gaming operations.",
+    "cluster_pattern_type": "unrelated",
+    "cluster_coherent": false,
+    "cluster_significance": 2,
+    "cluster_summary_for": "52d9314f176ae19e:cecdc011"
+  },
+  {
+    "id": "80f766fd5e85cdd67b23a796b49742cecfd8659691c5e0966f1b7e2962a6ae91",
+    "source": "gazette",
+    "source_id": "5269033",
+    "source_url": "https://www.thegazette.co.uk/notice/5269033",
+    "title": "MOORE ROOFING CONTRACTORS LIMITED",
+    "raw_summary": "Appointment of Liquidators: …mpany Number: 12825790 Nature of Business: Roofing activities Registered office: Woodgate House, 2-8 Games Road, Cockfosters, EN4 9HN …",
+    "published_at": "2026-12-08T01:03:19+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-08T07:20:20.511062+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Moore Roofing Contractors Limited"
+    ],
+    "canonical_entities": [
+      "Moore Roofing Contractors"
+    ],
+    "newsworthiness_score": 2,
+    "why_it_matters": "This is an unrelated roofing company liquidation with no connection to the gambling or gaming industry.",
+    "category": "Insolvency",
+    "cluster_id": "7bbf8064faea0a13",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "Both signals concern Moore Roofing Contractors Limited, a roofing firm facing insolvency proceedings. There is no gambling or gaming industry connection whatsoever; this appears to be a mismatched grouping.",
+    "cluster_pattern_type": "unrelated",
+    "cluster_coherent": false,
+    "cluster_significance": 0,
+    "cluster_summary_for": "7bbf8064faea0a13:cecdc011"
+  },
+  {
+    "id": "e23f8c0e95b7df6bde750101e6854053a4376554a756b4cda8569c155587e19f",
+    "source": "gazette",
+    "source_id": "5269025",
+    "source_url": "https://www.thegazette.co.uk/notice/5269025",
+    "title": "MOORE ROOFING CONTRACTORS LIMITED",
+    "raw_summary": "Resolutions for Winding-up: …MOORE ROOFING CONTRACTORS LIMITED (Company Number 12825790 ) Registered office: Woodgate House, 2-8 Games Road, Cockfosters, EN4 9HN …",
+    "published_at": "2026-12-08T01:03:03+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-08T07:20:20.511065+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Moore Roofing Contractors Limited"
+    ],
+    "canonical_entities": [
+      "Moore Roofing Contractors"
+    ],
+    "newsworthiness_score": 2,
+    "why_it_matters": "This is a roofing company winding-up notice with no connection to the gambling or gaming industry.",
+    "category": "Insolvency",
+    "cluster_id": "7bbf8064faea0a13",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "Both signals concern Moore Roofing Contractors Limited, a roofing firm facing insolvency proceedings. There is no gambling or gaming industry connection whatsoever; this appears to be a mismatched grouping.",
+    "cluster_pattern_type": "unrelated",
+    "cluster_coherent": false,
+    "cluster_significance": 0,
+    "cluster_summary_for": "7bbf8064faea0a13:cecdc011"
+  },
+  {
+    "id": "9ecf23f697cdcb3b34a8acd9c5dc2e192e042d51bfb853ef56b26cd51172e027",
+    "source": "gazette",
+    "source_id": "5269007",
+    "source_url": "https://www.thegazette.co.uk/notice/5269007",
+    "title": "YSRL LTD",
+    "raw_summary": "Resolutions for Winding-up: YSRL LTD (Company Number 12660155 ) Registered office: Woodgate House, 2-8 Games Road, Barnet, EN4 9HN …",
+    "published_at": "2026-12-08T01:02:30+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-08T07:20:20.511068+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "YSRL LTD"
+    ],
+    "canonical_entities": [
+      "YSRL"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "A winding-up resolution for a small company with no clear gambling-industry link offers limited relevance to sector journalists.",
+    "category": "Insolvency",
+    "cluster_id": "52d9314f176ae19e",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "YSRL Ltd, a precious metals sales consultancy, has filed a winding-up resolution, with the gazette notice appearing twice. Neither signal shows any connection to gambling or gaming operations.",
+    "cluster_pattern_type": "unrelated",
+    "cluster_coherent": false,
+    "cluster_significance": 2,
+    "cluster_summary_for": "52d9314f176ae19e:cecdc011"
+  },
+  {
+    "id": "6ff7ba750d07c27e333ea3f341a80e1162cbcbafdfb4839d8840674a453a7b5a",
+    "source": "gazette",
+    "source_id": "5268507",
+    "source_url": "https://www.thegazette.co.uk/notice/5268507",
+    "title": "/n WWSCENICS LTD",
+    "raw_summary": "Moratoria, Prohibited Names and Other: Re-use of a Prohibited Name: …D Registered Number: 07672193 Trading Name: Trading name or style: War World Scenics, WWS, War World Gaming , WWG and wwscenics …",
+    "published_at": "2026-12-07T12:00:34+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-08T07:20:20.511071+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "WWSCENICS LTD"
+    ],
+    "canonical_entities": [
+      "WWSCENICS"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "A minor gazette filing about prohibited company name reuse, with limited direct relevance to the gambling industry.",
+    "category": "Insolvency",
+    "cluster_id": "08942c34df625b1d",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "Two near-identical Gazette filings flag a prohibited-name re-use insolvency notice for WWScenics Ltd, a minor gaming-adjacent entity. No financial figures, regulator action or operational detail accompany the filings.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": false,
+    "cluster_significance": 3,
+    "cluster_summary_for": "08942c34df625b1d:cecdc011"
+  },
+  {
+    "id": "f165a028398a4f26510775f44df3fd12f92889e691b41a1bef3667bed0e42405",
+    "source": "gazette",
+    "source_id": "5268505",
+    "source_url": "https://www.thegazette.co.uk/notice/5268505",
+    "title": "/n WWSCENICS LTD",
+    "raw_summary": "Moratoria, Prohibited Names and Other: Re-use of a Prohibited Name: …D Registered Number: 07672193 Trading Name: Trading name or style: War World Scenics, WWS, War World Gaming , WWG and wwscenics …",
+    "published_at": "2026-12-07T12:00:30+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-08T07:20:20.511073+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "WWSCENICS LTD"
+    ],
+    "canonical_entities": [
+      "WWSCENICS"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "A small gaming-related company's insolvency filing on prohibited name re-use has minimal direct relevance to the gambling sector.",
+    "category": "Insolvency",
+    "cluster_id": "08942c34df625b1d",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "Two near-identical Gazette filings flag a prohibited-name re-use insolvency notice for WWScenics Ltd, a minor gaming-adjacent entity. No financial figures, regulator action or operational detail accompany the filings.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": false,
+    "cluster_significance": 3,
+    "cluster_summary_for": "08942c34df625b1d:cecdc011"
+  },
+  {
+    "id": "5c02b4d73780fb8fd8977609d738eaf90f5ced6762e7a22c0c2afa5843685584",
+    "source": "gazette",
+    "source_id": "5269337",
+    "source_url": "https://www.thegazette.co.uk/notice/5269337",
+    "title": "PRO PRODUCTIONS LIMITED",
+    "raw_summary": "Resolutions for Winding-up: PRO PRODUCTIONS LIMITED (Company Number 05212837 ) Trading Name: Showstage Registered office: Unit 14 Elgar Business Centre Moseley Road, Hallow, Worcester, WR2 6NJ Principal trading address: Unit 14…",
+    "published_at": "2026-12-07T18:01:52+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-08T07:20:20.511108+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Pro Productions Limited",
+      "Showstage"
+    ],
+    "canonical_entities": [
+      "Pro Productions",
+      "Showstage"
+    ],
+    "newsworthiness_score": 5,
+    "why_it_matters": "This winding-up notice concerns a non-gambling company and has no apparent relevance to the UK gambling sector.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null
+  },
+  {
+    "id": "37ec87a5dfef14bcaa326481330f58d536311275f769c0c2657c1553e8aac9a7",
+    "source": "dcms",
+    "source_id": null,
+    "source_url": "https://www.gov.uk/government/publications/dcms-sectors-economic-estimates-methodology",
+    "title": "DCMS Sectors Economic Estimates Methodology",
+    "raw_summary": "The Economic Estimates series include Official and Accredited Official Statistics published by the Department for Digital, Culture, Media and Sport (DCMS).",
+    "published_at": "2026-12-07T17:17:31+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-08T07:20:20.511163+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "DCMS"
+    ],
+    "canonical_entities": [
+      "DCMS"
+    ],
+    "newsworthiness_score": 8,
+    "why_it_matters": "A methodology document with no operator-specific or enforcement detail, of minimal direct relevance to gambling industry journalists.",
+    "category": "Other",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Other",
+    "theme_id": null
   }
 ]
