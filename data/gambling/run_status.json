@@ -1,7 +1,7 @@
 {
   "sector": "gambling",
-  "started_at": "2026-12-08T15:19:19.318443+00:00",
-  "finished_at": "2026-12-08T15:19:47.506333+00:00",
+  "started_at": "2026-12-09T07:19:25.161625+00:00",
+  "finished_at": "2026-12-09T07:20:38.640512+00:00",
   "sources": {
     "GamblingCommissionCollector": {
       "items": 262,
@@ -24,12 +24,12 @@
       "error": false
     },
     "ParliamentCollector": {
-      "items": 75,
+      "items": 77,
       "ok": true,
       "error": false
     },
     "ASACollector": {
-      "items": 28,
+      "items": 29,
       "ok": true,
       "error": false
     },
@@ -44,16 +44,16 @@
       "error": false
     },
     "LSERNSCollector": {
-      "items": 82,
+      "items": 83,
       "ok": true,
       "error": false
     }
   },
   "healthy_sources": 7,
   "total_sources": 9,
-  "raw_items": 639,
-  "new_signals": 0,
+  "raw_items": 643,
+  "new_signals": 10,
   "unscored": 0,
-  "live_signals": 327,
+  "live_signals": 333,
   "clusters": 31
 }

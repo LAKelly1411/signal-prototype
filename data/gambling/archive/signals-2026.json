@@ -12970,5 +12970,142 @@
     "canonical_category": "Board and director changes",
     "theme_id": null,
     "sector": "gambling"
+  },
+  {
+    "id": "eb004dbd4a5928497e9395c130c8e803700931409983ff24d1e9ee98f88d2982",
+    "source": "gazette",
+    "source_id": "5189109",
+    "source_url": "https://www.thegazette.co.uk/notice/5189109",
+    "title": "GAME CHANGER MARKETING LTD",
+    "raw_summary": "Appointment of Liquidators: Company Number: SC750203 Name of Company: GAME CHANGER MARKETING LTD …",
+    "published_at": "2026-08-11T01:03:18+00:00",
+    "ingested_at": "2026-08-11T10:18:48.720272+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Game Changer Marketing Ltd"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "A liquidator appointment for a marketing firm may signal financial distress among affiliates serving the gambling sector, though its industry link is unconfirmed.",
+    "category": "insolvency filing",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Game Changer Marketing Ltd has filed a winding-up resolution and appointed a liquidator, both logged in the same gazette notice on 11 August 2026. The company's link to gambling is unconfirmed, and no further detail on scale or creditors is given.",
+    "cluster_summary_for": "17c0331fdc195257:cecdc011",
+    "canonical_entities": [
+      "Game Changer Marketing"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "sector": "gambling"
+  },
+  {
+    "id": "48d2d9f792f2be0341d2a0fbe9317328d697770a3a8e7592a48eb12ac035d773",
+    "source": "gazette",
+    "source_id": "5189108",
+    "source_url": "https://www.thegazette.co.uk/notice/5189108",
+    "title": "GAME CHANGER MARKETING LTD",
+    "raw_summary": "Resolutions for Winding-up: GAME CHANGER MARKETING LTD …",
+    "published_at": "2026-08-11T01:03:17+00:00",
+    "ingested_at": "2026-08-11T10:18:48.720275+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Game Changer Marketing Ltd"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "A winding-up resolution may signal financial distress at a marketing firm with unclear but possible gambling-industry ties.",
+    "category": "insolvency filing",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Game Changer Marketing Ltd has filed a winding-up resolution and appointed a liquidator, both logged in the same gazette notice on 11 August 2026. The company's link to gambling is unconfirmed, and no further detail on scale or creditors is given.",
+    "cluster_summary_for": "17c0331fdc195257:cecdc011",
+    "canonical_entities": [
+      "Game Changer Marketing"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "sector": "gambling"
+  },
+  {
+    "id": "9a8c1908258588f050984e3f545295d310d987f49858b9bea678d9319935e606",
+    "source": "bgc",
+    "source_id": null,
+    "source_url": "https://bettingandgamingcouncil.com/news/bgc-statement-on-governments-high-street-plan",
+    "title": "BGC: Empty shops and lost jobs are the real threat to Britain’s high streets",
+    "raw_summary": "",
+    "published_at": "2026-08-11T00:00:00+00:00",
+    "ingested_at": "2026-08-11T10:18:48.720792+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Betting and Gaming Council"
+    ],
+    "newsworthiness_score": 35,
+    "why_it_matters": "BGC's high-street jobs argument signals ongoing lobbying against tax or regulatory changes affecting betting shops.",
+    "category": "industry lobbying",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "BGC is running a coordinated lobbying campaign combining high-street job-loss data, betting shop closure statistics, and black-market growth forecasts to argue against further gambling tax increases and advertising restrictions, aiming to shape upcoming UK fiscal and regulatory policy decisions.",
+    "cluster_summary_for": "e691159e440af4cf:aa9d372d",
+    "canonical_entities": [
+      "Betting and Gaming Council"
+    ],
+    "canonical_category": "Policy and legislation",
+    "theme_id": null,
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from late August through November 2026, dominated by dozens of written questions on Financial Risk Assessments, prediction market regulation, business rates and planning rules for betting shops. The Gambling Commission moved from consultation to action with new machine rules and a planning shift letting councils reject premises, while BGC ran a sustained high-street lobbying campaign.",
+    "theme_key_points": [
+      "28 August saw a single-day cluster of 17 written questions covering risk assessments, Gambling Commission staff conflicts, business rates and planning permission for gaming centres",
+      "1 September brought five near-identical questions confirming prediction markets/event contracts require Gambling Commission licensing",
+      "15 October question reveals a planned consultation to repeal the 'aim to permit' licensing duty, alongside confirmation councils may gain power to reject new premises",
+      "BGC ran parallel campaigns from August to October: welcoming minister Vicky Foxcroft, opposing a 'blanket' ad ban, and launching 'Back Our Betting Shops'"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Policy and legislation:1179a74e8698:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "5de2e9aa81b9ecb008e66144a74e5852afac9cbe5d4245f52acaff7fb25cb5d8",
+    "source": "bgc",
+    "source_id": null,
+    "source_url": "https://bettingandgamingcouncil.com/news/bgc-welcomes-vicky-foxcroft-as-new-minister-responsible-for-gambling",
+    "title": "BGC WELCOMES VICKY FOXCROFT AS NEW MINISTER RESPONSIBLE FOR GAMBLING",
+    "raw_summary": "",
+    "published_at": "2026-08-11T00:00:00+00:00",
+    "ingested_at": "2026-08-12T06:18:55.136580+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "BGC",
+      "Vicky Foxcroft"
+    ],
+    "newsworthiness_score": 38,
+    "why_it_matters": "A new gambling minister signals potential shifts in regulatory priorities and policy direction affecting operators.",
+    "category": "ministerial appointment",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Rank Group runs its normal corporate calendar through autumn 2026 - results, AGM, PDMR filings, a Q1 trading update - then confirms the conclusion of a Gambling Commission settlement and flags the impact of the Autumn Budget's gambling duty changes. The BGC items about minister Vicky Foxcroft's appointment and casino visit are unrelated trade-body news that have been swept in by keyword overlap, not because they involve Rank.",
+    "cluster_summary_for": "f7ee7175ec7b898c:cecdc011",
+    "canonical_entities": [
+      "BGC",
+      "Vicky Foxcroft"
+    ],
+    "canonical_category": "Policy and legislation",
+    "theme_id": null,
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from late August through November 2026, dominated by dozens of written questions on Financial Risk Assessments, prediction market regulation, business rates and planning rules for betting shops. The Gambling Commission moved from consultation to action with new machine rules and a planning shift letting councils reject premises, while BGC ran a sustained high-street lobbying campaign.",
+    "theme_key_points": [
+      "28 August saw a single-day cluster of 17 written questions covering risk assessments, Gambling Commission staff conflicts, business rates and planning permission for gaming centres",
+      "1 September brought five near-identical questions confirming prediction markets/event contracts require Gambling Commission licensing",
+      "15 October question reveals a planned consultation to repeal the 'aim to permit' licensing duty, alongside confirmation councils may gain power to reject new premises",
+      "BGC ran parallel campaigns from August to October: welcoming minister Vicky Foxcroft, opposing a 'blanket' ad ban, and launching 'Back Our Betting Shops'"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Policy and legislation:1179a74e8698:067ec139",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": false,
+    "cluster_significance": 55,
+    "sector": "gambling"
   }
 ]
