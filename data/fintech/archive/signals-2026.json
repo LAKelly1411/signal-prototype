@@ -3378,5 +3378,271 @@
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null
+  },
+  {
+    "id": "b2377a11a628fa7bf0ce797b8b68a8286fe2354582f7db9f7a549744208170e7",
+    "source": "gazette",
+    "source_id": "5189187",
+    "source_url": "https://www.thegazette.co.uk/notice/5189187",
+    "title": "UK FINTECH GROWTH GP LLP",
+    "raw_summary": "Appointment of Liquidators: Company Number: OC442251 Name of Company: UK FINTECH GROWTH GP LLP …",
+    "published_at": "2026-08-11T17:40:55+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.594262+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "UK Fintech Growth GP LLP"
+    ],
+    "canonical_entities": [
+      "UK Fintech Growth GP"
+    ],
+    "newsworthiness_score": 25,
+    "why_it_matters": "A liquidator appointment to an LLP named UK Fintech Growth GP signals the wind-down of a fintech-focused investment vehicle.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "UK Fintech Growth GP LLP, the general partner vehicle behind a fintech-focused investment fund, has entered insolvency with a liquidator appointed and creditor notices filed. The three gazette entries all stem from the same 11 August filing, pointing to formal wind-down of the fund structure rather than a trading business.",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "cluster_summary_for": "64b8b28b80af7284:642be20c",
+    "theme_summary": "Insolvency notices have run almost weekly since August across UK fintech-linked entities, starting with the wind-down of two UK Fintech Growth GP fund vehicles and extending through winding-up petitions against New Tech Finance, Newtech Finance, Ohm Topco, Quaymile and Profound by mid-October.",
+    "theme_key_points": [
+      "UK Fintech Growth GP LLP and UK Fintech Growth GP 2 LLP both entered liquidation on 11 August, the same fund family wound down together.",
+      "New Tech Finance Ltd (14 August) and Newtech Finance Ltd (20 August) faced winding-up petitions within six days of each other, near-identical names.",
+      "Ohm Topco Limited petitioned 18 September, followed by Quaymile Limited (23 September) and Profound Limited (15 October), the latter two scored as only loosely fintech-adjacent (IT consultancy, car leasing).",
+      "Petitions run continuously from mid-August to mid-October with no gap longer than four weeks."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:09adf5bb5507:4975febf"
+  },
+  {
+    "id": "6914d34f93e4d422be305503cb1172da1cf1e99f975454a0a8304007d701bf65",
+    "source": "gazette",
+    "source_id": "5189186",
+    "source_url": "https://www.thegazette.co.uk/notice/5189186",
+    "title": "UK FINTECH GROWTH GP LLP",
+    "raw_summary": "Notices to Creditors: UK FINTECH GROWTH GP LLP …",
+    "published_at": "2026-08-11T17:40:54+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.594266+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "UK Fintech Growth GP LLP"
+    ],
+    "canonical_entities": [
+      "UK Fintech Growth GP"
+    ],
+    "newsworthiness_score": 25,
+    "why_it_matters": "A fintech-sector investment vehicle's creditor notice may signal fund wind-down affecting investors and portfolio companies.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "UK Fintech Growth GP LLP, the general partner vehicle behind a fintech-focused investment fund, has entered insolvency with a liquidator appointed and creditor notices filed. The three gazette entries all stem from the same 11 August filing, pointing to formal wind-down of the fund structure rather than a trading business.",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "cluster_summary_for": "64b8b28b80af7284:642be20c",
+    "theme_summary": "Insolvency notices have run almost weekly since August across UK fintech-linked entities, starting with the wind-down of two UK Fintech Growth GP fund vehicles and extending through winding-up petitions against New Tech Finance, Newtech Finance, Ohm Topco, Quaymile and Profound by mid-October.",
+    "theme_key_points": [
+      "UK Fintech Growth GP LLP and UK Fintech Growth GP 2 LLP both entered liquidation on 11 August, the same fund family wound down together.",
+      "New Tech Finance Ltd (14 August) and Newtech Finance Ltd (20 August) faced winding-up petitions within six days of each other, near-identical names.",
+      "Ohm Topco Limited petitioned 18 September, followed by Quaymile Limited (23 September) and Profound Limited (15 October), the latter two scored as only loosely fintech-adjacent (IT consultancy, car leasing).",
+      "Petitions run continuously from mid-August to mid-October with no gap longer than four weeks."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:09adf5bb5507:4975febf"
+  },
+  {
+    "id": "2527498fe2b20eac2c15d66e26bc1680e111d5dc97dcbddb2f1e5943124d96a9",
+    "source": "gazette",
+    "source_id": "5189185",
+    "source_url": "https://www.thegazette.co.uk/notice/5189185",
+    "title": "UK FINTECH GROWTH GP LLP",
+    "raw_summary": "Resolutions for Winding-up: UK FINTECH GROWTH GP LLP …",
+    "published_at": "2026-08-11T17:40:53+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.594269+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "UK Fintech Growth GP LLP"
+    ],
+    "canonical_entities": [
+      "UK Fintech Growth GP"
+    ],
+    "newsworthiness_score": 25,
+    "why_it_matters": "A UK fintech-focused investment vehicle is winding up, a minor signal worth tracking for sector fund activity.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "UK Fintech Growth GP LLP, the general partner vehicle behind a fintech-focused investment fund, has entered insolvency with a liquidator appointed and creditor notices filed. The three gazette entries all stem from the same 11 August filing, pointing to formal wind-down of the fund structure rather than a trading business.",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "cluster_summary_for": "64b8b28b80af7284:642be20c",
+    "theme_summary": "Insolvency notices have run almost weekly since August across UK fintech-linked entities, starting with the wind-down of two UK Fintech Growth GP fund vehicles and extending through winding-up petitions against New Tech Finance, Newtech Finance, Ohm Topco, Quaymile and Profound by mid-October.",
+    "theme_key_points": [
+      "UK Fintech Growth GP LLP and UK Fintech Growth GP 2 LLP both entered liquidation on 11 August, the same fund family wound down together.",
+      "New Tech Finance Ltd (14 August) and Newtech Finance Ltd (20 August) faced winding-up petitions within six days of each other, near-identical names.",
+      "Ohm Topco Limited petitioned 18 September, followed by Quaymile Limited (23 September) and Profound Limited (15 October), the latter two scored as only loosely fintech-adjacent (IT consultancy, car leasing).",
+      "Petitions run continuously from mid-August to mid-October with no gap longer than four weeks."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:09adf5bb5507:4975febf"
+  },
+  {
+    "id": "0bc1a1ca12c4473412f9ef8e93647bc3ec77c31c24850057c7aa0e83afc23ec4",
+    "source": "gazette",
+    "source_id": "5189166",
+    "source_url": "https://www.thegazette.co.uk/notice/5189166",
+    "title": "UK FINTECH GROWTH GP 2 LLP",
+    "raw_summary": "Notices to Creditors: UK FINTECH GROWTH GP 2 LLP …",
+    "published_at": "2026-08-11T17:40:51+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.594273+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "UK Fintech Growth GP 2 LLP"
+    ],
+    "canonical_entities": [
+      "UK Fintech Growth GP 2"
+    ],
+    "newsworthiness_score": 25,
+    "why_it_matters": "A notice to creditors signals formal insolvency proceedings for a UK fintech-linked investment vehicle, relevant to sector funding activity.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "UK Fintech Growth GP 2 LLP, a fund vehicle tied to a fintech-focused investment structure, has entered formal insolvency with a creditors' notice filed 11 August 2026. The three gazette entries describe the same liquidation event rather than separate developments.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "cluster_summary_for": "429d7f0be1ac5194:642be20c",
+    "theme_summary": "Insolvency notices have run almost weekly since August across UK fintech-linked entities, starting with the wind-down of two UK Fintech Growth GP fund vehicles and extending through winding-up petitions against New Tech Finance, Newtech Finance, Ohm Topco, Quaymile and Profound by mid-October.",
+    "theme_key_points": [
+      "UK Fintech Growth GP LLP and UK Fintech Growth GP 2 LLP both entered liquidation on 11 August, the same fund family wound down together.",
+      "New Tech Finance Ltd (14 August) and Newtech Finance Ltd (20 August) faced winding-up petitions within six days of each other, near-identical names.",
+      "Ohm Topco Limited petitioned 18 September, followed by Quaymile Limited (23 September) and Profound Limited (15 October), the latter two scored as only loosely fintech-adjacent (IT consultancy, car leasing).",
+      "Petitions run continuously from mid-August to mid-October with no gap longer than four weeks."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:09adf5bb5507:4975febf"
+  },
+  {
+    "id": "aa0dc8b1da2a7017ad9c02d6e9fec3431eb162f8e83aba4f977a1f02dbd143fd",
+    "source": "gazette",
+    "source_id": "5189165",
+    "source_url": "https://www.thegazette.co.uk/notice/5189165",
+    "title": "UK FINTECH GROWTH GP 2 LLP",
+    "raw_summary": "Appointment of Liquidators: Company Number: OC442252 Name of Company: UK FINTECH GROWTH GP 2 LLP …",
+    "published_at": "2026-08-11T17:40:31+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.594276+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "UK Fintech Growth GP 2 LLP"
+    ],
+    "canonical_entities": [
+      "UK Fintech Growth GP 2"
+    ],
+    "newsworthiness_score": 25,
+    "why_it_matters": "A UK fintech-linked investment vehicle has entered liquidation, a minor but notable signal of sector consolidation or fund wind-down.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "UK Fintech Growth GP 2 LLP, a fund vehicle tied to a fintech-focused investment structure, has entered formal insolvency with a creditors' notice filed 11 August 2026. The three gazette entries describe the same liquidation event rather than separate developments.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "cluster_summary_for": "429d7f0be1ac5194:642be20c",
+    "theme_summary": "Insolvency notices have run almost weekly since August across UK fintech-linked entities, starting with the wind-down of two UK Fintech Growth GP fund vehicles and extending through winding-up petitions against New Tech Finance, Newtech Finance, Ohm Topco, Quaymile and Profound by mid-October.",
+    "theme_key_points": [
+      "UK Fintech Growth GP LLP and UK Fintech Growth GP 2 LLP both entered liquidation on 11 August, the same fund family wound down together.",
+      "New Tech Finance Ltd (14 August) and Newtech Finance Ltd (20 August) faced winding-up petitions within six days of each other, near-identical names.",
+      "Ohm Topco Limited petitioned 18 September, followed by Quaymile Limited (23 September) and Profound Limited (15 October), the latter two scored as only loosely fintech-adjacent (IT consultancy, car leasing).",
+      "Petitions run continuously from mid-August to mid-October with no gap longer than four weeks."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:09adf5bb5507:4975febf"
+  },
+  {
+    "id": "d7e0b50388462de24e4cb2f6dc290dffd5bba0c6a00b7e564fa4075e19978a92",
+    "source": "gazette",
+    "source_id": "5189164",
+    "source_url": "https://www.thegazette.co.uk/notice/5189164",
+    "title": "UK FINTECH GROWTH GP 2 LLP",
+    "raw_summary": "Resolutions for Winding-up: UK FINTECH GROWTH GP 2 LLP …",
+    "published_at": "2026-08-11T17:40:07+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.594282+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "UK Fintech Growth GP 2 LLP"
+    ],
+    "canonical_entities": [
+      "UK Fintech Growth GP 2"
+    ],
+    "newsworthiness_score": 25,
+    "why_it_matters": "A UK fintech-focused investment vehicle is winding up, a minor signal worth noting for sector fund-flow tracking.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "UK Fintech Growth GP 2 LLP, a fund vehicle tied to a fintech-focused investment structure, has entered formal insolvency with a creditors' notice filed 11 August 2026. The three gazette entries describe the same liquidation event rather than separate developments.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "cluster_summary_for": "429d7f0be1ac5194:642be20c",
+    "theme_summary": "Insolvency notices have run almost weekly since August across UK fintech-linked entities, starting with the wind-down of two UK Fintech Growth GP fund vehicles and extending through winding-up petitions against New Tech Finance, Newtech Finance, Ohm Topco, Quaymile and Profound by mid-October.",
+    "theme_key_points": [
+      "UK Fintech Growth GP LLP and UK Fintech Growth GP 2 LLP both entered liquidation on 11 August, the same fund family wound down together.",
+      "New Tech Finance Ltd (14 August) and Newtech Finance Ltd (20 August) faced winding-up petitions within six days of each other, near-identical names.",
+      "Ohm Topco Limited petitioned 18 September, followed by Quaymile Limited (23 September) and Profound Limited (15 October), the latter two scored as only loosely fintech-adjacent (IT consultancy, car leasing).",
+      "Petitions run continuously from mid-August to mid-October with no gap longer than four weeks."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:09adf5bb5507:4975febf"
+  },
+  {
+    "id": "bbebfd9b94131e30a198eb5a4ed8e040e14ded3ad324a196e72084e2dfdd9fa8",
+    "source": "asa",
+    "source_id": null,
+    "source_url": "https://www.asa.org.uk/rulings/yo--sushi-uk-ltd-a26-1338242-yo--sushi-uk-ltd.html",
+    "title": "YO! Sushi UK Ltd",
+    "raw_summary": "Upheld: A paid-for Instagram post for YO! Sushi broke the rules by featuring an identifiable specific less healthy food product.",
+    "published_at": "2026-08-12T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.595047+00:00",
+    "signal_type": "regulatory",
+    "entities": [
+      "YO! Sushi UK Ltd"
+    ],
+    "canonical_entities": [
+      "YO! Sushi"
+    ],
+    "newsworthiness_score": 5,
+    "why_it_matters": "An ASA ad ruling against a restaurant chain has no relevance to UK fintech or payments sector journalists.",
+    "category": "Other",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Other",
+    "theme_id": null
   }
 ]
