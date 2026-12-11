@@ -13340,5 +13340,44 @@
     "theme_direction": "steady",
     "theme_summary_for": "Corporate filing:080107b77b14:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "3c3f77736d20146c12ced3b2ac48e5a0cb9267013c4d273a3cd5f94e2c7aa007",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/entain--ent/conclusion-of-audit-tender/9720995",
+    "title": "Entain: Conclusion of Audit Tender",
+    "raw_summary": "RNS announcement from Entain (ENT).",
+    "published_at": "2026-08-13T13:27:00+00:00",
+    "ingested_at": "2026-08-13T14:18:39.376144+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Entain"
+    ],
+    "newsworthiness_score": 25,
+    "why_it_matters": "A new auditor appointment at Entain, one of the UK's largest listed gambling operators, signals routine governance change with limited immediate market impact.",
+    "category": "corporate governance",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Entain's autumn reporting cycle shows resilience under regulatory pressure: FY26 EBITDA guidance held despite a Brazil market ban, followed by Q3 trading and BetMGM updates and a formal response to UK gambling tax increases. Surrounding it are routine governance items—auditor conclusion, director filings, Companies House accounts—typical of a FTSE-listed operator's compliance calendar.",
+    "cluster_summary_for": "d4d20ca56a7a9ad5:cecdc011",
+    "canonical_entities": [
+      "Entain Holdings (UK) Limited"
+    ],
+    "canonical_category": "Corporate filing",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 58,
+    "theme_summary": "Entain, Rank and William Hill's parent evoke worked through routine corporate filing obligations between August and October 2026, covering interim and annual results, an audit tender conclusion, and standard Companies House and AGM disclosures. None of the filings signal distress or strategic shift.",
+    "theme_key_points": [
+      "evoke (formerly 888/William Hill) published H1 2026 interim results on 12 August 2026",
+      "Rank Group released final annual results on 13 August 2026, followed by AGM notice on 8 September and AGM result on 8 October",
+      "Entain concluded its audit tender process on 13 August 2026, confirming a new auditor appointment",
+      "Entain Holdings (UK) Limited filed statutory accounts at Companies House on 6 October 2026"
+    ],
+    "theme_direction": "steady",
+    "theme_summary_for": "Corporate filing:080107b77b14:067ec139",
+    "sector": "gambling"
   }
 ]
