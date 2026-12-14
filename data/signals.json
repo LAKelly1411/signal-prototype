@@ -82,36 +82,6 @@
     "sector": "gambling"
   },
   {
-    "id": "4bfae41c0d6c8b79c7dc6c948aaab8e36369ea623d8e5264ead3e1268ef99533",
-    "source": "gazette",
-    "source_id": "5191874",
-    "source_url": "https://www.thegazette.co.uk/notice/5191874",
-    "title": "CLARMANS HOLDINGS LIMITED",
-    "raw_summary": "Winding-Up Orders: CLARMANS HOLDINGS LIMITED (Company Number 04310225 ) Registered office: Woodgate House , 2-8 Games Road …",
-    "published_at": "2026-08-16T13:20:07+00:00",
-    "ingested_at": "2026-08-17T06:18:35.196305+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "Clarmans Holdings Limited"
-    ],
-    "newsworthiness_score": 8,
-    "why_it_matters": "A winding-up order against this company has no evident link to gambling operators, so limited relevance to the sector.",
-    "category": "winding-up order",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "Clarmans Holdings Limited moved from a winding-up petition on 31 July 2026 to a winding-up order by 16 August 2026, marking a straightforward progression through insolvency proceedings. Nothing in either filing ties the company to gambling operations.",
-    "cluster_summary_for": "fd0f09ca4666b9db:cecdc011",
-    "canonical_entities": [
-      "Clarmans"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "cluster_pattern_type": "developing_story",
-    "cluster_coherent": true,
-    "cluster_significance": 5,
-    "sector": "gambling"
-  },
-  {
     "id": "5108d8fecfbca362b8fef36bb2635b791a9954af2817e48f7d9c7b940341529b",
     "source": "dcms",
     "source_id": null,
@@ -3356,15 +3326,15 @@
     "newsworthiness_score": 30,
     "why_it_matters": "Reveals outcome of Intralot's general meeting, relevant to evoke's stake and any strategic ties between the two gambling firms.",
     "category": "Shareholding disclosure",
-    "cluster_id": "30dc846fe850caaa",
+    "cluster_id": "2cb7cc32d325e942",
     "status": "seen",
     "canonical_category": "Shareholding disclosure",
     "theme_id": null,
-    "cluster_summary": "Evoke's calendar runs from the Intralot general meeting outcome through routine Q3 2026 trading updates to a December filing on regulatory and antitrust conditions and timetable, pointing toward a pending deal. The final 10 December entry lacks detail, leaving the deal's scope unclear.",
+    "cluster_summary": "Evoke moves through a scheme of arrangement across Q4 2026: regulatory and antitrust conditions were set in early December, followed by court sanction of the scheme on 14 December, pointing to completion of a debt restructuring. Q3 trading updates and the Intralot shareholder vote sit alongside this as routine corporate reporting rather than part of the same process.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 55,
-    "cluster_summary_for": "30dc846fe850caaa:cecdc011",
+    "cluster_significance": 62,
+    "cluster_summary_for": "2cb7cc32d325e942:cecdc011",
     "theme_summary": "Entain disclosed a TR-1 major shareholding notification on 27 August, followed three weeks later by the outcome of Intralot's general meeting on 18 September, which touches evoke's stake in the Greek lottery operator. William Hill is named among the three but has no standalone disclosure in this run.",
     "theme_key_points": [
       "Entain's TR-1 filing dated 27 August flags a change in major holdings at the operator.",
@@ -4854,15 +4824,15 @@
     "cluster_coherent": true,
     "cluster_significance": 62,
     "cluster_summary_for": "6c1fb3725c9eb534:cecdc011",
-    "theme_summary": "Entain and Rank filed routine Companies House and AGM disclosures in October 2026, while evoke posted two separate RNS updates in December covering regulatory and antitrust conditions tied to a pending deal. The filings sit mostly at the compliance end of the spectrum, with evoke's merger-related timetable the exception.",
+    "theme_summary": "Entain and Rank filed routine annual accounts and AGM results in early October, standard governance disclosures with no immediate market impact. Evoke, the parent of William Hill, moved through a more consequential process over the same period, culminating in court sanction of a restructuring scheme on 14 December.",
     "theme_key_points": [
       "Entain Holdings (UK) Limited filed annual accounts with Companies House on 6 October 2026",
-      "Rank Group disclosed AGM results via LSE RNS on 8 October 2026",
-      "evoke issued a regulatory and antitrust conditions and timetable update on 2 December 2026, suggesting a pending merger",
-      "evoke followed with a further RNS filing on 10 December 2026 signalling possible strategic or financial shifts"
+      "Rank Group disclosed routine AGM results via RNS on 8 October 2026",
+      "Evoke published regulatory and antitrust conditions and a timetable on 2 December, followed by a general filing on 10 December",
+      "Court sanctioned evoke's restructuring scheme on 14 December, finalising changes affecting William Hill's parent group"
     ],
-    "theme_direction": "steady",
-    "theme_summary_for": "Corporate filing:629941466040:067ec139",
+    "theme_direction": "building",
+    "theme_summary_for": "Corporate filing:d544cd0ce003:067ec139",
     "sector": "gambling"
   },
   {
@@ -5166,15 +5136,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "33e5d00ca00ad735:cecdc011",
-    "theme_summary": "Entain and Rank filed routine Companies House and AGM disclosures in October 2026, while evoke posted two separate RNS updates in December covering regulatory and antitrust conditions tied to a pending deal. The filings sit mostly at the compliance end of the spectrum, with evoke's merger-related timetable the exception.",
+    "theme_summary": "Entain and Rank filed routine annual accounts and AGM results in early October, standard governance disclosures with no immediate market impact. Evoke, the parent of William Hill, moved through a more consequential process over the same period, culminating in court sanction of a restructuring scheme on 14 December.",
     "theme_key_points": [
       "Entain Holdings (UK) Limited filed annual accounts with Companies House on 6 October 2026",
-      "Rank Group disclosed AGM results via LSE RNS on 8 October 2026",
-      "evoke issued a regulatory and antitrust conditions and timetable update on 2 December 2026, suggesting a pending merger",
-      "evoke followed with a further RNS filing on 10 December 2026 signalling possible strategic or financial shifts"
+      "Rank Group disclosed routine AGM results via RNS on 8 October 2026",
+      "Evoke published regulatory and antitrust conditions and a timetable on 2 December, followed by a general filing on 10 December",
+      "Court sanctioned evoke's restructuring scheme on 14 December, finalising changes affecting William Hill's parent group"
     ],
-    "theme_direction": "steady",
-    "theme_summary_for": "Corporate filing:629941466040:067ec139",
+    "theme_direction": "building",
+    "theme_summary_for": "Corporate filing:d544cd0ce003:067ec139",
     "sector": "gambling"
   },
   {
@@ -6080,16 +6050,16 @@
     "newsworthiness_score": 30,
     "why_it_matters": "A scheduled trading update from evoke (formerly 888/William Hill group) may signal financial health and strategic direction for a major UK operator.",
     "category": "Financial results",
-    "cluster_id": "30dc846fe850caaa",
+    "cluster_id": "2cb7cc32d325e942",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Financial results",
     "theme_id": "Financial results",
-    "cluster_summary": "Evoke's calendar runs from the Intralot general meeting outcome through routine Q3 2026 trading updates to a December filing on regulatory and antitrust conditions and timetable, pointing toward a pending deal. The final 10 December entry lacks detail, leaving the deal's scope unclear.",
+    "cluster_summary": "Evoke moves through a scheme of arrangement across Q4 2026: regulatory and antitrust conditions were set in early December, followed by court sanction of the scheme on 14 December, pointing to completion of a debt restructuring. Q3 trading updates and the Intralot shareholder vote sit alongside this as routine corporate reporting rather than part of the same process.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 55,
-    "cluster_summary_for": "30dc846fe850caaa:cecdc011",
+    "cluster_significance": 62,
+    "cluster_summary_for": "2cb7cc32d325e942:cecdc011",
     "theme_summary": "Entain, Rank and evoke all filed Q3 trading updates within an eight-day window in mid-to-late October 2026, with Entain reaffirming full-year EBITDA guidance despite a Brazil market ban. BetMGM's own Q3 update followed via Entain's RNS feed, underlining the joint venture's weight on group numbers.",
     "theme_key_points": [
       "Entain reaffirmed FY26 EBITDA guidance on 28 September despite losing access to the Brazilian market",
@@ -6847,16 +6817,16 @@
     "newsworthiness_score": 45,
     "why_it_matters": "Trading updates from major operators like evoke signal performance trends and market health for the UK gambling sector.",
     "category": "Financial results",
-    "cluster_id": "30dc846fe850caaa",
+    "cluster_id": "2cb7cc32d325e942",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Financial results",
     "theme_id": "Financial results",
-    "cluster_summary": "Evoke's calendar runs from the Intralot general meeting outcome through routine Q3 2026 trading updates to a December filing on regulatory and antitrust conditions and timetable, pointing toward a pending deal. The final 10 December entry lacks detail, leaving the deal's scope unclear.",
+    "cluster_summary": "Evoke moves through a scheme of arrangement across Q4 2026: regulatory and antitrust conditions were set in early December, followed by court sanction of the scheme on 14 December, pointing to completion of a debt restructuring. Q3 trading updates and the Intralot shareholder vote sit alongside this as routine corporate reporting rather than part of the same process.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 55,
-    "cluster_summary_for": "30dc846fe850caaa:cecdc011",
+    "cluster_significance": 62,
+    "cluster_summary_for": "2cb7cc32d325e942:cecdc011",
     "theme_summary": "Entain, Rank and evoke all filed Q3 trading updates within an eight-day window in mid-to-late October 2026, with Entain reaffirming full-year EBITDA guidance despite a Brazil market ban. BetMGM's own Q3 update followed via Entain's RNS feed, underlining the joint venture's weight on group numbers.",
     "theme_key_points": [
       "Entain reaffirmed FY26 EBITDA guidance on 28 September despite losing access to the Brazilian market",
@@ -10300,25 +10270,25 @@
     "newsworthiness_score": 45,
     "why_it_matters": "Updates on regulatory and antitrust conditions could signal a pending merger or deal affecting evoke's market position.",
     "category": "Corporate filing",
-    "cluster_id": "30dc846fe850caaa",
+    "cluster_id": "2cb7cc32d325e942",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Corporate filing",
     "theme_id": "Corporate filing",
-    "cluster_summary": "Evoke's calendar runs from the Intralot general meeting outcome through routine Q3 2026 trading updates to a December filing on regulatory and antitrust conditions and timetable, pointing toward a pending deal. The final 10 December entry lacks detail, leaving the deal's scope unclear.",
+    "cluster_summary": "Evoke moves through a scheme of arrangement across Q4 2026: regulatory and antitrust conditions were set in early December, followed by court sanction of the scheme on 14 December, pointing to completion of a debt restructuring. Q3 trading updates and the Intralot shareholder vote sit alongside this as routine corporate reporting rather than part of the same process.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 55,
-    "cluster_summary_for": "30dc846fe850caaa:cecdc011",
-    "theme_summary": "Entain and Rank filed routine Companies House and AGM disclosures in October 2026, while evoke posted two separate RNS updates in December covering regulatory and antitrust conditions tied to a pending deal. The filings sit mostly at the compliance end of the spectrum, with evoke's merger-related timetable the exception.",
+    "cluster_significance": 62,
+    "cluster_summary_for": "2cb7cc32d325e942:cecdc011",
+    "theme_summary": "Entain and Rank filed routine annual accounts and AGM results in early October, standard governance disclosures with no immediate market impact. Evoke, the parent of William Hill, moved through a more consequential process over the same period, culminating in court sanction of a restructuring scheme on 14 December.",
     "theme_key_points": [
       "Entain Holdings (UK) Limited filed annual accounts with Companies House on 6 October 2026",
-      "Rank Group disclosed AGM results via LSE RNS on 8 October 2026",
-      "evoke issued a regulatory and antitrust conditions and timetable update on 2 December 2026, suggesting a pending merger",
-      "evoke followed with a further RNS filing on 10 December 2026 signalling possible strategic or financial shifts"
+      "Rank Group disclosed routine AGM results via RNS on 8 October 2026",
+      "Evoke published regulatory and antitrust conditions and a timetable on 2 December, followed by a general filing on 10 December",
+      "Court sanctioned evoke's restructuring scheme on 14 December, finalising changes affecting William Hill's parent group"
     ],
-    "theme_direction": "steady",
-    "theme_summary_for": "Corporate filing:629941466040:067ec139"
+    "theme_direction": "building",
+    "theme_summary_for": "Corporate filing:d544cd0ce003:067ec139"
   },
   {
     "id": "69edadf3ca22441f8ce250c63941277214fadbdbeb2d2df23d65a8bf5284de4f",
@@ -11382,25 +11352,25 @@
     "newsworthiness_score": 25,
     "why_it_matters": "Evoke's regulatory filings can signal financial or strategic shifts relevant to its gambling operations, though specifics are unavailable here.",
     "category": "Corporate filing",
-    "cluster_id": "30dc846fe850caaa",
+    "cluster_id": "2cb7cc32d325e942",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Corporate filing",
     "theme_id": "Corporate filing",
-    "cluster_summary": "Evoke's calendar runs from the Intralot general meeting outcome through routine Q3 2026 trading updates to a December filing on regulatory and antitrust conditions and timetable, pointing toward a pending deal. The final 10 December entry lacks detail, leaving the deal's scope unclear.",
+    "cluster_summary": "Evoke moves through a scheme of arrangement across Q4 2026: regulatory and antitrust conditions were set in early December, followed by court sanction of the scheme on 14 December, pointing to completion of a debt restructuring. Q3 trading updates and the Intralot shareholder vote sit alongside this as routine corporate reporting rather than part of the same process.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 55,
-    "cluster_summary_for": "30dc846fe850caaa:cecdc011",
-    "theme_summary": "Entain and Rank filed routine Companies House and AGM disclosures in October 2026, while evoke posted two separate RNS updates in December covering regulatory and antitrust conditions tied to a pending deal. The filings sit mostly at the compliance end of the spectrum, with evoke's merger-related timetable the exception.",
+    "cluster_significance": 62,
+    "cluster_summary_for": "2cb7cc32d325e942:cecdc011",
+    "theme_summary": "Entain and Rank filed routine annual accounts and AGM results in early October, standard governance disclosures with no immediate market impact. Evoke, the parent of William Hill, moved through a more consequential process over the same period, culminating in court sanction of a restructuring scheme on 14 December.",
     "theme_key_points": [
       "Entain Holdings (UK) Limited filed annual accounts with Companies House on 6 October 2026",
-      "Rank Group disclosed AGM results via LSE RNS on 8 October 2026",
-      "evoke issued a regulatory and antitrust conditions and timetable update on 2 December 2026, suggesting a pending merger",
-      "evoke followed with a further RNS filing on 10 December 2026 signalling possible strategic or financial shifts"
+      "Rank Group disclosed routine AGM results via RNS on 8 October 2026",
+      "Evoke published regulatory and antitrust conditions and a timetable on 2 December, followed by a general filing on 10 December",
+      "Court sanctioned evoke's restructuring scheme on 14 December, finalising changes affecting William Hill's parent group"
     ],
-    "theme_direction": "steady",
-    "theme_summary_for": "Corporate filing:629941466040:067ec139"
+    "theme_direction": "building",
+    "theme_summary_for": "Corporate filing:d544cd0ce003:067ec139"
   },
   {
     "id": "64a28b374b63bfb99f632b393ff932f7de4bd98566de5ea284dd2fe199755ae3",
@@ -11467,5 +11437,45 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Policy and legislation:04d171dcf502:067ec139"
+  },
+  {
+    "id": "7555e1658834e5a0743f756e5579221ffb0d199b8608b3c4d35c39813f852837",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/court-sanction-of-scheme-/9924620",
+    "title": "evoke: Court sanction of scheme",
+    "raw_summary": "RNS announcement from evoke (EVOK).",
+    "published_at": "2026-12-14T14:48:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-14T15:19:53.477281+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "evoke plc"
+    ],
+    "canonical_entities": [
+      "William Hill Limited"
+    ],
+    "newsworthiness_score": 45,
+    "why_it_matters": "Court approval of evoke's scheme likely finalises a debt restructuring, affecting the gambling group's financial position and investors.",
+    "category": "Corporate filing",
+    "cluster_id": "2cb7cc32d325e942",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Corporate filing",
+    "theme_id": "Corporate filing",
+    "cluster_summary": "Evoke moves through a scheme of arrangement across Q4 2026: regulatory and antitrust conditions were set in early December, followed by court sanction of the scheme on 14 December, pointing to completion of a debt restructuring. Q3 trading updates and the Intralot shareholder vote sit alongside this as routine corporate reporting rather than part of the same process.",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 62,
+    "cluster_summary_for": "2cb7cc32d325e942:cecdc011",
+    "theme_summary": "Entain and Rank filed routine annual accounts and AGM results in early October, standard governance disclosures with no immediate market impact. Evoke, the parent of William Hill, moved through a more consequential process over the same period, culminating in court sanction of a restructuring scheme on 14 December.",
+    "theme_key_points": [
+      "Entain Holdings (UK) Limited filed annual accounts with Companies House on 6 October 2026",
+      "Rank Group disclosed routine AGM results via RNS on 8 October 2026",
+      "Evoke published regulatory and antitrust conditions and a timetable on 2 December, followed by a general filing on 10 December",
+      "Court sanctioned evoke's restructuring scheme on 14 December, finalising changes affecting William Hill's parent group"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Corporate filing:d544cd0ce003:067ec139"
   }
 ]

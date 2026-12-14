@@ -13490,5 +13490,35 @@
     "canonical_category": "Board and director changes",
     "theme_id": null,
     "sector": "gambling"
+  },
+  {
+    "id": "4bfae41c0d6c8b79c7dc6c948aaab8e36369ea623d8e5264ead3e1268ef99533",
+    "source": "gazette",
+    "source_id": "5191874",
+    "source_url": "https://www.thegazette.co.uk/notice/5191874",
+    "title": "CLARMANS HOLDINGS LIMITED",
+    "raw_summary": "Winding-Up Orders: CLARMANS HOLDINGS LIMITED (Company Number 04310225 ) Registered office: Woodgate House , 2-8 Games Road …",
+    "published_at": "2026-08-16T13:20:07+00:00",
+    "ingested_at": "2026-08-17T06:18:35.196305+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Clarmans Holdings Limited"
+    ],
+    "newsworthiness_score": 8,
+    "why_it_matters": "A winding-up order against this company has no evident link to gambling operators, so limited relevance to the sector.",
+    "category": "winding-up order",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Clarmans Holdings Limited moved from a winding-up petition on 31 July 2026 to a winding-up order by 16 August 2026, marking a straightforward progression through insolvency proceedings. Nothing in either filing ties the company to gambling operations.",
+    "cluster_summary_for": "fd0f09ca4666b9db:cecdc011",
+    "canonical_entities": [
+      "Clarmans"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 5,
+    "sector": "gambling"
   }
 ]
