@@ -13379,5 +13379,116 @@
     "theme_direction": "steady",
     "theme_summary_for": "Corporate filing:080107b77b14:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "21066f75681e47749931966ffc81fdc52ee8a3b02c4a150158eae5c6a068e9d7",
+    "source": "gazette",
+    "source_id": "5190056",
+    "source_url": "https://www.thegazette.co.uk/notice/5190056",
+    "title": "GLASS AGE UK LTD",
+    "raw_summary": "Petitions to Wind Up (Companies): …ue & Customs HMRC Legal Group Queen Elizabeth House, Edinburgh for Petitioner Ref: Scotland/1272813/ …",
+    "published_at": "2026-08-14T12:00:53+00:00",
+    "ingested_at": "2026-08-14T14:18:40.579785+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Glass Age UK Ltd",
+      "HM Revenue & Customs"
+    ],
+    "newsworthiness_score": 5,
+    "why_it_matters": "No apparent link to gambling; a routine HMRC insolvency petition against an unrelated company holds little relevance for the sector.",
+    "category": "winding up petition",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Glass Age",
+      "HM Revenue & Customs"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "sector": "gambling"
+  },
+  {
+    "id": "3811ed645906089fdd14e233500273618620261e40152ec4517931058791b755",
+    "source": "gazette",
+    "source_id": "5191878",
+    "source_url": "https://www.thegazette.co.uk/notice/5191878",
+    "title": "G.C.S. ALARMS 2018 LIMITED",
+    "raw_summary": "Meetings of Creditors: G.C.S. ALARMS 2018 LIMITED (Company Number 01783132 ) Previous Name of Company: G.C.S. ALARMS LIMITED, WOLDPRESS ENGINEERING LIMITED Registered office: 2 Colchester Road, St Osyth, CO16 8HA Principal…",
+    "published_at": "2026-08-14T17:10:41+00:00",
+    "ingested_at": "2026-08-17T06:18:35.196360+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "G.C.S. Alarms 2018 Limited"
+    ],
+    "newsworthiness_score": 2,
+    "why_it_matters": "Not gambling-related; an alarms company insolvency notice has no relevance to the gambling sector.",
+    "category": "creditors meeting",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "G.C.S. Alarms 2018"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "G.C.S. Alarms 2018 Limited appears in two insolvency-related gazette notices, a creditors meeting followed by formal insolvency proceedings. This is an alarms company with no connection to gambling, betting or gaming operations.",
+    "cluster_pattern_type": "unrelated",
+    "cluster_coherent": false,
+    "cluster_significance": 2,
+    "cluster_summary_for": "905c17b019bd5aee:cecdc011",
+    "sector": "gambling"
+  },
+  {
+    "id": "91028f94e049e982a127816a34c801222e6c9625efe4cdd69dca76701731c09b",
+    "source": "gazette",
+    "source_id": "5191700",
+    "source_url": "https://www.thegazette.co.uk/notice/5191700",
+    "title": "BLUE SHARK TRADING LIMITED",
+    "raw_summary": "Resolutions for Winding-up: BLUE SHARK TRADING LIMITED (Company Number 11228350 ) Trading Name: Blue Shark Trading Limited Registered office: Unit 18 Horsbeck Industrial Estate Horsbeck Way, Horsford, Norwich,, NR10 3SS Principa…",
+    "published_at": "2026-08-14T17:10:21+00:00",
+    "ingested_at": "2026-08-17T06:18:35.196363+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Blue Shark Trading Limited"
+    ],
+    "newsworthiness_score": 8,
+    "why_it_matters": "A company winding-up notice with no apparent link to gambling operators or suppliers offers little value to this niche audience.",
+    "category": "winding-up notice",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Blue Shark Trading"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "sector": "gambling"
+  },
+  {
+    "id": "717690d9ae2490a87274b506a4151045a33f012163fe61d710c7e4870f2655b7",
+    "source": "dcms",
+    "source_id": null,
+    "source_url": "https://www.gov.uk/government/news/two-members-appointed-to-the-s4c-board--2",
+    "title": "Two members appointed to the S4C Board",
+    "raw_summary": "The Secretary of State has appointed Rhodri Lewis and Stephen Dimmick for four-year terms commencing 1 September 2026.",
+    "published_at": "2026-08-14T14:48:48+00:00",
+    "ingested_at": "2026-08-17T06:18:35.196413+00:00",
+    "signal_type": "regulatory",
+    "entities": [
+      "S4C",
+      "Rhodri Lewis",
+      "Stephen Dimmick"
+    ],
+    "newsworthiness_score": 2,
+    "why_it_matters": "This board appointment at a Welsh broadcaster has no relevance to UK gambling or gaming industry news.",
+    "category": "board appointment",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "S4C",
+      "Rhodri Lewis",
+      "Stephen Dimmick"
+    ],
+    "canonical_category": "Board and director changes",
+    "theme_id": null,
+    "sector": "gambling"
   }
 ]
