@@ -1,87 +1,5 @@
 [
   {
-    "id": "50fe2b353fda98b3c196c1d8db3074e1c2d229a5126db7124b22570143eb983b",
-    "source": "gazette",
-    "source_id": "5191825",
-    "source_url": "https://www.thegazette.co.uk/notice/5191825",
-    "title": "OG REALISATIONS 2026 LIMITED",
-    "raw_summary": "Appointment of Liquidators: Name of Company: OG REALISATIONS 2026 LIMITED Company Number: 12164104 Trading Name: Outshine …",
-    "published_at": "2026-08-17T02:01:53+00:00",
-    "ingested_at": "2026-08-17T06:18:35.196297+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "OG Realisations 2026 Limited",
-      "Outshine"
-    ],
-    "newsworthiness_score": 35,
-    "why_it_matters": "Liquidation of a company trading as Outshine could signal financial distress at a gambling-linked supplier or operator.",
-    "category": "insolvency/liquidation",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "OG Realisations 2026 Limited, trading as Outshine, has entered liquidation with a winding-up resolution filed on 17 August 2026. Both gazette notices describe the same insolvency event rather than separate developments.",
-    "cluster_summary_for": "52344b7de9ec246b:cecdc011",
-    "canonical_entities": [
-      "OG Realisations 2026",
-      "Outshine"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "cluster_pattern_type": "routine",
-    "cluster_coherent": true,
-    "cluster_significance": 25,
-    "theme_summary": "Insolvency filings have run almost weekly across the UK gambling sector since mid-August, hitting operators, machine suppliers and compliance firms alike. Casino MK, Bet St George and Bresbet all entered administration or winding-up in October and November, alongside smaller suppliers like Equusform and Carnaby Gaming Machines.",
-    "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same date, 1 October 2026, suggesting linked corporate group failure.",
-      "Bresbet Ltd (score 55) and MGE Korea (score 55) are the highest-severity cases, both tied to licensed operators or integrated gaming groups.",
-      "Lysis Gaming Compliance's winding-up in late August marks rare distress reaching into sector advisory and compliance services, not just operators.",
-      "Filings have accelerated through October and November, with Gaming International, RGG Management, Chillout Games and Bresbet all added since mid-October."
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8dd3e08dc3f7:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "f6f3394dbd91c02fbeb1b946d2013969b85644632859053db96a073ae26e08e0",
-    "source": "gazette",
-    "source_id": "5191790",
-    "source_url": "https://www.thegazette.co.uk/notice/5191790",
-    "title": "OG REALISATIONS 2026 LIMITED",
-    "raw_summary": "Resolutions for Winding-up: OG REALISATIONS 2026 LIMITED (Company Number 12164104 ) Trading Name: Outshine …",
-    "published_at": "2026-08-17T02:01:14+00:00",
-    "ingested_at": "2026-08-17T06:18:35.196299+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "OG REALISATIONS 2026 LIMITED",
-      "Outshine"
-    ],
-    "newsworthiness_score": 20,
-    "why_it_matters": "A winding-up resolution signals corporate failure, worth tracking if the company has gambling-sector links.",
-    "category": "insolvency filing",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "OG Realisations 2026 Limited, trading as Outshine, has entered liquidation with a winding-up resolution filed on 17 August 2026. Both gazette notices describe the same insolvency event rather than separate developments.",
-    "cluster_summary_for": "52344b7de9ec246b:cecdc011",
-    "canonical_entities": [
-      "OG REALISATIONS 2026",
-      "Outshine"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "cluster_pattern_type": "routine",
-    "cluster_coherent": true,
-    "cluster_significance": 25,
-    "theme_summary": "Insolvency filings have run almost weekly across the UK gambling sector since mid-August, hitting operators, machine suppliers and compliance firms alike. Casino MK, Bet St George and Bresbet all entered administration or winding-up in October and November, alongside smaller suppliers like Equusform and Carnaby Gaming Machines.",
-    "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same date, 1 October 2026, suggesting linked corporate group failure.",
-      "Bresbet Ltd (score 55) and MGE Korea (score 55) are the highest-severity cases, both tied to licensed operators or integrated gaming groups.",
-      "Lysis Gaming Compliance's winding-up in late August marks rare distress reaching into sector advisory and compliance services, not just operators.",
-      "Filings have accelerated through October and November, with Gaming International, RGG Management, Chillout Games and Bresbet all added since mid-October."
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Insolvency:8dd3e08dc3f7:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "5108d8fecfbca362b8fef36bb2635b791a9954af2817e48f7d9c7b940341529b",
     "source": "dcms",
     "source_id": null,
@@ -2893,7 +2811,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Advertising ruling",
-    "theme_id": "Advertising ruling",
+    "theme_id": null,
     "cluster_summary": "The ASA upheld two separate rulings against Dribble Media's Midnite brand within five weeks: first for ads linking gambling to escapism and harm, then for using an under-25 model in a TikTok gambling ad breaching youth protection rules. Two distinct breaches in quick succession point to recurring compliance failures in Midnite's marketing.",
     "cluster_pattern_type": "escalation",
     "cluster_coherent": true,
@@ -2937,7 +2855,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Advertising ruling",
-    "theme_id": "Advertising ruling",
+    "theme_id": null,
     "theme_summary": "The ASA has upheld five gambling advertising complaints since September, spanning operators, affiliates and even a charity lottery, while clearing only one case outright. Breaches range from youth protection to misleading profit claims and irresponsible targeting, with rulings landing roughly every two to four weeks through December.",
     "theme_key_points": [
       "Midnite (Dribble Media) upheld 16 Sept for using an under-25 model in a TikTok gambling ad, breaching youth protection rules.",
@@ -5513,15 +5431,15 @@
     "sector": "gambling",
     "canonical_category": "Advertising ruling",
     "theme_id": "Advertising ruling",
-    "theme_summary": "The ASA has upheld five gambling advertising complaints since September, spanning operators, affiliates and even a charity lottery, while clearing only one case outright. Breaches range from youth protection to misleading profit claims and irresponsible targeting, with rulings landing roughly every two to four weeks through December.",
+    "theme_summary": "The ASA upheld four separate gambling advertising complaints between October and December 2026, spanning a betting data app, an affiliate site, operator Casumo and even a charity lottery. The spread shows scrutiny extending well beyond mainstream operators into adjacent and non-profit promoters.",
     "theme_key_points": [
-      "Midnite (Dribble Media) upheld 16 Sept for using an under-25 model in a TikTok gambling ad, breaching youth protection rules.",
-      "White Hat Gaming's Casimba and Grand Ivy Casino cleared same day of under-18 targeting claims — the lone exoneration in the run.",
-      "HRY Games' AI Scorecast upheld 14 Oct for implying guaranteed betting profits; Optival's affiliate site upheld 28 Oct for irresponsible targeting.",
-      "British Heart Foundation's lottery ad upheld 9 Dec, showing ASA scrutiny extends beyond commercial operators to charitable gambling promotion."
+      "HRY Games' AI Scorecast ruled misleading on 14 October for implying guaranteed betting profits.",
+      "Optival's bestbookiesandbettingsites.co.uk found on 28 October to have irresponsibly targeted a paid search ad, flagging affiliate compliance risk.",
+      "Recro's Casumo brand upheld against on 11 November for an ad encouraging socially irresponsible gambling.",
+      "British Heart Foundation's charity lottery ad ruled socially irresponsible on 9 December, pulling charitable operators into the same scrutiny."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:9eef8ee281e2:067ec139"
+    "theme_summary_for": "Advertising ruling:4ac37a19cd3c:067ec139"
   },
   {
     "id": "385ddcdd94383bdf9f9d8b677ebac7bb32398d68f53d93cfd4f74f5bc64f44cc",
@@ -7031,15 +6949,15 @@
     "sector": "gambling",
     "canonical_category": "Advertising ruling",
     "theme_id": "Advertising ruling",
-    "theme_summary": "The ASA has upheld five gambling advertising complaints since September, spanning operators, affiliates and even a charity lottery, while clearing only one case outright. Breaches range from youth protection to misleading profit claims and irresponsible targeting, with rulings landing roughly every two to four weeks through December.",
+    "theme_summary": "The ASA upheld four separate gambling advertising complaints between October and December 2026, spanning a betting data app, an affiliate site, operator Casumo and even a charity lottery. The spread shows scrutiny extending well beyond mainstream operators into adjacent and non-profit promoters.",
     "theme_key_points": [
-      "Midnite (Dribble Media) upheld 16 Sept for using an under-25 model in a TikTok gambling ad, breaching youth protection rules.",
-      "White Hat Gaming's Casimba and Grand Ivy Casino cleared same day of under-18 targeting claims — the lone exoneration in the run.",
-      "HRY Games' AI Scorecast upheld 14 Oct for implying guaranteed betting profits; Optival's affiliate site upheld 28 Oct for irresponsible targeting.",
-      "British Heart Foundation's lottery ad upheld 9 Dec, showing ASA scrutiny extends beyond commercial operators to charitable gambling promotion."
+      "HRY Games' AI Scorecast ruled misleading on 14 October for implying guaranteed betting profits.",
+      "Optival's bestbookiesandbettingsites.co.uk found on 28 October to have irresponsibly targeted a paid search ad, flagging affiliate compliance risk.",
+      "Recro's Casumo brand upheld against on 11 November for an ad encouraging socially irresponsible gambling.",
+      "British Heart Foundation's charity lottery ad ruled socially irresponsible on 9 December, pulling charitable operators into the same scrutiny."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:9eef8ee281e2:067ec139"
+    "theme_summary_for": "Advertising ruling:4ac37a19cd3c:067ec139"
   },
   {
     "id": "c91f8ffd97517312c9bfd898b497cabad9122751ddc513bfdd9009051b572005",
@@ -8498,15 +8416,15 @@
     "sector": "gambling",
     "canonical_category": "Advertising ruling",
     "theme_id": "Advertising ruling",
-    "theme_summary": "The ASA has upheld five gambling advertising complaints since September, spanning operators, affiliates and even a charity lottery, while clearing only one case outright. Breaches range from youth protection to misleading profit claims and irresponsible targeting, with rulings landing roughly every two to four weeks through December.",
+    "theme_summary": "The ASA upheld four separate gambling advertising complaints between October and December 2026, spanning a betting data app, an affiliate site, operator Casumo and even a charity lottery. The spread shows scrutiny extending well beyond mainstream operators into adjacent and non-profit promoters.",
     "theme_key_points": [
-      "Midnite (Dribble Media) upheld 16 Sept for using an under-25 model in a TikTok gambling ad, breaching youth protection rules.",
-      "White Hat Gaming's Casimba and Grand Ivy Casino cleared same day of under-18 targeting claims — the lone exoneration in the run.",
-      "HRY Games' AI Scorecast upheld 14 Oct for implying guaranteed betting profits; Optival's affiliate site upheld 28 Oct for irresponsible targeting.",
-      "British Heart Foundation's lottery ad upheld 9 Dec, showing ASA scrutiny extends beyond commercial operators to charitable gambling promotion."
+      "HRY Games' AI Scorecast ruled misleading on 14 October for implying guaranteed betting profits.",
+      "Optival's bestbookiesandbettingsites.co.uk found on 28 October to have irresponsibly targeted a paid search ad, flagging affiliate compliance risk.",
+      "Recro's Casumo brand upheld against on 11 November for an ad encouraging socially irresponsible gambling.",
+      "British Heart Foundation's charity lottery ad ruled socially irresponsible on 9 December, pulling charitable operators into the same scrutiny."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:9eef8ee281e2:067ec139"
+    "theme_summary_for": "Advertising ruling:4ac37a19cd3c:067ec139"
   },
   {
     "id": "dfcae8773cc159e26a5b1f50f528477720c2698c3db198d0c2a0e6e42d76a641",
@@ -11132,15 +11050,15 @@
     "sector": "gambling",
     "canonical_category": "Advertising ruling",
     "theme_id": "Advertising ruling",
-    "theme_summary": "The ASA has upheld five gambling advertising complaints since September, spanning operators, affiliates and even a charity lottery, while clearing only one case outright. Breaches range from youth protection to misleading profit claims and irresponsible targeting, with rulings landing roughly every two to four weeks through December.",
+    "theme_summary": "The ASA upheld four separate gambling advertising complaints between October and December 2026, spanning a betting data app, an affiliate site, operator Casumo and even a charity lottery. The spread shows scrutiny extending well beyond mainstream operators into adjacent and non-profit promoters.",
     "theme_key_points": [
-      "Midnite (Dribble Media) upheld 16 Sept for using an under-25 model in a TikTok gambling ad, breaching youth protection rules.",
-      "White Hat Gaming's Casimba and Grand Ivy Casino cleared same day of under-18 targeting claims — the lone exoneration in the run.",
-      "HRY Games' AI Scorecast upheld 14 Oct for implying guaranteed betting profits; Optival's affiliate site upheld 28 Oct for irresponsible targeting.",
-      "British Heart Foundation's lottery ad upheld 9 Dec, showing ASA scrutiny extends beyond commercial operators to charitable gambling promotion."
+      "HRY Games' AI Scorecast ruled misleading on 14 October for implying guaranteed betting profits.",
+      "Optival's bestbookiesandbettingsites.co.uk found on 28 October to have irresponsibly targeted a paid search ad, flagging affiliate compliance risk.",
+      "Recro's Casumo brand upheld against on 11 November for an ad encouraging socially irresponsible gambling.",
+      "British Heart Foundation's charity lottery ad ruled socially irresponsible on 9 December, pulling charitable operators into the same scrutiny."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Advertising ruling:9eef8ee281e2:067ec139"
+    "theme_summary_for": "Advertising ruling:4ac37a19cd3c:067ec139"
   },
   {
     "id": "5cc46980bac1a998adfcac25e9ece83660c4aa7d08001fb2b85d32594fed4476",

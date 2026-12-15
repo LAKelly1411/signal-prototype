@@ -13520,5 +13520,87 @@
     "cluster_coherent": true,
     "cluster_significance": 5,
     "sector": "gambling"
+  },
+  {
+    "id": "50fe2b353fda98b3c196c1d8db3074e1c2d229a5126db7124b22570143eb983b",
+    "source": "gazette",
+    "source_id": "5191825",
+    "source_url": "https://www.thegazette.co.uk/notice/5191825",
+    "title": "OG REALISATIONS 2026 LIMITED",
+    "raw_summary": "Appointment of Liquidators: Name of Company: OG REALISATIONS 2026 LIMITED Company Number: 12164104 Trading Name: Outshine …",
+    "published_at": "2026-08-17T02:01:53+00:00",
+    "ingested_at": "2026-08-17T06:18:35.196297+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "OG Realisations 2026 Limited",
+      "Outshine"
+    ],
+    "newsworthiness_score": 35,
+    "why_it_matters": "Liquidation of a company trading as Outshine could signal financial distress at a gambling-linked supplier or operator.",
+    "category": "insolvency/liquidation",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "OG Realisations 2026 Limited, trading as Outshine, has entered liquidation with a winding-up resolution filed on 17 August 2026. Both gazette notices describe the same insolvency event rather than separate developments.",
+    "cluster_summary_for": "52344b7de9ec246b:cecdc011",
+    "canonical_entities": [
+      "OG Realisations 2026",
+      "Outshine"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "theme_summary": "Insolvency filings have run almost weekly across the UK gambling sector since mid-August, hitting operators, machine suppliers and compliance firms alike. Casino MK, Bet St George and Bresbet all entered administration or winding-up in October and November, alongside smaller suppliers like Equusform and Carnaby Gaming Machines.",
+    "theme_key_points": [
+      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same date, 1 October 2026, suggesting linked corporate group failure.",
+      "Bresbet Ltd (score 55) and MGE Korea (score 55) are the highest-severity cases, both tied to licensed operators or integrated gaming groups.",
+      "Lysis Gaming Compliance's winding-up in late August marks rare distress reaching into sector advisory and compliance services, not just operators.",
+      "Filings have accelerated through October and November, with Gaming International, RGG Management, Chillout Games and Bresbet all added since mid-October."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:8dd3e08dc3f7:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "f6f3394dbd91c02fbeb1b946d2013969b85644632859053db96a073ae26e08e0",
+    "source": "gazette",
+    "source_id": "5191790",
+    "source_url": "https://www.thegazette.co.uk/notice/5191790",
+    "title": "OG REALISATIONS 2026 LIMITED",
+    "raw_summary": "Resolutions for Winding-up: OG REALISATIONS 2026 LIMITED (Company Number 12164104 ) Trading Name: Outshine …",
+    "published_at": "2026-08-17T02:01:14+00:00",
+    "ingested_at": "2026-08-17T06:18:35.196299+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "OG REALISATIONS 2026 LIMITED",
+      "Outshine"
+    ],
+    "newsworthiness_score": 20,
+    "why_it_matters": "A winding-up resolution signals corporate failure, worth tracking if the company has gambling-sector links.",
+    "category": "insolvency filing",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "OG Realisations 2026 Limited, trading as Outshine, has entered liquidation with a winding-up resolution filed on 17 August 2026. Both gazette notices describe the same insolvency event rather than separate developments.",
+    "cluster_summary_for": "52344b7de9ec246b:cecdc011",
+    "canonical_entities": [
+      "OG REALISATIONS 2026",
+      "Outshine"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "theme_summary": "Insolvency filings have run almost weekly across the UK gambling sector since mid-August, hitting operators, machine suppliers and compliance firms alike. Casino MK, Bet St George and Bresbet all entered administration or winding-up in October and November, alongside smaller suppliers like Equusform and Carnaby Gaming Machines.",
+    "theme_key_points": [
+      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same date, 1 October 2026, suggesting linked corporate group failure.",
+      "Bresbet Ltd (score 55) and MGE Korea (score 55) are the highest-severity cases, both tied to licensed operators or integrated gaming groups.",
+      "Lysis Gaming Compliance's winding-up in late August marks rare distress reaching into sector advisory and compliance services, not just operators.",
+      "Filings have accelerated through October and November, with Gaming International, RGG Management, Chillout Games and Bresbet all added since mid-October."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:8dd3e08dc3f7:067ec139",
+    "sector": "gambling"
   }
 ]

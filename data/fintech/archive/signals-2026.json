@@ -3686,5 +3686,45 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Insolvency:12efa012ce75:4975febf"
+  },
+  {
+    "id": "05befff39aeae0f851ceaa3ae9f93060c00a5e3cd96c4e03df1c1a0221b43f2d",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/wise-class-a--wise/accession-as-guarantor-to-the-notes/9723777",
+    "title": "Wise: Accession as guarantor to the Notes",
+    "raw_summary": "RNS announcement from Wise (WISE).",
+    "published_at": "2026-08-17T07:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.595113+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Wise"
+    ],
+    "canonical_entities": [
+      "Wise Payments Limited"
+    ],
+    "newsworthiness_score": 35,
+    "why_it_matters": "Signals a change in Wise's debt structure as a new guarantor accedes to its notes, relevant to creditors and investors.",
+    "category": "Corporate filing",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Corporate filing",
+    "theme_id": null,
+    "cluster_summary": "Wise moves through its standard listed-company calendar: a notes guarantor accession, AGM notice and result, Companies House accounts, several officer and director changes, a Q2 FY27 trading statement and H1 FY27 results in November. Nothing here points to distress or strategic upheaval, just routine governance and reporting cadence.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 20,
+    "cluster_summary_for": "e347277ff9a8e782:642be20c",
+    "theme_summary": "Four major UK payments firms worked through routine corporate filing cycles between August and September 2026. Monzo, Wise and Klarna each filed annual accounts with Companies House, while Wise also confirmed a new notes guarantor and an AGM result, and PayPoint used a Capital Markets Day to set out growth plans.",
+    "theme_key_points": [
+      "Wise filed accounts on 25 September 2026, days after confirming AGM results and a new guarantor accession to its Notes on 17 August",
+      "Monzo Bank Limited filed its annual accounts on 27 August 2026, the first in this filing run",
+      "Klarna's UK regulated entity, Klarna Financial Services UK Limited, filed full accounts on 29 September 2026 ahead of BNPL regulatory scrutiny",
+      "PayPoint's Capital Markets Day on 29 September 2026 set out growth drivers rather than a standard filing, the outlier in the group"
+    ],
+    "theme_direction": "steady",
+    "theme_summary_for": "Corporate filing:3c7bca8b8b91:4975febf"
   }
 ]
