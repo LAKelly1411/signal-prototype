@@ -13602,5 +13602,73 @@
     "theme_direction": "building",
     "theme_summary_for": "Insolvency:8dd3e08dc3f7:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "5108d8fecfbca362b8fef36bb2635b791a9954af2817e48f7d9c7b940341529b",
+    "source": "dcms",
+    "source_id": null,
+    "source_url": "https://www.gov.uk/government/news/two-trustees-terms-extended-on-the-national-lottery-heritage-fund-board",
+    "title": "Two Trustees’ terms extended on the National Lottery Heritage Fund Board",
+    "raw_summary": "Mukesh Sharma's term as a Trustee of The National Lottery Heritage Fund has been extended by four months and James Twining's term by six months.\r\n\r\nThese extensions were made by the previous Prime Minister.\r\n",
+    "published_at": "2026-08-17T11:54:28+00:00",
+    "ingested_at": "2026-08-17T14:18:11.822402+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "National Lottery Heritage Fund",
+      "Mukesh Sharma",
+      "James Twining"
+    ],
+    "newsworthiness_score": 8,
+    "why_it_matters": "Minor governance update on National Lottery Heritage Fund trustees, of limited direct relevance to gambling industry operators.",
+    "category": "board appointments",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "National Lottery Heritage Fund",
+      "Mukesh Sharma",
+      "James Twining"
+    ],
+    "canonical_category": "Board and director changes",
+    "theme_id": null,
+    "sector": "gambling"
+  },
+  {
+    "id": "71033b44e12e65b34dd5bdb9d45c9098c129d6800a8a15f09ba968f1e489a311",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/results-of-court-meeting-and-general-meeting/9725760",
+    "title": "evoke: Results of Court Meeting and General Meeting",
+    "raw_summary": "RNS announcement from evoke (EVOK).",
+    "published_at": "2026-08-17T14:27:00+00:00",
+    "ingested_at": "2026-08-17T14:18:11.823352+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "evoke"
+    ],
+    "newsworthiness_score": 45,
+    "why_it_matters": "Court and general meeting outcomes could confirm a scheme of arrangement affecting evoke's corporate structure or ownership.",
+    "category": "shareholder meeting results",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Evoke advances a scheme of arrangement with Court and General Meeting results in August 2026, followed by shareholding disclosures and ties to Intralot's general meeting outcome. Q3 trading update confirms the company's financial trajectory amid this corporate restructuring.",
+    "cluster_summary_for": "3f3f23d5c8083000:cecdc011",
+    "canonical_entities": [
+      "William Hill Limited"
+    ],
+    "canonical_category": "Shareholding disclosure",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 55,
+    "theme_summary": "Evoke's scheme of arrangement cleared its Court and General Meeting on 17 August, followed by two shareholding notifications within the same week and a tie to Intralot's own general meeting outcome in September. Entain separately filed a TR-1 major holdings notice on 27 August.",
+    "theme_key_points": [
+      "Evoke's Court Meeting and General Meeting results landed 17 August, confirming scheme progress.",
+      "Evoke filed a Holding(s) in Company notice on 26 August, days after the scheme vote.",
+      "Entain Holdings (UK) lodged a separate TR-1 major holdings notification on 27 August.",
+      "Intralot's 18 September general meeting outcome directly affects evoke's stake and any strategic link between the two firms."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Shareholding disclosure:853f560f841e:067ec139",
+    "sector": "gambling"
   }
 ]
