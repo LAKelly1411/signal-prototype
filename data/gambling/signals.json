@@ -1,30 +1,5 @@
 [
   {
-    "id": "0b0d9bf7138db2c885c982ecf946264b8e7e5341707440783e71e5e8d7e7c2c1",
-    "source": "gazette",
-    "source_id": "5192952",
-    "source_url": "https://www.thegazette.co.uk/notice/5192952",
-    "title": "GIGGLES & GRINS UK LTD",
-    "raw_summary": "Appointment of Liquidators: …ddress: 54 Queen Street, Glasgow G1 3DS The nature of the business of the company is: Retail sale of games and toys in specialised stores …",
-    "published_at": "2026-08-18T12:00:33+00:00",
-    "ingested_at": "2026-08-18T14:18:42.623599+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "Giggles & Grins UK Ltd"
-    ],
-    "newsworthiness_score": 8,
-    "why_it_matters": "A toy/games retailer entering liquidation is likely too tangential to gambling to interest B2B gambling trade press.",
-    "category": "insolvency filing",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "Giggles & Grins"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
     "id": "9105825cef46de924f70ef8e6aa3af4abf5aaeb89b546ee2d5823add23e603c7",
     "source": "dcms",
     "source_id": null,
@@ -46,87 +21,6 @@
       "DCMS"
     ],
     "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "a393b482db708b3024a837fc7cf8346a7d8b24e466ab5480ca76e2d7c73b7057",
-    "source": "gazette",
-    "source_id": "5192196",
-    "source_url": "https://www.thegazette.co.uk/notice/5192196",
-    "title": "PSG UK FACILITIES MANAGEMENT LIMITED",
-    "raw_summary": "Petitions to Wind Up (Companies): …ue & Customs HMRC Legal Group Queen Elizabeth House, Edinburgh for Petitioner Ref: Scotland/1274145/ …",
-    "published_at": "2026-08-18T13:00:25+00:00",
-    "ingested_at": "2026-08-19T14:18:40.244015+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "PSG UK Facilities Management Limited",
-      "HMRC"
-    ],
-    "newsworthiness_score": 5,
-    "why_it_matters": "This HMRC winding-up petition concerns a facilities management firm with no apparent link to the gambling sector.",
-    "category": "winding-up petition",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "PSG UK Facilities Management",
-      "HMRC"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "84a48e8038e05f34c8b63a8ace8ba923e67796f16672d5a5948e1a37dd4ae613",
-    "source": "gazette",
-    "source_id": "5192190",
-    "source_url": "https://www.thegazette.co.uk/notice/5192190",
-    "title": "PI HOTEL LTD",
-    "raw_summary": "Petitions to Wind Up (Companies): …ue & Customs HMRC Legal Group Queen Elizabeth House, Edinburgh for Petitioner Ref: Scotland/1272344/ …",
-    "published_at": "2026-08-18T13:00:13+00:00",
-    "ingested_at": "2026-08-19T14:18:40.244019+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "PI Hotel Ltd",
-      "HM Revenue & Customs"
-    ],
-    "newsworthiness_score": 5,
-    "why_it_matters": "This HMRC insolvency petition against a hotel company shows no apparent link to gambling or gaming operators.",
-    "category": "winding-up petition",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "PI Hotel",
-      "HM Revenue & Customs"
-    ],
-    "canonical_category": "Insolvency",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "365a310082c44ac4bd5774ae005f45bcad50d142c5613cea49a859aa5cbe9dd1",
-    "source": "gazette",
-    "source_id": "5192951",
-    "source_url": "https://www.thegazette.co.uk/notice/5192951",
-    "title": "SA SCOT FOODS LTD",
-    "raw_summary": "Petitions to Wind Up (Companies): …ue & Customs HMRC Legal Group Queen Elizabeth House, Edinburgh for Petitioner Ref: Scotland/1264222/ …",
-    "published_at": "2026-08-18T12:00:30+00:00",
-    "ingested_at": "2026-08-19T14:18:40.244023+00:00",
-    "signal_type": "insolvency",
-    "entities": [
-      "SA Scot Foods Ltd",
-      "HMRC"
-    ],
-    "newsworthiness_score": 2,
-    "why_it_matters": "This HMRC winding-up petition concerns a food company with no apparent link to the gambling sector.",
-    "category": "unrelated insolvency filing",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_entities": [
-      "SA Scot Foods",
-      "HMRC"
-    ],
-    "canonical_category": "Insolvency",
     "theme_id": null,
     "sector": "gambling"
   },
@@ -2964,15 +2858,15 @@
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "cluster_summary": "Equusform Limited, a horse racing data supplier to bookmakers, has moved from creditors' meetings in mid-September 2026 to liquidation by early October, pointing to a clean insolvency process reaching its conclusion rather than a drawn-out dispute.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
@@ -3290,15 +3184,15 @@
     "cluster_coherent": true,
     "cluster_significance": 40,
     "cluster_summary_for": "79ee6c333a759caf:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -3396,15 +3290,15 @@
     "cluster_coherent": false,
     "cluster_significance": 2,
     "cluster_summary_for": "6dddf90984997240:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -4143,15 +4037,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8932c6012be5f9f4:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -4267,15 +4161,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -4361,15 +4255,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "615cd328b3491de8:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -4401,15 +4295,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "615cd328b3491de8:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -4445,15 +4339,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -4489,15 +4383,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -4533,15 +4427,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling"
   },
   {
@@ -4820,15 +4714,15 @@
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139",
     "sector": "gambling",
     "cluster_summary": "Casino MK Limited faced a winding-up petition in October, followed by Luxury Leisure MK Limited entering liquidation in December. The shared 'MK' naming and timing suggest both entities relate to the same Milton Keynes casino operation, pointing to a corporate restructuring or collapse within the Luxury Leisure group.",
     "cluster_pattern_type": "escalation",
@@ -5150,15 +5044,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b36ad0533035e18f:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "a97d57eac7dc20b51ed80d5037cdd682518c08f405192148367ec3d07423164b",
@@ -6683,15 +6577,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "4774be45ff27089f14de89fc3207d2a7bce37201955692bca133717cac2eefd3",
@@ -6923,15 +6817,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "1b3b88cd9371d643e2b73668436d384289999f90fd9df7d4ccfeff40fd82c1d9",
@@ -6963,15 +6857,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "5c573b30cdd0f8c21cf2f3340c2c4ca670fbac855c4f24394dc2f5a44d331376",
@@ -7003,15 +6897,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "24a2d627cf26fa8b1c93f72fc95d0a927f5507f0604c659ca3e395a9c2a5d7e2",
@@ -8079,15 +7973,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "b608567cde6d0c6c:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "88a038ddb808d4a67bd9e6867db0bc277e8a6ee193cb580a9cdc11c98920653d",
@@ -8119,15 +8013,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "b608567cde6d0c6c:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "93354ae9de21beb493129c85d99c7ee4607dcd45f3c14056cc26bd992bbce5b4",
@@ -8257,15 +8151,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b36ad0533035e18f:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "4397adc33d380c39bf3e472fcffbe8ecd6042ad132fd1b011659b7d4526a55c2",
@@ -8961,15 +8855,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "d8642480d0476b6db181d1e49537e1e921b912226b7de4f3f876b5e06c6e807b",
@@ -9324,15 +9218,15 @@
     "cluster_coherent": true,
     "cluster_significance": 30,
     "cluster_summary_for": "31f148808f0e22ce:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "dca16ff30cc6d08b02be02eb95f4312f3cf1c3dd145d796216db8de40d32f192",
@@ -9364,15 +9258,15 @@
     "cluster_coherent": true,
     "cluster_significance": 30,
     "cluster_summary_for": "31f148808f0e22ce:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "de2977a5e11bbca30f6cd14adc150d1ebcb3b8c73e1a8a88bc957ef94467c135",
@@ -10151,15 +10045,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "35d8a28f0c771548:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "98b49384263a409561d8c4b8203159123643ea03315d04a443710ae4a5f48eda",
@@ -10193,15 +10087,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "35d8a28f0c771548:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "ea0fe290fb2866ca09691d60161131f02d0af8558354052d6b1c5b6898925cce",
@@ -10289,15 +10183,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "43aa04cfdcd4dab61226185d2cf09ab22861b502c104fa1835dacf646a50d71a",
@@ -10331,15 +10225,15 @@
     "cluster_coherent": false,
     "cluster_significance": 5,
     "cluster_summary_for": "24396bed9040af5a:cecdc011",
-    "theme_summary": "Gazette filings for insolvency, winding-up and administration have hit 22 gambling-linked companies between mid-September and early December, moving from niche suppliers to licensed operators. Bet St George and Bresbet entered administration, while Casino MK, Luxury Leisure MK and Club Gaming faced winding-up petitions, pushing severity scores higher through November and December.",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
     "theme_key_points": [
-      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all filed on the same day, 1 October, pointing to shared corporate ownership",
-      "Equusform, a horse racing data supplier, went from creditors' meetings (18 Sept) to liquidation (1 Oct) within two weeks",
-      "Severity escalates toward year-end: Bresbet (score 55, 10 Nov) and Club Gaming (score 55, 4 Dec) are the highest-scored cases, both licensed operators",
-      "Gaming International Limited generated three separate gazette notices on 28 October alone, reflecting a messy multi-stage collapse"
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:ecf65457269f:067ec139"
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
   },
   {
     "id": "11659c27ed033ca07f9bccdcb6915a05b173615c2ef4211e7076a93aa7d743ee",
@@ -11560,5 +11454,76 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Policy and legislation:1b3bdc36bc3c:067ec139"
+  },
+  {
+    "id": "049d5d5fe611ef1c05019a56a82d674e06e4e786f122d025336841a0ed26b8ea",
+    "source": "gazette",
+    "source_id": "5274533",
+    "source_url": "https://www.thegazette.co.uk/notice/5274533",
+    "title": "MAZE THEORY GAMES GROUP LIMITED",
+    "raw_summary": "Resolutions for Winding-up: MAZE THEORY GAMES GROUP LIMITED …",
+    "published_at": "2026-12-16T06:13:57+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-16T15:19:35.038501+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Maze Theory Games Group Limited"
+    ],
+    "canonical_entities": [
+      "Maze Theory Games"
+    ],
+    "newsworthiness_score": 25,
+    "why_it_matters": "A gaming company's voluntary winding-up signals financial distress, relevant for tracking industry consolidation and failures.",
+    "category": "Insolvency",
+    "cluster_id": "9d03a7b284b29eef",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": "Insolvency",
+    "cluster_summary": "Maze Theory Games Group Limited has entered voluntary liquidation, per a 16 December 2026 gazette notice, with a duplicate filing confirming the same winding-up. The company sits in video-game development rather than gambling, so the relevance to a betting or gaming-regulation newsroom is marginal.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": false,
+    "cluster_significance": 8,
+    "cluster_summary_for": "9d03a7b284b29eef:cecdc011",
+    "theme_summary": "Insolvency filings have hit 23 gambling-linked companies since September, spanning licensed betting operators, casinos, gaming machine suppliers and data providers. Volume rose sharply from three cases in September to eleven in October, with Club Gaming and Bresbet entering formal proceedings in the highest-severity cases recorded through early December.",
+    "theme_key_points": [
+      "Bresbet Ltd (10 Nov) and Club Gaming Ltd (4 Dec) both scored 55, the period's highest-severity entries, both licensed betting operators.",
+      "Multilinea Leeds Ltd, formerly Global Gaming Ventures (Leeds), entered liquidation 1 October alongside sister company Multilinea Developments.",
+      "Land-based operators clustered late in the run: Casino MK (9 Oct), Bet St George (12 Oct), Luxury Leisure MK (2 Dec).",
+      "Supply-chain casualties include racing data firm Equusform (creditors' meeting 18 Sept, liquidation 1 Oct) and gaming machine supplier Carnaby Gaming Machines (1 Oct)."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:438e73e26434:067ec139"
+  },
+  {
+    "id": "86c33839ab005b3a92251636e6a5b28e4684940d497dc9ecb827b9701169a6d4",
+    "source": "gazette",
+    "source_id": "5274532",
+    "source_url": "https://www.thegazette.co.uk/notice/5274532",
+    "title": "MAZE THEORY GAMES GROUP LIMITED",
+    "raw_summary": "Appointment of Liquidators: Name of Company: MAZE THEORY GAMES GROUP LIMITED …",
+    "published_at": "2026-12-16T06:13:56+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-16T15:19:35.038503+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Maze Theory Games Group Limited"
+    ],
+    "canonical_entities": [
+      "Maze Theory Games"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "A games company entering liquidation may signal wider financial stress in the gaming supply chain, though gambling relevance is unclear.",
+    "category": "Insolvency",
+    "cluster_id": "9d03a7b284b29eef",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "Maze Theory Games Group Limited has entered voluntary liquidation, per a 16 December 2026 gazette notice, with a duplicate filing confirming the same winding-up. The company sits in video-game development rather than gambling, so the relevance to a betting or gaming-regulation newsroom is marginal.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": false,
+    "cluster_significance": 8,
+    "cluster_summary_for": "9d03a7b284b29eef:cecdc011"
   }
 ]
