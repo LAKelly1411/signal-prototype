@@ -13670,5 +13670,78 @@
     "theme_direction": "building",
     "theme_summary_for": "Shareholding disclosure:853f560f841e:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "5c6ab733b571936fbb64cf7f502550f8fc8d0f55146c651e29d175b8802be601",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/news/article/holland-park-leisure-limited-fined-gbp150-000",
+    "title": "Holland Park Leisure Limited fined £150,000",
+    "raw_summary": "",
+    "published_at": "2026-08-18T00:00:00+00:00",
+    "ingested_at": "2026-08-18T06:18:36.335037+00:00",
+    "signal_type": "enforcement",
+    "entities": [
+      "Holland Park Leisure Limited"
+    ],
+    "newsworthiness_score": 72,
+    "why_it_matters": "A Gambling Commission fine signals compliance failings and reinforces enforcement risk for operators across the sector.",
+    "category": "licence enforcement/fine",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "The Gambling Commission has hit Holland Park Leisure with a £150,000 fine for licence failings, with the enforcement action first flagged in late July and confirmed in August. The two entries track the same case moving from initial signal to finalised penalty.",
+    "cluster_summary_for": "3278b45fb45ee3b7:cecdc011",
+    "canonical_entities": [
+      "Holland Park Leisure"
+    ],
+    "canonical_category": "Licence action",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 40,
+    "theme_summary": "The Gambling Commission has taken seven licence actions since mid-August, spanning a £150,000 fine against Holland Park Leisure, operator suspensions at BresBet, Bet St George and Targetlocal, a supplier suspension at Tom Horn Gaming, and personal licence revocations against three individuals. Action has continued at roughly fortnightly intervals through to early November.",
+    "theme_key_points": [
+      "Holland Park Leisure fined £150,000 on 18 August, the only financial penalty in the run",
+      "BresBet Ltd and Bet St George Ltd both had licences suspended on 28 August",
+      "Tom Horn Gaming suspended 8 September, the only supplier-side action, risking operator contracts",
+      "Three individuals - Ayeni Ibukun Samson, Solange Juellato De Sa Nogueira, Saha Santanu - had personal licences revoked between September and November"
+    ],
+    "theme_direction": "steady",
+    "theme_summary_for": "Licence action:b95136b8f551:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "f51b2783c10e2e4e48e43ee5d843fd15bd6c1c83f6327ae01ce86f4550b69793",
+    "source": "bgc",
+    "source_id": null,
+    "source_url": "https://bettingandgamingcouncil.com/news/bgc-members-outperform-other-age-restricted-retailers-in-latest-test-purchasing",
+    "title": "BGC members outperform other age-restricted retailers in latest test purchasing",
+    "raw_summary": "",
+    "published_at": "2026-08-18T00:00:00+00:00",
+    "ingested_at": "2026-08-18T10:19:16.321974+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Betting and Gaming Council (BGC)"
+    ],
+    "newsworthiness_score": 42,
+    "why_it_matters": "BGC's compliance data supports industry self-regulation claims, relevant to ongoing debates over age verification standards and regulatory scrutiny.",
+    "category": "age verification / responsible gambling",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Betting and Gaming Council"
+    ],
+    "canonical_category": "Policy and legislation",
+    "theme_id": null,
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with dozens of written questions covering planning restrictions on betting shops, Financial Risk Assessment rollout, Gambling Commission staff conflicts, and prediction-market licensing. DCMS confirmed plans to let councils block new gambling premises and announced a consultation to repeal the 'aim to permit' duty, while BGC ran parallel campaigns defending betting shops and casinos.",
+    "theme_key_points": [
+      "DCMS confirmed 28 August it will let councils reject new gambling premises, reversing the pro-licensing presumption; 15 October written answer signals a consultation to repeal the 'aim to permit' duty entirely.",
+      "Five separate written questions on 1 September asked whether prediction markets/event contracts need Gambling Commission licensing — government confirmed they do each time.",
+      "Gambling Commission conflict-of-interest scrutiny sharpened: 28 August questions on staff revolving-door risk, followed by 9 October questions on ex-director GamReg Consulting's post-exit dealings.",
+      "Gambling Commission issued new gaming machine rules on 30 September and published 2025-26 industry statistics on 17 September, while acting CEO Sarah Gardner gave three separate policy speeches between October and November."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Policy and legislation:20ce249208e0:067ec139",
+    "sector": "gambling"
   }
 ]
