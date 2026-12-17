@@ -13849,5 +13849,65 @@
     "canonical_category": "Insolvency",
     "theme_id": null,
     "sector": "gambling"
+  },
+  {
+    "id": "c0a0b93caa2084ba64acb697563f28b6a84c22cf3601143fae3a5e4b03bd9afa",
+    "source": "gazette",
+    "source_id": "5193039",
+    "source_url": "https://www.thegazette.co.uk/notice/5193039",
+    "title": "Resolutions for Winding-up",
+    "raw_summary": "Resolutions for Winding-up: GREAT FILTER GAMES LTD …",
+    "published_at": "2026-08-18T17:40:28+00:00",
+    "ingested_at": "2026-08-20T06:18:36.857098+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Great Filter Games Ltd"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "A gaming-related company's voluntary winding-up may signal financial distress worth tracking for industry consolidation trends.",
+    "category": "company winding-up",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Great Filter Games Ltd has filed for insolvency and entered voluntary winding-up, per gazette notices dated 18 August 2026. Details remain sparse, with no indication of debt size, creditors or wider fallout beyond the studio itself.",
+    "cluster_summary_for": "d069aca19ae56b88:cecdc011",
+    "canonical_entities": [
+      "Great Filter Games"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "sector": "gambling"
+  },
+  {
+    "id": "d36bc1779260677e2c094778df9085ef2ad1b3f698eb1a303473fda4be17d524",
+    "source": "gazette",
+    "source_id": "5193038",
+    "source_url": "https://www.thegazette.co.uk/notice/5193038",
+    "title": "GREAT FILTER GAMES LTD",
+    "raw_summary": "Appointment of Liquidators: Company Number: 15171613 Name of Company: GREAT FILTER GAMES LTD …",
+    "published_at": "2026-08-18T17:40:27+00:00",
+    "ingested_at": "2026-08-20T06:18:36.857100+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Great Filter Games Ltd"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "A small games company entering liquidation may signal wider distress among gaming studios, though limited detail is given.",
+    "category": "insolvency filing",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Great Filter Games Ltd has filed for insolvency and entered voluntary winding-up, per gazette notices dated 18 August 2026. Details remain sparse, with no indication of debt size, creditors or wider fallout beyond the studio itself.",
+    "cluster_summary_for": "d069aca19ae56b88:cecdc011",
+    "canonical_entities": [
+      "Great Filter Games"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "sector": "gambling"
   }
 ]
