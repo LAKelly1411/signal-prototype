@@ -13934,5 +13934,35 @@
     "canonical_category": "Policy and legislation",
     "theme_id": null,
     "sector": "gambling"
+  },
+  {
+    "id": "a29591f803e37080ec7e2e0b0a2e09987619a25d8515934c1982acdce65c4234",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/rank-group--rnk/amendment-director-pdmr-shareholding/9730379",
+    "title": "Rank Group: Amendment - Director/PDMR Shareholding",
+    "raw_summary": "RNS announcement from Rank Group (RNK).",
+    "published_at": "2026-08-19T14:19:00+00:00",
+    "ingested_at": "2026-08-19T14:18:40.245083+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Rank Group"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "Routine PDMR disclosure offers minor transparency on insider dealings at a major UK bookmaker but carries no operational impact.",
+    "category": "director shareholding notification",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Rank Group closed a Gambling Commission enforcement settlement on 7 October, days after reporting Q1 2026/27 trading figures and ahead of flagging the financial impact of Autumn Budget tax changes on 29 October. Routine AGM, annual report and PDMR filings bookend a period where compliance costs and new gambling duties both hit the operator's numbers.",
+    "cluster_summary_for": "ff491638ef5002f3:cecdc011",
+    "canonical_entities": [
+      "Rank"
+    ],
+    "canonical_category": "Shareholding disclosure",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 58,
+    "sector": "gambling"
   }
 ]
