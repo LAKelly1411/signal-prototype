@@ -13964,5 +13964,83 @@
     "cluster_coherent": true,
     "cluster_significance": 58,
     "sector": "gambling"
+  },
+  {
+    "id": "f40c20d0c1bfb7bd95b63025093940dc245e5ffb6965acf73856ee00bed310fa",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/news/article/quinnbet-gibraltar-limited-to-pay-gbp609-104-for-regulatory-failures",
+    "title": "QuinnBet (Gibraltar) Limited to pay £609,104 for regulatory failures",
+    "raw_summary": "",
+    "published_at": "2026-08-20T00:00:00+00:00",
+    "ingested_at": "2026-08-20T06:18:36.855538+00:00",
+    "signal_type": "enforcement",
+    "entities": [
+      "QuinnBet (Gibraltar) Limited"
+    ],
+    "newsworthiness_score": 78,
+    "why_it_matters": "A UK-facing operator must pay over £600k for regulatory failings, highlighting ongoing Gambling Commission enforcement pressure on licensees.",
+    "category": "AML/social responsibility enforcement",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "UK Gambling Commission has settled enforcement action against QuinnBet (Gibraltar) Limited, requiring a payment of £609,104 for anti-money-laundering and social responsibility failings. The two entries describe the same 20 August 2026 settlement.",
+    "cluster_summary_for": "66f465366837c96f:cecdc011",
+    "canonical_entities": [
+      "QuinnBet"
+    ],
+    "canonical_category": "AML and compliance failures",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 45,
+    "theme_summary": "The Gambling Commission has issued three financial penalties within six weeks, hitting Evans Amusements, Holland Park Leisure and QuinnBet (Gibraltar). QuinnBet's £609,104 settlement, announced 20 August, is the largest and most severe of the three cases.",
+    "theme_key_points": [
+      "Evans Amusements penalised 9 July; Holland Park Leisure followed 31 July, both scored in the high-50s/60s range",
+      "QuinnBet (Gibraltar) settled 20 August for £609,104, covering penalty and regulator costs",
+      "Three separate operators penalised in six weeks, spanning arcade/leisure operators to an online Gibraltar-licensed firm",
+      "QuinnBet case scored highest (78) of the three, reflecting the scale of the payout"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "AML and compliance failures:61d7143510a4:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "ab60586d5433ea66b30c6af57a3118c07e7b3b7a7e05702f0bdcbede61be96eb",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/public-register/regulatory-action/detail/341",
+    "title": "QuinnBet (Gibraltar) Limited",
+    "raw_summary": "Settlement: Commission costs, Public statement and Payment in lieu of financial penalty",
+    "published_at": "2026-08-20T00:00:00+00:00",
+    "ingested_at": "2026-08-20T06:18:36.855875+00:00",
+    "signal_type": "enforcement",
+    "entities": [
+      "QuinnBet (Gibraltar) Limited"
+    ],
+    "newsworthiness_score": 72,
+    "why_it_matters": "A UK gambling operator has settled with the regulator, paying costs and a penalty in lieu, signalling compliance failings.",
+    "category": "AML/enforcement settlement",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "UK Gambling Commission has settled enforcement action against QuinnBet (Gibraltar) Limited, requiring a payment of £609,104 for anti-money-laundering and social responsibility failings. The two entries describe the same 20 August 2026 settlement.",
+    "cluster_summary_for": "66f465366837c96f:cecdc011",
+    "canonical_entities": [
+      "QuinnBet"
+    ],
+    "canonical_category": "AML and compliance failures",
+    "theme_id": null,
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 45,
+    "theme_summary": "The Gambling Commission has issued three financial penalties within six weeks, hitting Evans Amusements, Holland Park Leisure and QuinnBet (Gibraltar). QuinnBet's £609,104 settlement, announced 20 August, is the largest and most severe of the three cases.",
+    "theme_key_points": [
+      "Evans Amusements penalised 9 July; Holland Park Leisure followed 31 July, both scored in the high-50s/60s range",
+      "QuinnBet (Gibraltar) settled 20 August for £609,104, covering penalty and regulator costs",
+      "Three separate operators penalised in six weeks, spanning arcade/leisure operators to an online Gibraltar-licensed firm",
+      "QuinnBet case scored highest (78) of the three, reflecting the scale of the payout"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "AML and compliance failures:61d7143510a4:067ec139",
+    "sector": "gambling"
   }
 ]
