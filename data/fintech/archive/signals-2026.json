@@ -3726,5 +3726,47 @@
     ],
     "theme_direction": "steady",
     "theme_summary_for": "Corporate filing:3c7bca8b8b91:4975febf"
+  },
+  {
+    "id": "7d1c8960cb48cc4490adf5f9fb21013949b1dac99ac9c8413db9b32f45d81576",
+    "source": "gazette",
+    "source_id": "5195984",
+    "source_url": "https://www.thegazette.co.uk/notice/5195984",
+    "title": "NEWTECH FINANCE LTD",
+    "raw_summary": "Petitions to Wind Up (Companies): …vities not elsewhere classified (SIC 82990), presented on Monday 13 July 2026 , at 10:30 , by MENARA FINTECH SERVICES LTD, …",
+    "published_at": "2026-08-20T13:00:20+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.594254+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Newtech Finance Ltd",
+      "Menara Fintech Services Ltd"
+    ],
+    "canonical_entities": [
+      "Newtech Finance",
+      "Menara Fintech Services"
+    ],
+    "newsworthiness_score": 40,
+    "why_it_matters": "A winding-up petition against a finance-named firm signals possible financial distress in the fintech-adjacent sector.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "A winding-up petition was filed against New Tech Finance Ltd on 14 August 2026, followed by a near-identical gazette notice on 20 August naming Newtech Finance Ltd. The duplication likely reflects one insolvency case recorded twice under slightly different company name renderings rather than two separate firms in distress.",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "cluster_summary_for": "5da753ac435f329d:642be20c",
+    "theme_summary": "Winding-up petitions have been filed against five companies touching the UK fintech and payments space since August 2026, starting with Newtech Finance and Ohm Topco and extending into adjacent sectors with Quaymile and Profound.",
+    "theme_key_points": [
+      "Newtech Finance Ltd petition filed 2026-08-20, the earliest in the run",
+      "Ohm Topco Limited petition followed 2026-09-18, roughly a month later",
+      "Quaymile Limited (IT consultancy) and Profound Limited (car leasing) petitions came in September-October, both only loosely fintech-linked",
+      "Four petitions logged across two months, August to October 2026, with no signs of slowing"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:fe9f57a0b643:4975febf"
   }
 ]
