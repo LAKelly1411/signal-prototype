@@ -14042,5 +14042,30 @@
     "theme_direction": "building",
     "theme_summary_for": "AML and compliance failures:61d7143510a4:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "bd95ade173dbe320e6517d309012ff76da2a1137152ffc5748b4fb3b005fe531",
+    "source": "gazette",
+    "source_id": "5195393",
+    "source_url": "https://www.thegazette.co.uk/notice/5195393",
+    "title": "BIZZYBODS LIMITED",
+    "raw_summary": "Appointment of Liquidators: Company Number: 05590489 Name of Company: BIZZYBODS LIMITED Nature of Business: Retail sale of games and toys in specialised stores …",
+    "published_at": "2026-08-20T17:30:15+00:00",
+    "ingested_at": "2026-08-21T06:18:38.934966+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "BIZZYBODS LIMITED"
+    ],
+    "newsworthiness_score": 3,
+    "why_it_matters": "A toy and games retailer's liquidation appears unrelated to the gambling sector and holds negligible relevance for industry journalists.",
+    "category": "insolvency filing",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "BIZZYBODS"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "sector": "gambling"
   }
 ]
