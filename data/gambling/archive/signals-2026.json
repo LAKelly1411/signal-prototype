@@ -14067,5 +14067,106 @@
     "canonical_category": "Insolvency",
     "theme_id": null,
     "sector": "gambling"
+  },
+  {
+    "id": "0f15b4d3055ddbb27a68846da548288353621be82131053ffdcc437d43896144",
+    "source": "gazette",
+    "source_id": "5196584",
+    "source_url": "https://www.thegazette.co.uk/notice/5196584",
+    "title": "INDIGO JAMM LIMITED",
+    "raw_summary": "Appointment of Liquidators: …me of Company: INDIGO JAMM LIMITED Company Number: 07489814 Nature of Business: Manufacture of other games and toys, not elsewhere classified …",
+    "published_at": "2026-08-24T01:03:25+00:00",
+    "ingested_at": "2026-08-24T06:18:44.101432+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Indigo Jamm Limited"
+    ],
+    "newsworthiness_score": 3,
+    "why_it_matters": "This is a toy manufacturer's liquidation notice with no connection to the UK gambling and gaming sector.",
+    "category": "unrelated insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_entities": [
+      "Indigo Jamm"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "sector": "gambling"
+  },
+  {
+    "id": "6e0dc6ec9dbc31bd97663b4b1875605a074779adadd4bff5daf2452b7d4f4751",
+    "source": "bgc",
+    "source_id": null,
+    "source_url": "https://bettingandgamingcouncil.com/news/black-market-betting-on-premier-league-to-hit-1bn-a-season",
+    "title": "BLACK MARKET BETTING ON PREMIER LEAGUE TO HIT £1BN A SEASON",
+    "raw_summary": "",
+    "published_at": "2026-08-24T00:00:00+00:00",
+    "ingested_at": "2026-08-24T10:18:36.913782+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Betting and Gaming Council",
+      "Premier League"
+    ],
+    "newsworthiness_score": 62,
+    "why_it_matters": "BGC's £1bn black market forecast fuels the ongoing policy debate over gambling sponsorship and advertising restrictions in football.",
+    "category": "black market growth",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "BGC's claim that Premier League black-market betting could hit £1bn a season feeds directly into the parliamentary debate over gambling advertising restrictions, with government responses signalling continued scrutiny of ads' effect on children. Both point to the same unresolved tension between tightening marketing rules and fears of pushing bettors offshore.",
+    "cluster_summary_for": "b0f45a7fa9de63ce:cecdc011",
+    "canonical_entities": [
+      "Betting and Gaming Council",
+      "Premier League"
+    ],
+    "canonical_category": "Illegal gambling",
+    "theme_id": null,
+    "theme_summary": "The Gambling Commission moved from parliamentary questioning into direct enforcement over August to November 2026, with raids, arrests, sentencing and a new push to seize illegal operators' assets. The BGC amplified this with escalating black-market betting estimates tied to football, racing and crypto platforms like Tether.bet.",
+    "theme_key_points": [
+      "BGC forecasts black-market Premier League betting hitting £1bn a season, up from earlier estimates",
+      "Gambling Commission raids seized £20,000 and made four arrests on 23 September; two men sentenced for an illegal den on 5 October",
+      "Parliament raised Tether.bet by name on 9 October alongside two separate questions on the Illegal Gambling Taskforce",
+      "Commission announced on 9 November a shift toward seizing illegal operators' profits and assets, not just prosecutions"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Illegal gambling:d58465679b70:067ec139",
+    "sector": "gambling",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 55
+  },
+  {
+    "id": "43f99c1827342e7619292d4d93dabb49596382990a6b282bf7d616459d952e17",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/public-register/regulatory-action/detail/343",
+    "title": "The Purple Gaming Company Limited",
+    "raw_summary": "Sanction: Financial penalty",
+    "published_at": "2026-08-24T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-09-04T06:18:40.043666+00:00",
+    "signal_type": "enforcement",
+    "entities": [
+      "The Purple Gaming Company Limited"
+    ],
+    "canonical_entities": [
+      "The Purple Gaming"
+    ],
+    "newsworthiness_score": 62,
+    "why_it_matters": "A Gambling Commission financial penalty signals compliance failures and highlights regulatory enforcement risk for operators.",
+    "category": "Enforcement action",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_category": "Enforcement action",
+    "theme_id": null,
+    "theme_summary": "Gambling Commission enforcement has run almost weekly since late August, hitting operators from small outfits like Sladders and Fun City to major land-based brands. Rank Group and Grosvenor Casinos settled a £5m land-based casino penalty on 7 October, followed by L&L Europe's £900,000 fine on 21 October for withdrawal delays, alongside separate criminal sentencing in the general election betting scandal.",
+    "theme_key_points": [
+      "7 October: Rank Group/Grosvenor Casinos settlement totals £5m for land-based casino regulatory failures",
+      "21 October: L&L Europe fined £900,000, including withdrawal-delay failings, same week as its separate settlement",
+      "Election betting scandal runs parallel track: two guilty pleas 10 September, three sentenced 23 October",
+      "Personal licence holders also targeted: Anthony Francis Lane fined, Loewenstein Itai warned, September-October"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Enforcement action:103af93618bc:067ec139",
+    "sector": "gambling"
   }
 ]
