@@ -2929,7 +2929,7 @@
     "newsworthiness_score": 5,
     "why_it_matters": "Generic creditor notice with no apparent link to the gambling sector, so minimal relevance to industry journalists.",
     "category": "Insolvency",
-    "cluster_id": "6dddf90984997240",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": null,
@@ -2960,10 +2960,10 @@
     "newsworthiness_score": 20,
     "why_it_matters": "A winding-up resolution signals possible insolvency, relevant if the company operates in the gambling supply chain.",
     "category": "Insolvency",
-    "cluster_id": "6dddf90984997240",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Insolvency",
-    "theme_id": "Insolvency",
+    "theme_id": null,
     "cluster_summary": "Charles H Hill Limited, a mower retailer, has filed a winding-up resolution with a creditors' notice published in the Gazette on 23 September 2026. The company has no connection to the gambling industry.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
@@ -3000,7 +3000,7 @@
     "newsworthiness_score": 2,
     "why_it_matters": "This liquidation involves a mower retailer with no connection to the gambling sector.",
     "category": "Insolvency",
-    "cluster_id": "6dddf90984997240",
+    "cluster_id": null,
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": null,
@@ -3034,7 +3034,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Tax and levy",
-    "theme_id": "Tax and levy",
+    "theme_id": null,
     "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
     "theme_key_points": [
       "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
@@ -3299,15 +3299,15 @@
     "status": "seen",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139",
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139",
     "sector": "gambling"
   },
   {
@@ -3714,15 +3714,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8932c6012be5f9f4:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139",
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139",
     "sector": "gambling"
   },
   {
@@ -3793,15 +3793,15 @@
     "status": "seen",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139",
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139",
     "sector": "gambling"
   },
   {
@@ -3837,15 +3837,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139",
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139",
     "sector": "gambling"
   },
   {
@@ -3931,15 +3931,15 @@
     "cluster_coherent": true,
     "cluster_significance": 25,
     "cluster_summary_for": "6db51496eb399d3d:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139",
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139",
     "sector": "gambling"
   },
   {
@@ -3971,15 +3971,15 @@
     "cluster_coherent": true,
     "cluster_significance": 25,
     "cluster_summary_for": "6db51496eb399d3d:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139",
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139",
     "sector": "gambling"
   },
   {
@@ -4015,15 +4015,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139",
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139",
     "sector": "gambling"
   },
   {
@@ -4059,15 +4059,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139",
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139",
     "sector": "gambling"
   },
   {
@@ -4103,15 +4103,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139",
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139",
     "sector": "gambling"
   },
   {
@@ -4389,15 +4389,15 @@
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139",
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139",
     "sector": "gambling",
     "cluster_summary": "Casino MK Limited faced a winding-up petition in October, followed by Luxury Leisure MK Limited entering liquidation in December. The shared 'MK' naming and timing suggest both entities relate to the same Milton Keynes casino operation, pointing to a corporate restructuring or collapse within the Luxury Leisure group.",
     "cluster_pattern_type": "escalation",
@@ -4612,15 +4612,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "9927f864c5afa5be7ad5c9ede426cbedf935eac20539b9b7bad9310c908d52ec",
@@ -4718,15 +4718,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b36ad0533035e18f:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "a97d57eac7dc20b51ed80d5037cdd682518c08f405192148367ec3d07423164b",
@@ -4753,15 +4753,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "f01d8ce85fe242117a172ad8c81fd0112b8ebfea315409d382a5c210b323f21b",
@@ -5182,15 +5182,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "d5e3708b4f793336ba8acaf92623ad4bf0a477633dfff8df7c574ecad119a9c6",
@@ -5471,15 +5471,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "60372307d53d27e2b717b6f3b89342545dd8e8da6affc0e2b8172fe830352e2f",
@@ -5541,15 +5541,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "ed13c7f12a675df231a276bad5577478397540c56d90be1f10760584ee38796b",
@@ -5576,15 +5576,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "edbf4251d07e8b0a98c8078b3a46f574a0b0c248118ac499596399cfb74e5c1f",
@@ -5912,15 +5912,15 @@
     "cluster_coherent": false,
     "cluster_significance": 25,
     "cluster_summary_for": "09ce3c86704682e4:cecdc011",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "baeeee272e9cd6a698e2f9668de094034fc0873fb6eff941d6e734602b69651c",
@@ -6097,15 +6097,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "58be0e224fc22784fb5ba1d65bf675d14390e07cc8c4072b7376f6186040e143",
@@ -6134,15 +6134,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "76b515f1cdffaf8a34a357798a692e1aa2aa8afe260e862b19005cd71cfc7078",
@@ -6240,15 +6240,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "4774be45ff27089f14de89fc3207d2a7bce37201955692bca133717cac2eefd3",
@@ -6480,15 +6480,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "1b3b88cd9371d643e2b73668436d384289999f90fd9df7d4ccfeff40fd82c1d9",
@@ -6520,15 +6520,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "5c573b30cdd0f8c21cf2f3340c2c4ca670fbac855c4f24394dc2f5a44d331376",
@@ -6560,15 +6560,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "24a2d627cf26fa8b1c93f72fc95d0a927f5507f0604c659ca3e395a9c2a5d7e2",
@@ -6595,15 +6595,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "3dac43cc26234388e050cdaeba4d721387df59de06d1e2c2094f4e2a946b6e48",
@@ -6635,15 +6635,15 @@
     "cluster_coherent": true,
     "cluster_significance": 62,
     "cluster_summary_for": "5d0aa58e3c21eb4d:cecdc011",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "adb7ab775eed1f64430af5188c1e5913efb3fc764a4cc619eb18b5c50904890e",
@@ -6675,15 +6675,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "33e5d00ca00ad735:cecdc011",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "f9b4cfada04a97d7a92827fb410342dedef726e1c3228a6c2017801b4e995d3e",
@@ -6745,15 +6745,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "0a77273326c90369f3c289413e8665e1e2946dc4961a49efdb56eab85f846187",
@@ -7343,15 +7343,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "4342a6f47e724300:cecdc011",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "ea37b1ba17771d6d5d195d829ccc01f73e7eb76064260043eb7d98f4230142c0",
@@ -7480,15 +7480,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "ed837e6b9fe07c84f125dd8f7ca75b92a3aa842d8d65a554b70f9d8dcc5221a5",
@@ -7628,15 +7628,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "b608567cde6d0c6c:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "88a038ddb808d4a67bd9e6867db0bc277e8a6ee193cb580a9cdc11c98920653d",
@@ -7668,15 +7668,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "b608567cde6d0c6c:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "93354ae9de21beb493129c85d99c7ee4607dcd45f3c14056cc26bd992bbce5b4",
@@ -7806,15 +7806,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b36ad0533035e18f:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "4397adc33d380c39bf3e472fcffbe8ecd6042ad132fd1b011659b7d4526a55c2",
@@ -8473,15 +8473,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "93bc67987c9cd58219f6f07f9ca5c25f34544b0a2829446eb14fb125e6c55f04",
@@ -8508,15 +8508,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "d8642480d0476b6db181d1e49537e1e921b912226b7de4f3f876b5e06c6e807b",
@@ -8871,15 +8871,15 @@
     "cluster_coherent": true,
     "cluster_significance": 30,
     "cluster_summary_for": "31f148808f0e22ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "dca16ff30cc6d08b02be02eb95f4312f3cf1c3dd145d796216db8de40d32f192",
@@ -8911,15 +8911,15 @@
     "cluster_coherent": true,
     "cluster_significance": 30,
     "cluster_summary_for": "31f148808f0e22ce:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "de2977a5e11bbca30f6cd14adc150d1ebcb3b8c73e1a8a88bc957ef94467c135",
@@ -9012,15 +9012,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "72b3b65e8867fd1ae5214b85e52e83dcd9754ff751b89022b39e21cabfaf583a",
@@ -9696,15 +9696,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "35d8a28f0c771548:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "98b49384263a409561d8c4b8203159123643ea03315d04a443710ae4a5f48eda",
@@ -9738,15 +9738,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "35d8a28f0c771548:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "ea0fe290fb2866ca09691d60161131f02d0af8558354052d6b1c5b6898925cce",
@@ -9834,15 +9834,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "43aa04cfdcd4dab61226185d2cf09ab22861b502c104fa1835dacf646a50d71a",
@@ -9876,15 +9876,15 @@
     "cluster_coherent": false,
     "cluster_significance": 5,
     "cluster_summary_for": "24396bed9040af5a:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "11659c27ed033ca07f9bccdcb6915a05b173615c2ef4211e7076a93aa7d743ee",
@@ -10933,15 +10933,15 @@
     "cluster_coherent": true,
     "cluster_significance": 45,
     "cluster_summary_for": "e4c9ee1d968fdbe5:cecdc011",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "9fbb08853bbad5501d14c0388f00a437d9542b95173c7c58a4741cd481b6fe7c",
@@ -11054,15 +11054,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "8c0e4df20397f962c1985961c584161b689fe113fbe8a032d66f601849136957",
@@ -11134,15 +11134,15 @@
     "cluster_coherent": false,
     "cluster_significance": 8,
     "cluster_summary_for": "9d03a7b284b29eef:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "86c33839ab005b3a92251636e6a5b28e4684940d497dc9ecb827b9701169a6d4",
@@ -11529,15 +11529,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "882e8dc074e51670052a7974807b274149c8d832d53f6f9a4b390f70e617bb3f",
@@ -11564,15 +11564,15 @@
     "sector": "gambling",
     "canonical_category": "Tax and levy",
     "theme_id": "Tax and levy",
-    "theme_summary": "The BGC ran a sustained lobbying campaign against gambling tax rises through September and October, but the Budget on 28 October confirmed Machine Games Duty will rise from 20% to 25% on higher-stake machines from 2027. Entain and Rank issued formal statements on the impact, and Betfred began closing shops by late November.",
+    "theme_summary": "The BGC ran a sustained lobbying campaign through October against Budget tax rises, warning of job losses at casinos, betting shops and bingo clubs. The Chancellor confirmed Machine Games Duty rising from 20% to 25% on higher-stake machines from 2027, prompting formal market statements from Entain and Rank and a wave of Betfred shop closures.",
     "theme_key_points": [
-      "BGC issued at least nine warnings between 24 September and 20 November citing threats to 36,000 betting shop jobs and £200m in casino investment",
-      "Budget confirmed on 21 October: MGD rises 20%→25% on Category B machines from April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
-      "Entain (28 October) and Rank Group (29 October) both issued separate RNS statements on the tax increase's financial impact",
-      "Betfred cited the tax rise directly when announcing further shop closures on 20 November; parliamentary questions in December shifted focus to levy fund transparency"
+      "BGC warned of threats to 36,000 betting shop jobs and a £200m casino investment drive before the Budget",
+      "MGD rise to 25% confirmed 21-23 October 2026, effective April 2027, hitting bookmakers, bingo clubs and greyhound racing funding",
+      "Entain and Rank both issued RNS statements on 28-29 October reacting to the Budget tax increases",
+      "BGC cited Betfred closures (20 November) and Flutter job cuts as direct fallout from the tax rises"
     ],
-    "theme_direction": "building",
-    "theme_summary_for": "Tax and levy:76d32aea3630:067ec139"
+    "theme_direction": "easing",
+    "theme_summary_for": "Tax and levy:0e934aad15a8:067ec139"
   },
   {
     "id": "4cc9add3acb43bb04b8f80616bdc03ef05b8402ca0affb204ef9d9f73d28c6e0",
@@ -11705,15 +11705,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "4c449a033e2779ea:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "167bfd6b127d7fe6361954e0f7288b81a976482cbd64c68266f5c3f947101678",
@@ -11745,15 +11745,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "4c449a033e2779ea:cecdc011",
-    "theme_summary": "Insolvency filings have hit 24 companies across the UK gambling supply chain since September, from betting operators Bet St George and Bresbet entering administration to casino group Luxury Leisure MK and racing-data supplier Equusform winding up. The pace has stayed high through October to December, touching machine operators, game studios and licensed operators alike.",
+    "theme_summary": "Insolvency filings across UK gambling have run almost weekly since October, spanning casino operators, betting shops, gaming-machine suppliers and games studios. October brought a wave tied to the Multilinea/Global Gaming Ventures corporate group and Carnaby Gaming Machines, while November and December added betting operators Bresbet and Club Gaming plus casino group Luxury Leisure MK.",
     "theme_key_points": [
-      "Bresbet Ltd (Nov 10) and Club Gaming Ltd (Dec 4) scored highest at 55, both licensed betting/gambling operators facing winding-up.",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), entered liquidation Oct 1 alongside sister company Multilinea Developments.",
-      "Casino MK (Oct 9) and Luxury Leisure MK (Dec 2, two linked filings) show land-based casino and machine-operator distress continuing into December.",
-      "An Isle of Man gambling operator entered overseas insolvency proceedings Dec 17, extending the pattern beyond mainland UK jurisdiction."
+      "Bresbet Ltd entered administration 10 November with the highest distress score (55) in the set, alongside Club Gaming Ltd's winding-up petition on 4 December (also 55)",
+      "Multilinea Developments, Multilinea Leeds (formerly Global Gaming Ventures Leeds) and Carnaby Gaming Machines all filed in the same week of 1 October, pointing to one corporate group's collapse",
+      "Gaming International Limited logged three separate liquidation filings on 28 October, each flagged for creditor and employee impact",
+      "Casino operators Casino MK (9 October) and Luxury Leisure MK (2 December) show land-based gambling venues alongside online-adjacent firms like Virtual Arts and Maze Theory Games"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:bf5221aef339:067ec139"
+    "theme_summary_for": "Insolvency:8153a19cadb6:067ec139"
   },
   {
     "id": "78db004a1afee6023d51dedf67b156c627a9570e56f3d55eeeda60ba02d1d519",
@@ -11957,5 +11957,303 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Policy and legislation:f4452a85685a:067ec139"
+  },
+  {
+    "id": "52492882366cce9381910783a99aa05ab6e21b30d1b80c7b06c70857ece13d49",
+    "source": "parliament",
+    "source_id": "1968120",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-03/49320",
+    "title": "Written question: Video Games: Gambling",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, what is her assessment of (a) the risks of in-game gifting and spending on online gaming for children and (b) whether this functionality should be restricted for under 16s.\nA: The Government is committed to ensuring that video games are enjoyed safely and responsibly by everyone, particularly children and young people. In-game gifting and spending are features in many online games. Under the Pan European Game Information (PEGI)...",
+    "published_at": "2026-12-03T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298373+00:00",
+    "signal_type": "policy",
+    "entities": [],
+    "canonical_entities": [],
+    "newsworthiness_score": 35,
+    "why_it_matters": "Signals continued government scrutiny of loot boxes and in-game spending, a precursor to possible regulation affecting gaming and gambling crossover.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "7fee446ac23e723c849ed3ea7710d206c8852e164e7493e4658d61bc8712c0da",
+    "source": "parliament",
+    "source_id": "1971320",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52247",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, whether her Department plans to pub\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298375+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "canonical_entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "newsworthiness_score": 42,
+    "why_it_matters": "Signals continued government scrutiny of loot box protections, relevant to gambling-adjacent regulation affecting game publishers and child safeguarding policy.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "159cba8633a582dba105ea87147eea180b3d4e459847ee71e330cd725aec5887",
+    "source": "parliament",
+    "source_id": "1971319",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52246",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, what metrics her Department will us\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298378+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "canonical_entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "newsworthiness_score": 35,
+    "why_it_matters": "Signals government intent to tighten loot box protections, a gambling-adjacent issue that could inform future regulatory scope.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "940d624189e21c8134b2850f95c58ab0a1cf956c4f663dcbfc0e5d62cda8c628",
+    "source": "parliament",
+    "source_id": "1971318",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52245",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, what enforcement action will be ava\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298383+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "canonical_entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "newsworthiness_score": 42,
+    "why_it_matters": "Signals possible future enforcement or regulation on loot boxes, which could affect video games and gambling-adjacent monetisation practices.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "03796b244a539292e15ff66f855879ea569667c88e7c77258cc8882fd85bc7fd",
+    "source": "parliament",
+    "source_id": "1971316",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52243",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, whether her Department will require\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298386+00:00",
+    "signal_type": "policy",
+    "entities": [],
+    "canonical_entities": [],
+    "newsworthiness_score": 45,
+    "why_it_matters": "Signals potential government move toward mandatory loot box regulation, which could extend gambling-style scrutiny to video games.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "f796217020f0aa20a8cc37d471915a812af70b535fe371907a61667905d24971",
+    "source": "parliament",
+    "source_id": "1971315",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52242",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, whether her Department will require\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298391+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "canonical_entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "newsworthiness_score": 42,
+    "why_it_matters": "Signals potential government action tightening loot box regulation, a gambling-adjacent issue affecting video game publishers and child protection policy.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "d47458547ae982b195f114bbe5f4823156710b6a78353458950784dc78dfb72c",
+    "source": "parliament",
+    "source_id": "1971314",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52241",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, whether her Department will require\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298393+00:00",
+    "signal_type": "policy",
+    "entities": [],
+    "canonical_entities": [],
+    "newsworthiness_score": 40,
+    "why_it_matters": "Signals potential government shift from industry self-regulation toward mandatory loot box protections affecting games and gambling-adjacent sectors.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "cf0007d7a26c024cbf5f223c1ed4f8990017bc030113eaa692e9ef8563c9381f",
+    "source": "parliament",
+    "source_id": "1971313",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52240",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, whether her Department will require\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298396+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "canonical_entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "newsworthiness_score": 42,
+    "why_it_matters": "Signals continued government scrutiny of loot box regulation, which could foreshadow future statutory controls affecting gaming and gambling-adjacent industries.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "aee376daf44d6ed1c3435c9c351e52fad43a52b3af7b4c3c8d14ecf8eaaf4028",
+    "source": "parliament",
+    "source_id": "1971362",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52239",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, what minimum standards for age assu\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298398+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "canonical_entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "newsworthiness_score": 40,
+    "why_it_matters": "Signals government intent to tighten age-assurance and loot box standards, a regulatory direction relevant to gambling-adjacent gaming operators.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "bb34bd5cba845bfc5af8f62512e15e9dfbbfe853fc6ce426779529b24f7ea004",
+    "source": "parliament",
+    "source_id": "1971360",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52237",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, whether her Department has agreed a\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298401+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "canonical_entities": [
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "newsworthiness_score": 42,
+    "why_it_matters": "Signals continued government scrutiny of loot boxes and potential tighter regulation affecting video games and gambling-adjacent mechanics.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "5966c82466f68cdcb3ab16903663733104cc63fe4bc3906af3ce9417469e39c8",
+    "source": "parliament",
+    "source_id": "1971359",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-11/52236",
+    "title": "Written question: Gambling: Video Games",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, with reference to her Department's press release entitled Government steps up industry pressure on loot box protections, published on 4 December 2026, what steps her Department will take\nA: On 4 December the Government published independent research into the effectiveness of industry-led principles for video game loot boxes alongside a plan to further improve protections. We have set a clear objective that no child should be able to access l...",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298406+00:00",
+    "signal_type": "policy",
+    "entities": [],
+    "canonical_entities": [],
+    "newsworthiness_score": 40,
+    "why_it_matters": "Signals continued government pressure on loot box regulation, a gambling-adjacent issue relevant to operators and policymakers.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
+  },
+  {
+    "id": "1109baa288f1d2135cbb2defb0f043fb41fc25a8f3f665e9c4ee845ec82aa0dc",
+    "source": "parliament",
+    "source_id": "1972277",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53346",
+    "title": "Written question: Gambling: Bank Services",
+    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, what discussions her Department has had with the Financial Conduct Authority and banking and payments sectors on ensuring that gambling transaction blocks are easy to find, activate and \nA: The majority of retail bank accounts and an increasing number of payment providers now offer opt-in gambling blocks to empower customers to manage their gambling spend. The government welcomes these tools and the efforts to make them more customisable. Th...",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-23T07:19:35.298411+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Financial Conduct Authority",
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "canonical_entities": [
+      "Financial Conduct Authority",
+      "Department for Digital, Culture, Media and Sport"
+    ],
+    "newsworthiness_score": 32,
+    "why_it_matters": "Government commentary on gambling transaction blocks signals ongoing scrutiny of bank-level player protection tools affecting operators and payment providers.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Policy and legislation",
+    "theme_id": "Policy and legislation"
   }
 ]
