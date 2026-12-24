@@ -12276,5 +12276,57 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": null
+  },
+  {
+    "id": "810cc3bc681f5c52410a432759608a4f2e011e69730e0a2574fe9d06f0f847e6",
+    "source": "gazette",
+    "source_id": "5280265",
+    "source_url": "https://www.thegazette.co.uk/notice/5280265",
+    "title": "ZENURO WHOLESALE LIMITED",
+    "raw_summary": "Meetings of Creditors: Meeting Address Unit 1, New Beck Hill, Bridlington, YO15 3BD",
+    "published_at": "2026-12-23T18:06:52+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-24T15:19:29.028565+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Zenuro Wholesale Limited"
+    ],
+    "canonical_entities": [
+      "Zenuro Wholesale"
+    ],
+    "newsworthiness_score": 5,
+    "why_it_matters": "Routine creditors meeting notice with no apparent link to gambling or gaming sector operators.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null
+  },
+  {
+    "id": "179a011d59e6c4b73b8421304352fe945198fe367bdc06b8db22751653ae33e8",
+    "source": "gazette",
+    "source_id": "5280223",
+    "source_url": "https://www.thegazette.co.uk/notice/5280223",
+    "title": "ZENURO FOODS LIMITED",
+    "raw_summary": "Meetings of Creditors: Meeting Address Unit 1, New Beck Hill, Bridlington, YO15 3BD",
+    "published_at": "2026-12-23T18:05:41+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-24T15:19:29.028568+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Zenuro Foods Limited"
+    ],
+    "canonical_entities": [
+      "Zenuro Foods"
+    ],
+    "newsworthiness_score": 5,
+    "why_it_matters": "A creditors meeting for a food company unrelated to gambling has no relevance to the gambling sector.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Insolvency",
+    "theme_id": null
   }
 ]
