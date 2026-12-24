@@ -3856,5 +3856,31 @@
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null
+  },
+  {
+    "id": "13aee5f6cda19b0d9d46f0f2c25dfc282d04fbf07bbcf6c6dbf4fbcc30022afd",
+    "source": "asa",
+    "source_id": null,
+    "source_url": "https://www.asa.org.uk/rulings/stacey-s-world-rocks.html",
+    "title": "Stacey’s World Rocks",
+    "raw_summary": "Upheld / Messaging app: A Telegram post on the Stacey’s World Rocks account was socially irresponsible by encouraging people not to pay household bills.",
+    "published_at": "2026-08-26T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.595044+00:00",
+    "signal_type": "regulatory",
+    "entities": [
+      "Stacey's World Rocks"
+    ],
+    "canonical_entities": [
+      "Stacey's World Rocks"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "An ASA ruling against irresponsible financial messaging is a minor consumer protection signal with limited direct relevance to fintech/payments firms.",
+    "category": "Other",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Other",
+    "theme_id": null
   }
 ]

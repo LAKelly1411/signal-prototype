@@ -14168,5 +14168,118 @@
     "theme_direction": "building",
     "theme_summary_for": "Enforcement action:103af93618bc:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "17c70b5d21005aeaa4348e0830253dd64a2cb15f8b6039f0a648ecf679ff8d49",
+    "source": "gazette",
+    "source_id": "5198045",
+    "source_url": "https://www.thegazette.co.uk/notice/5198045",
+    "title": "LYSIS GAMING COMPLIANCE LTD",
+    "raw_summary": "Appointment of Liquidators: Name of Company: LYSIS GAMING COMPLIANCE LTD …",
+    "published_at": "2026-08-26T01:04:13+00:00",
+    "ingested_at": "2026-08-26T14:18:46.924390+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Lysis Gaming Compliance Ltd"
+    ],
+    "newsworthiness_score": 30,
+    "why_it_matters": "A gambling compliance-focused firm entering liquidation could signal wider financial pressure in the sector's advisory services market.",
+    "category": "insolvency filing",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Lysis Gaming Compliance Ltd has entered liquidation, per a Gazette winding-up notice filed 26 August 2026. The two entries duplicate the same insolvency filing rather than adding new detail.",
+    "cluster_summary_for": "d0af372ef94c891c:cecdc011",
+    "canonical_entities": [
+      "Lysis Gaming Compliance"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "theme_summary": "Insolvency filings have hit 17 UK gambling-linked companies since late August, spanning casinos, betting shops, gaming machine suppliers and compliance firms. The pace quickened through October, with multiple Gazette notices against the same entities, before continuing into mid-November with Bresbet's administration.",
+    "theme_key_points": [
+      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all entered winding-up proceedings on the same day, 1 October 2026",
+      "Multilinea Leeds was formerly Global Gaming Ventures (Leeds), linking the collapse to a named historic operator",
+      "Bet St George (12 October) and Bresbet (10 November) both entered administration as licensed betting operators, weeks apart",
+      "Gaming International Ltd drew three separate Gazette notices on 28 October alone, the heaviest single-day concentration in the run"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:5cbccfbacd56:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "c1f2b3a59d7496f7d547a59a80c9cbed4debea55941fec9d7edd54485c8eebda",
+    "source": "gazette",
+    "source_id": "5198031",
+    "source_url": "https://www.thegazette.co.uk/notice/5198031",
+    "title": "LYSIS GAMING COMPLIANCE LTD",
+    "raw_summary": "Resolutions for Winding-up: LYSIS GAMING COMPLIANCE LTD …",
+    "published_at": "2026-08-26T01:03:49+00:00",
+    "ingested_at": "2026-08-26T14:18:46.924392+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "Lysis Gaming Compliance Ltd"
+    ],
+    "newsworthiness_score": 40,
+    "why_it_matters": "A gambling compliance firm's winding-up could signal wider financial stress among sector service providers.",
+    "category": "insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "cluster_summary": "Lysis Gaming Compliance Ltd has entered liquidation, per a Gazette winding-up notice filed 26 August 2026. The two entries duplicate the same insolvency filing rather than adding new detail.",
+    "cluster_summary_for": "d0af372ef94c891c:cecdc011",
+    "canonical_entities": [
+      "Lysis Gaming Compliance"
+    ],
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "theme_summary": "Insolvency filings have hit 17 UK gambling-linked companies since late August, spanning casinos, betting shops, gaming machine suppliers and compliance firms. The pace quickened through October, with multiple Gazette notices against the same entities, before continuing into mid-November with Bresbet's administration.",
+    "theme_key_points": [
+      "Multilinea Developments, Multilinea Leeds and Carnaby Gaming Machines all entered winding-up proceedings on the same day, 1 October 2026",
+      "Multilinea Leeds was formerly Global Gaming Ventures (Leeds), linking the collapse to a named historic operator",
+      "Bet St George (12 October) and Bresbet (10 November) both entered administration as licensed betting operators, weeks apart",
+      "Gaming International Ltd drew three separate Gazette notices on 28 October alone, the heaviest single-day concentration in the run"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Insolvency:5cbccfbacd56:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "6da00dc65a091340325dd51eeb2c6c4aaa132241b89a42caaf91f4f6e3711a5f",
+    "source": "gambling_commission",
+    "source_id": null,
+    "source_url": "https://www.gamblingcommission.gov.uk/public-register/regulatory-action/detail/342",
+    "title": "Sladders Limited",
+    "raw_summary": "Sanction: Warning",
+    "published_at": "2026-08-26T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-09-04T06:18:40.043663+00:00",
+    "signal_type": "enforcement",
+    "entities": [
+      "Sladders Limited"
+    ],
+    "canonical_entities": [
+      "Sladders"
+    ],
+    "newsworthiness_score": 40,
+    "why_it_matters": "A UKGC warning against Sladders Limited signals compliance concerns and adds to the regulator's enforcement track record for the sector.",
+    "category": "Enforcement action",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_category": "Enforcement action",
+    "theme_id": null,
+    "theme_summary": "The Gambling Commission ran near-continuous enforcement through autumn 2026, peaking on 7 October with a £5m settlement against Grosvenor Casinos and parent Rank Group for land-based regulatory failures. L&L Europe followed with a £900,000 fine for withdrawal delays, while smaller operators and individual licence holders faced separate penalties and warnings across the same period.",
+    "theme_key_points": [
+      "Grosvenor Casinos and Rank Group settled jointly on 7 October 2026, accounting for the period's largest penalty at £5m",
+      "L&L Europe fined £900,000 on 21 October for failures including payout withdrawal delays",
+      "Smaller operators penalised too: Fun City (16 October), R&O Leisure (9 November), Sladders warned (26 August)",
+      "Separate track of criminal enforcement in the general election betting scandal: guilty pleas 10 September, three sentenced 23 October"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Enforcement action:f4f8abc8a1a8:067ec139",
+    "sector": "gambling"
   }
 ]
