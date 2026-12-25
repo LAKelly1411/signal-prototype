@@ -1,44 +1,5 @@
 [
   {
-    "id": "de810d6e194d97884b6ba8353417b5de187d3fcd13db7ce94cc39732ec01622e",
-    "source": "lse_rns",
-    "source_id": null,
-    "source_url": "https://www.investegate.co.uk/announcement/rns/entain--ent/tr-1-notification-of-major-holdings/9743363",
-    "title": "Entain: TR-1: Notification of Major Holdings",
-    "raw_summary": "RNS announcement from Entain (ENT).",
-    "published_at": "2026-08-27T10:00:00+00:00",
-    "ingested_at": "2026-08-27T10:18:23.583292+00:00",
-    "signal_type": "corporate_filing",
-    "entities": [
-      "Entain"
-    ],
-    "newsworthiness_score": 25,
-    "why_it_matters": "A major shareholding change at Entain could signal shifting investor confidence or influence over one of the UK's largest gambling operators.",
-    "category": "shareholder disclosure",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "Entain moves through routine corporate housekeeping alongside substantive updates: it reaffirmed FY26 EBITDA guidance despite losing the Brazil market, reported BetMGM and Q3 trading figures, and issued a formal statement on UK gambling tax increases. Director filings and a major shareholding notification round out normal governance and investor-relations activity.",
-    "cluster_summary_for": "1eb68109172b9fd6:cecdc011",
-    "canonical_entities": [
-      "Entain Holdings (UK) Limited"
-    ],
-    "canonical_category": "Shareholding disclosure",
-    "theme_id": null,
-    "cluster_pattern_type": "developing_story",
-    "cluster_coherent": true,
-    "cluster_significance": 55,
-    "theme_summary": "Entain disclosed a TR-1 major shareholding notification on 27 August, followed three weeks later by the outcome of Intralot's general meeting on 18 September, which touches evoke's stake in the Greek lottery operator. William Hill is named among the three but has no standalone disclosure in this run.",
-    "theme_key_points": [
-      "Entain's TR-1 filing dated 27 August flags a change in major holdings at the operator.",
-      "Intralot's general meeting results, published 18 September, bear on evoke's shareholding and any strategic tie-up.",
-      "Only two disclosure events recorded across three named companies in this period.",
-      "William Hill shows no direct shareholding filing despite being grouped with Entain and Intralot."
-    ],
-    "theme_direction": "steady",
-    "theme_summary_for": "Shareholding disclosure:bc99e5ec8a37:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "9a9e6a3d78593bc18d091c3e3c927bae0676ddc3a489f449f4db32c8ba2c5606",
     "source": "gazette",
     "source_id": "5200591",
