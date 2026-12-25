@@ -1,44 +1,5 @@
 [
   {
-    "id": "5fc1645b876dc5fa0e117f86dcb278d996be9ebb7813510e05be4467da13c135",
-    "source": "lse_rns",
-    "source_id": null,
-    "source_url": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/holding-s-in-company/9741983",
-    "title": "evoke: Holding(s) in Company",
-    "raw_summary": "RNS announcement from evoke (EVOK).",
-    "published_at": "2026-08-26T17:05:00+00:00",
-    "ingested_at": "2026-08-27T06:18:24.178578+00:00",
-    "signal_type": "corporate_filing",
-    "entities": [
-      "evoke"
-    ],
-    "newsworthiness_score": 20,
-    "why_it_matters": "Changes in major shareholdings can signal shifting investor confidence or influence over evoke's strategic direction.",
-    "category": "shareholder notification",
-    "cluster_id": null,
-    "status": "seen",
-    "cluster_summary": "Evoke's RNS flow runs from routine shareholder notifications through to its scheduled Q3 2026 trading update on 23 October, preceded by the formal notice a week earlier. A separate disclosure covers Intralot's general meeting outcome, touching on evoke's stake in the Greek gaming group. No single narrative ties the items beyond standard corporate reporting.",
-    "cluster_summary_for": "9533440a3b6f4953:cecdc011",
-    "canonical_entities": [
-      "William Hill Limited"
-    ],
-    "canonical_category": "Shareholding disclosure",
-    "theme_id": null,
-    "cluster_pattern_type": "routine",
-    "cluster_coherent": false,
-    "cluster_significance": 30,
-    "theme_summary": "Shareholding notifications surfaced across Entain, evoke and Intralot between late August and mid-September 2026, with TR-1 disclosures logged for Entain and holding notices for evoke alongside the outcome of an Intralot general meeting tied to evoke's stake.",
-    "theme_key_points": [
-      "Entain filed a TR-1 major holdings notification on 2026-08-27",
-      "Evoke disclosed holding changes on 2026-08-26, ahead of the Intralot meeting result",
-      "Intralot's general meeting outcome on 2026-09-18 bears directly on evoke's stake and any strategic tie",
-      "Three separate disclosure types (RNS holding notice, TR-1, GM result) appeared within three weeks"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Shareholding disclosure:d4ded646e4b3:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "de810d6e194d97884b6ba8353417b5de187d3fcd13db7ce94cc39732ec01622e",
     "source": "lse_rns",
     "source_id": null,
@@ -309,43 +270,6 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "7dfedc23199a57cf:cecdc011",
-    "sector": "gambling"
-  },
-  {
-    "id": "0cee398cb186dc94e075b58ec688c3642fec46e31f12562add2fc6be1d86fd4f",
-    "source": "parliament",
-    "source_id": "1937777",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-08-27/901170",
-    "title": "Written question: Gambling: Black Economy",
-    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, what assessment she has made of the potential impact of changes to gambling taxes and regulations on the size of the black market in that sector.\nA: The government published behavioural costings assumptions relating to gambling duty changes at Budget 2025. We want a modern regulated gambling sector and are taking action on illegal gambling. We provided an extra £26 million in funding to the Gambling C...",
-    "published_at": "2026-08-27T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-04T10:18:21.665450+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "Gambling Commission",
-      "Department for Digital, Culture, Media and Sport"
-    ],
-    "canonical_entities": [
-      "Gambling Commission",
-      "Department for Digital, Culture, Media and Sport"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Government response links gambling tax changes to black market risk, signalling ongoing policy scrutiny of regulatory reform impacts.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary activity on gambling policy has run at high volume since late August, dominated by questions on Financial Risk Assessments, planning restrictions on betting shops and adult gaming centres, and prediction markets' licensing status. By late November the government has settled two live issues: rejecting a blanket ad ban and confirming it will consult on repealing the 'aim to permit' licensing duty.",
-    "theme_key_points": [
-      "Over 20 written questions on Financial Risk Assessments between 27 Aug and 1 Sep show sustained scrutiny of affordability checks under the White Paper",
-      "Five near-identical questions on 1 September confirm prediction markets/event contracts need Gambling Commission licensing, closing a regulatory grey area",
-      "15 October written question signals a consultation to repeal the 'aim to permit' licensing duty, a significant shift for high-street expansion",
-      "20 November: BGC welcomes government rejection of a blanket gambling ad ban after weeks of lobbying, while planning permission changes for AGCs remain under consultation"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:93abe1cb44f9:067ec139",
     "sector": "gambling"
   },
   {

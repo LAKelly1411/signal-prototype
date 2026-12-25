@@ -3882,5 +3882,76 @@
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null
+  },
+  {
+    "id": "11771570c9bae9b3c62ec144cccb2dab027961c19b358cbeb307a8b6807db790",
+    "source": "companies_house",
+    "source_id": "MzU0MDUxNzQ3OWFkaXF6a2N4",
+    "source_url": "https://find-and-update.company-information.service.gov.uk/company/09446231/filing-history/MzU0MDUxNzQ3OWFkaXF6a2N4/document?format=pdf&download=0",
+    "title": "Monzo Bank Limited: Accounts filed",
+    "raw_summary": "Type: AA · Description: Accounts with accounts type full",
+    "published_at": "2026-08-27T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.593862+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Monzo Bank Limited"
+    ],
+    "canonical_entities": [
+      "Monzo Bank Limited"
+    ],
+    "newsworthiness_score": 35,
+    "why_it_matters": "Monzo's annual accounts filing could reveal financial performance details relevant to the digital banking sector.",
+    "category": "Corporate filing",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Corporate filing",
+    "theme_id": null,
+    "cluster_summary": "Monzo filed routine Companies House paperwork across Q3-Q4 2026: annual accounts, two officer changes (a departure and a new appointment), and a confirmation statement. None of the filings disclose financial figures or name the directors involved, leaving only the fact of routine corporate administration at the digital bank.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "cluster_summary_for": "8570f060271dd1f3:642be20c",
+    "theme_summary": "Routine corporate filings clustered across the sector in autumn 2026, with Monzo, Wise and Klarna all lodging annual accounts at Companies House within weeks of each other. Wise and PayPoint added separate market disclosures, covering AGM results, a new debt programme and a capital markets day.",
+    "theme_key_points": [
+      "Monzo Bank filed accounts on 2026-08-27, ahead of Wise (09-25) and Klarna's UK entity (09-29).",
+      "Wise disclosed AGM results on 2026-09-24, then launched a Euro Medium Term Note Programme on 2026-11-19.",
+      "PayPoint held a Capital Markets Day on 2026-09-29, the same day Klarna's UK accounts were filed.",
+      "Klarna's filing is the only one tied explicitly to upcoming BNPL regulatory scrutiny."
+    ],
+    "theme_direction": "steady",
+    "theme_summary_for": "Corporate filing:750f7e8dc63b:4975febf"
+  },
+  {
+    "id": "92e379d78d5b6aa1a5f30b06d2f8872ca92c162389fd77cdb539ca1eeebc3385",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/wise-class-a--wise/notice-of-agm/9742169",
+    "title": "Wise: Notice of AGM",
+    "raw_summary": "RNS announcement from Wise (WISE).",
+    "published_at": "2026-08-27T07:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.595108+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Wise"
+    ],
+    "canonical_entities": [
+      "Wise Payments Limited"
+    ],
+    "newsworthiness_score": 15,
+    "why_it_matters": "Routine AGM notice from Wise, a major UK fintech, with limited immediate news value unless resolutions are contentious.",
+    "category": "Corporate filing",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Corporate filing",
+    "theme_id": null,
+    "cluster_summary": "Wise moves through its standard corporate calendar between August and November 2026: AGM notice and result, annual accounts, Q2 and H1 FY27 results, several officer and directorate changes at Wise Payments Limited, and the launch of a Euro Medium Term Note Programme. No single event dominates; the EMTN launch is the most substantive item, adding a new debt financing channel alongside routine governance and reporting filings.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 30,
+    "cluster_summary_for": "6271e0bf803415b9:642be20c"
   }
 ]
