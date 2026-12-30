@@ -1,40 +1,5 @@
 [
   {
-    "id": "e7c7b2869ed1f76376fd607d02474ccd4ce749e1c32c275c73c854cec161b449",
-    "source": "bgc",
-    "source_id": null,
-    "source_url": "https://bettingandgamingcouncil.com/news/bgc-welcomes-appointments-to-new-shadow-team",
-    "title": "BGC WELCOMES APPOINTMENTS TO NEW SHADOW TEAM",
-    "raw_summary": "",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-02T06:18:25.854222+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "Betting and Gaming Council (BGC)"
-    ],
-    "canonical_entities": [
-      "Betting and Gaming Council"
-    ],
-    "newsworthiness_score": 35,
-    "why_it_matters": "New shadow ministers overseeing gambling policy could influence future regulation affecting UK operators and suppliers.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "f0d2a2caadcd98ee3938da15caa3c893cf1084d1a02907edef712675e7b7f944",
     "source": "bgc",
     "source_id": null,
@@ -339,120 +304,6 @@
     "sector": "gambling"
   },
   {
-    "id": "d288df5db891c01d387a0983754b6837a47294907e161961c5ca6a93bee11563",
-    "source": "parliament",
-    "source_id": "1936965",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/26169",
-    "title": "Written question: Revenue and Customs: Secondment",
-    "raw_summary": "Q: To ask the Chancellor of the Exchequer, which organisations have (a) had departmental Civil Servants seconded to HMRC and the Valuation Office since July 2024 and (b) seconded organisational staff to HMRC and the Valuation Office in that period.\nA: Since July 2024, HMRC civil servants have been seconded to the following organisations: • Gambling Commission • Office for Environmental Protection • St Helena Government • Infected Blood Compensation Authority (IBCA) • Information Commissioner's Office (...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-08T14:18:11.139221+00:00",
-    "signal_type": "regulatory",
-    "entities": [
-      "HMRC",
-      "Gambling Commission",
-      "Valuation Office"
-    ],
-    "canonical_entities": [
-      "HMRC",
-      "Gambling Commission",
-      "Valuation Office"
-    ],
-    "newsworthiness_score": 20,
-    "why_it_matters": "Shows staff secondment links between HMRC and the Gambling Commission, indicating regulatory cooperation but limited direct industry impact.",
-    "category": "Other",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Other",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "a3adfeee99dc0607bb066d4b2314fb182b4560bdf47f8094880c895b9f49a324",
-    "source": "parliament",
-    "source_id": "1938458",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/901201",
-    "title": "Written question: Retail Trade",
-    "raw_summary": "Q: To ask the Secretary of State for Housing, Communities and Local Government, what steps she is taking to support high streets.\nA: To restore high streets, we have announced measures to tackle organised crime, cut business rates for pubs, and stop the spread of vape shops and gambling outlets.Later this year, we will publish a High Streets Strategy, setting out the longer-term plan f...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-08T14:18:11.139224+00:00",
-    "signal_type": "policy",
-    "entities": [],
-    "canonical_entities": [],
-    "newsworthiness_score": 25,
-    "why_it_matters": "Signals government intent to restrict growth of gambling outlets on high streets, a potential future policy shift for retail betting operators.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "afa089a96e690d63290154d3f9dc8b0c9df0b8c0760961513cc4bc6697237034",
-    "source": "parliament",
-    "source_id": "1938457",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/901200",
-    "title": "Written question: Retail Trade: Erewash",
-    "raw_summary": "Q: To ask the Secretary of State for Housing, Communities and Local Government, what steps she is taking to support high streets in Erewash.\nA: To restore high streets, we have recently announced measures to tackle organised crime, cut business rates for pubs, and stop the spread of vape shops and gambling outletsErewash is also supported by the £24.8m Long Eaton Town Deal which is funding high s...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-08T14:18:11.139228+00:00",
-    "signal_type": "policy",
-    "entities": [],
-    "canonical_entities": [],
-    "newsworthiness_score": 15,
-    "why_it_matters": "Signals possible government moves to restrict gambling outlet spread on high streets, relevant to future licensing policy.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "sector": "gambling"
-  },
-  {
-    "id": "cf625b4a6505172c7aac04f1078f9f6af0ce42eccb5536d63695972e82bb6499",
-    "source": "parliament",
-    "source_id": "1936973",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/26177",
-    "title": "Written question: Business Rates: Valuation",
-    "raw_summary": "Q: To ask the Chancellor of the Exchequer, what Special Category Code is given by HMRC Valuation Office to (a) betting shops, (b) fast food takeaways, (c) adult gaming centres and (d) barbers.\nA: The Valuation Office publishes a list of Special Category codes and descriptions on their website here.",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-08T14:18:11.139367+00:00",
-    "signal_type": "policy",
-    "entities": [],
-    "canonical_entities": [],
-    "newsworthiness_score": 20,
-    "why_it_matters": "Clarifies HMRC valuation classification codes for betting shops and gaming centres, relevant to business rates policy discussions.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "22081219b7f7aed82a4091b2e5f5b59d2a4ab1eb4a08db0e67093da4fa4a4235",
     "source": "gazette",
     "source_id": "5207600",
@@ -620,238 +471,6 @@
     "sector": "gambling"
   },
   {
-    "id": "07f449b0038fd3babed445cdcefdeacc9161e4d6e22ff41fcab7f254fbe052bb",
-    "source": "parliament",
-    "source_id": "1936746",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/25981",
-    "title": "Written question: Gambling: Regulation",
-    "raw_summary": "Q: To ask the Chancellor of the Exchequer, what assessment his Department has made of the approach taken by the United States Commodity Futures Trading Commission to event contracts, and of its potential implications for the competitiveness of UK financial m\nA: As set out by ministers from the Department for Culture, Media and Sport in answers to questions on this topic, in order to operate in Great Britain, any prediction market would require a licence from the Gambling Commission, the independent regulator for...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-09T10:18:38.035661+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "HM Treasury",
-      "Gambling Commission",
-      "Department for Culture, Media and Sport",
-      "Commodity Futures Trading Commission"
-    ],
-    "canonical_entities": [
-      "HM Treasury",
-      "Gambling Commission",
-      "Department for Culture, Media and Sport",
-      "Commodity Futures Trading Commission"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Signals UK government stance that prediction markets/event contracts require Gambling Commission licensing, relevant to cross-border regulatory arbitrage debates.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "8339d691bbc5a4aa413539e21fc5c4c93175da1721911f1a4aba76f6d2c35994",
-    "source": "parliament",
-    "source_id": "1936745",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/25980",
-    "title": "Written question: Gambling: Regulation",
-    "raw_summary": "Q: To ask the Chancellor of the Exchequer, whether his Department plans to bring forward legislative proposals to establish a regulatory framework for prediction markets.\nA: As set out by ministers from the Department for Culture, Media and Sport in answers to questions on this topic, in order to operate in Great Britain, any prediction market would require a licence from the Gambling Commission, the independent regulator for...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-09T10:18:38.035664+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "HM Treasury",
-      "Department for Culture, Media and Sport",
-      "Gambling Commission"
-    ],
-    "canonical_entities": [
-      "HM Treasury",
-      "Department for Culture, Media and Sport",
-      "Gambling Commission"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Signals government stance that prediction markets fall under existing Gambling Commission licensing rather than new legislation.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "2ed7ef59f0ad1fbea85e359cfda08255a8ab8c3ddeb3e7ea304b041f7a640d07",
-    "source": "parliament",
-    "source_id": "1936744",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/25979",
-    "title": "Written question: Gambling: Regulation",
-    "raw_summary": "Q: To ask the Chancellor of the Exchequer, what discussions his Department has had with the Department for Culture, Media and Sport on which regulator has responsibility for prediction markets.\nA: As set out by ministers from the Department for Culture, Media and Sport in answers to questions on this topic, in order to operate in Great Britain, any prediction market would require a licence from the Gambling Commission, the independent regulator for...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-09T10:18:38.035667+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "HM Treasury",
-      "Department for Culture, Media and Sport",
-      "Gambling Commission"
-    ],
-    "canonical_entities": [
-      "HM Treasury",
-      "Department for Culture, Media and Sport",
-      "Gambling Commission"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Confirms Gambling Commission oversight of prediction markets, clarifying regulatory jurisdiction for emerging betting-adjacent products in Great Britain.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "635c1ff1e01e9ab929595b3441ae2dd579e2ee8a29455d2c1ac617317d5ebdbc",
-    "source": "parliament",
-    "source_id": "1936743",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/25978",
-    "title": "Written question: Gambling: Regulation",
-    "raw_summary": "Q: To ask the Chancellor of the Exchequer, whether his Department has asked the Financial Conduct Authority to issue perimeter guidance on event contracts.\nA: As set out by ministers from the Department for Culture, Media and Sport in answers to questions on this topic, in order to operate in Great Britain, any prediction market would require a licence from the Gambling Commission, the independent regulator for...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-09T10:18:38.035671+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "Financial Conduct Authority",
-      "Gambling Commission",
-      "HM Treasury",
-      "Department for Culture, Media and Sport"
-    ],
-    "canonical_entities": [
-      "Financial Conduct Authority",
-      "Gambling Commission",
-      "HM Treasury",
-      "Department for Culture, Media and Sport"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Clarifies that prediction markets need Gambling Commission licensing, signalling regulatory stance on event contracts and betting exchanges.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "61e01aa0b401fa5c6a16d1e15bbb00af5c2e9259c3a4c26a495a316f510a3eb9",
-    "source": "parliament",
-    "source_id": "1936742",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/25977",
-    "title": "Written question: Gambling: Regulation",
-    "raw_summary": "Q: To ask the Chancellor of the Exchequer, what recent discussions his Department has had with the Financial Conduct Authority on the regulatory treatment of prediction markets.\nA: As set out by ministers from the Department for Culture, Media and Sport in answers to questions on this topic, in order to operate in Great Britain, any prediction market would require a licence from the Gambling Commission, the independent regulator for...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-09T10:18:38.035674+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "HM Treasury",
-      "Financial Conduct Authority",
-      "Department for Culture, Media and Sport",
-      "Gambling Commission"
-    ],
-    "canonical_entities": [
-      "HM Treasury",
-      "Financial Conduct Authority",
-      "Department for Culture, Media and Sport",
-      "Gambling Commission"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Confirms prediction markets must hold a Gambling Commission licence, clarifying regulatory boundaries amid growing UK interest in the sector.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "a5bc987367db88df95c7139ca4ff1a89133d8ee128c53ae434534c5fc088a056",
-    "source": "parliament",
-    "source_id": "1936619",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/26087",
-    "title": "Written question: Gambling: Advertising",
-    "raw_summary": "Q: To ask the Secretary of State for Digital, Culture, Media and Sport, what steps she has taken to review levels of gambling advertising.\nA: The Government is clear that all policy and regulatory decisions related to gambling advertising must be made by considering a wide range of impartial, accurate and up-to-date research. We will always consider a wide range of evidence, including on the vo...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-09T14:18:26.908006+00:00",
-    "signal_type": "policy",
-    "entities": [],
-    "canonical_entities": [],
-    "newsworthiness_score": 30,
-    "why_it_matters": "Signals continued parliamentary scrutiny of gambling advertising policy, which could foreshadow future regulatory change.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "f321249d2eaf608cf4e03af67b5f84213afe9ec50274c90d633a59c121b4605f",
     "source": "gambling_commission",
     "source_id": null,
@@ -880,37 +499,6 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Enforcement action:70f51423b34f:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "fc75c9095a2e29e70664b7ad1b7a4d1ba40287977d134d460898ad11eaef0107",
-    "source": "parliament",
-    "source_id": "1936961",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/26165",
-    "title": "Written question: Amusement Arcades: Business Rates",
-    "raw_summary": "Q: To ask the Chancellor of the Exchequer, with reference to the guidance, Business Rates Multipliers: Qualifying Retail, Hospitality or Leisure, of 30 March 2026, and with reference to the No10 press release, “PM vows to save hollowed out high streets with \nA: Local Authorities determine whether a hereditament meets the legislative definition of Retail, Hospitality or Leisure (RHL) and therefore qualifies for the RHL multiplier. Ahead of Budget 2025, the Government laid a Statutory Instrument (SI) defining ‘qua...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-10T14:18:13.262685+00:00",
-    "signal_type": "policy",
-    "entities": [],
-    "canonical_entities": [],
-    "newsworthiness_score": 28,
-    "why_it_matters": "Clarifies whether amusement arcades qualify for business rates relief, affecting operating costs across the gambling leisure sector.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
     "sector": "gambling"
   },
   {
@@ -1203,185 +791,6 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Advertising ruling:9eef8ee281e2:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "5725c82f60ec33071b9acbfed61bc8ff011b3ce55307d95c8d8985f56e364bb4",
-    "source": "parliament",
-    "source_id": "1936618",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/HL2970",
-    "title": "Written question: Gambling: Risk Assessment",
-    "raw_summary": "Q: To ask His Majesty's Government what assessment they have made of the potential impact of financial risk assessments on the number of consumers using unlicensed gambling operators.\nA: The Government is committed to supporting the implementation of key measures in the 2023 Gambling White Paper, including the introduction of Financial Risk Assessments (FRAs) for online gambling. The Gambling Commission’s pilot demonstrated that Financial...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-16T10:18:33.707504+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "Gambling Commission"
-    ],
-    "canonical_entities": [
-      "Gambling Commission"
-    ],
-    "newsworthiness_score": 42,
-    "why_it_matters": "Signals ongoing government scrutiny of whether financial risk checks could push consumers toward unlicensed gambling operators.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "2a21c38d126dbbb9209e314bd456c8d9bd210d13d7ddee487bc6b8edb3c18f0f",
-    "source": "parliament",
-    "source_id": "1936655",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/HL2968",
-    "title": "Written question: Gambling: Risk Assessment",
-    "raw_summary": "Q: To ask His Majesty's Government what steps they are taking to ensure that financial risk assessments in the licensed gambling sector are frictionless for consumers.\nA: The Government is committed to supporting the implementation of key measures in the 2023 Gambling White Paper, including the introduction of Financial Risk Assessments (FRAs) for online gambling. The Gambling Commission’s pilot demonstrated that Financial...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-16T10:18:33.707507+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "Gambling Commission"
-    ],
-    "canonical_entities": [
-      "Gambling Commission"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Signals continued government progress on frictionless financial risk checks, a key White Paper reform affecting all UK operators.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "feb32a83a2b8dd06245017d393133f42659d8b81002169ef69706f41f9467fc0",
-    "source": "parliament",
-    "source_id": "1936653",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/HL2969",
-    "title": "Written question: Gambling: Regulation",
-    "raw_summary": "Q: To ask His Majesty's Government what plans they have to evaluate the cumulative effect of measures introduced following the White Paper on Gambling Reform for the Digital Age before making further regulatory changes.\nA: An evaluation is underway to assess the impact of various measures that have been introduced as part of the 2023 Gambling White Paper. DCMS and the Gambling Commission commissioned the National Centre for Social Research to undertake this evaluation in Ja...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-16T10:18:33.707511+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "DCMS",
-      "Gambling Commission",
-      "National Centre for Social Research"
-    ],
-    "canonical_entities": [
-      "DCMS",
-      "Gambling Commission",
-      "National Centre for Social Research"
-    ],
-    "newsworthiness_score": 42,
-    "why_it_matters": "Signals the pace and evidence base for further UK gambling regulation following the White Paper reforms.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "536d309ed35e181c04a8294f67468f333810224eaca60a5e63aac99ec3cf9e50",
-    "source": "parliament",
-    "source_id": "1936617",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/HL2971",
-    "title": "Written question: Gambling: Licensing",
-    "raw_summary": "Q: To ask His Majesty's Government how many unlicensed gambling websites targeting UK consumers the Gambling Commission has (1) identified, and (2) taken enforcement action against, in each of the last three years.\nA: The following is a breakdown of enforcement action taken by the Gambling Commission against unlicensed gambling websites from April 2024 to present. Data from before April 2024 is not available. Between April 2026 – present:Issued 290 Cease and Desists to...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-16T10:18:33.707514+00:00",
-    "signal_type": "regulatory",
-    "entities": [
-      "Gambling Commission"
-    ],
-    "canonical_entities": [
-      "Gambling Commission"
-    ],
-    "newsworthiness_score": 55,
-    "why_it_matters": "Reveals scale of Gambling Commission enforcement against unlicensed gambling websites targeting UK consumers, highlighting ongoing black-market challenges.",
-    "category": "Illegal gambling",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Illegal gambling",
-    "theme_id": null,
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
-    "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139",
-    "sector": "gambling"
-  },
-  {
-    "id": "55e96d3c2513415d59ba3d275d9153b9cf74bcf99863838847fafe228929e042",
-    "source": "parliament",
-    "source_id": "1936614",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/HL2973",
-    "title": "Written question: Gambling: Licensing",
-    "raw_summary": "Q: To ask His Majesty's Government what estimate they have made of the tax revenue foregone as a result of UK consumers gambling with unlicensed operators.\nA: HMRC does not produce an estimate of the tax revenue foregone specifically as a result of UK consumers gambling with unlicensed operators.The tax gap for betting and gaming duties is included within the “other excise duties” tax gap published in Measuring...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-16T10:18:33.707517+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "HMRC"
-    ],
-    "canonical_entities": [
-      "HMRC"
-    ],
-    "newsworthiness_score": 35,
-    "why_it_matters": "Reveals HMRC has no estimate of tax lost to unlicensed gambling, highlighting a data gap relevant to black-market and levy debates.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified from September through November 2026, running from early clarification that prediction markets need Gambling Commission licences to a government decision in November rejecting a blanket advertising ban and consulting on scrapping the 'aim to permit' licensing principle. Adult gaming centres face new planning permission and business rates pressure, while statutory levy and NHS harm-treatment governance remains unsettled.",
-    "theme_key_points": [
-      "Five separate written questions on 1 September confirmed prediction markets/event contracts require Gambling Commission licensing",
-      "Government rejected a blanket gambling advertising ban on 20 November after BGC warnings issued from 21 September",
-      "Consultation on repealing the 'aim to permit' licensing duty moved from signalled (15 October) to formally planned (13, 18 November)",
-      "Adult gaming centres targeted twice in November: new planning permission requirement (10 Nov) and business rates relief cuts (18 Nov)"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:965c49eeccc4:067ec139",
     "sector": "gambling"
   },
   {
@@ -2103,41 +1512,6 @@
     "sector": "gambling"
   },
   {
-    "id": "0e7195aa1494ba192a5ea7d13b596f17a321bedd6a26e30f976d216d03e0e292",
-    "source": "parliament",
-    "source_id": "1936615",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-01/HL2972",
-    "title": "Written question: Gambling: Crime",
-    "raw_summary": "Q: To ask His Majesty's Government what progress the Illegal Gambling Taskforce has made since its establishment; and what its objectives are for the next 12 months.\nA: The Illegal Gambling Taskforce is bringing together a range of stakeholders to consider how to tackle the illegal gambling market. The Taskforce is focusing on three issues relating to illegal gambling. These are the advertising of illegal gambling, preve...",
-    "published_at": "2026-09-01T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-09-28T06:18:25.830753+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "Illegal Gambling Taskforce"
-    ],
-    "canonical_entities": [
-      "Illegal Gambling Taskforce"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Signals government focus and future priorities on tackling illegal gambling, relevant to industry compliance and enforcement trends.",
-    "category": "Illegal gambling",
-    "cluster_id": null,
-    "status": "seen",
-    "canonical_category": "Illegal gambling",
-    "theme_id": null,
-    "theme_summary": "Gambling Commission enforcement against unlicensed operators escalated from street-level raids in September to asset-seizure strategy by November, while parliament kept pressing on the Illegal Gambling Taskforce and named crypto platform Tether.bet. BGC reports put the scale of black-market betting at $50bn globally and £500m during Britain's jump racing season.",
-    "theme_key_points": [
-      "Gambling Commission moved from 4 arrests and £20,000 seized (23 Sept) to sentencing an illegal gambling den (5 Oct) to targeting profits and assets directly (9 Nov)",
-      "BGC flagged black-market risk around St Leger's 250th anniversary (14 Sept) then forecast £500m in illegal bets during jump racing season (13 Nov)",
-      "Parliament raised the Illegal Gambling Taskforce three times (9 Oct x2, 23 Nov) and separately named crypto operator Tether.bet for scrutiny",
-      "Gambling Commission published new survey data on 5 Nov intended to shape future enforcement priorities"
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Illegal gambling:786b6683e350:067ec139",
-    "sector": "gambling"
-  },
-  {
     "id": "e3a97c1b128a3d2caf6777402a3043dac5a0a08a4505031d6ac67e83e951e2c6",
     "source": "lse_rns",
     "source_id": null,
@@ -2506,7 +1880,7 @@
     "cluster_id": null,
     "status": "seen",
     "canonical_category": "Insolvency",
-    "theme_id": "Insolvency",
+    "theme_id": null,
     "cluster_summary": "Equusform Limited, a horse racing data supplier to bookmakers, has moved from creditors' meetings in mid-September 2026 to liquidation by early October, pointing to a clean insolvency process reaching its conclusion rather than a drawn-out dispute.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
@@ -2636,15 +2010,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139",
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139",
     "sector": "gambling"
   },
   {
@@ -2730,15 +2104,15 @@
     "cluster_coherent": true,
     "cluster_significance": 25,
     "cluster_summary_for": "6db51496eb399d3d:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139",
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139",
     "sector": "gambling"
   },
   {
@@ -2770,15 +2144,15 @@
     "cluster_coherent": true,
     "cluster_significance": 25,
     "cluster_summary_for": "6db51496eb399d3d:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139",
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139",
     "sector": "gambling"
   },
   {
@@ -2814,15 +2188,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139",
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139",
     "sector": "gambling"
   },
   {
@@ -2858,15 +2232,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139",
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139",
     "sector": "gambling"
   },
   {
@@ -2902,15 +2276,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "318ff7da2fdd27ce:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139",
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139",
     "sector": "gambling"
   },
   {
@@ -3189,15 +2563,15 @@
     "status": "seen",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139",
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139",
     "sector": "gambling",
     "cluster_summary": "Casino MK Limited faced a winding-up petition in October, followed by Luxury Leisure MK Limited entering liquidation in December. The shared 'MK' naming and timing suggest both entities relate to the same Milton Keynes casino operation, pointing to a corporate restructuring or collapse within the Luxury Leisure group.",
     "cluster_pattern_type": "escalation",
@@ -3518,15 +2892,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b36ad0533035e18f:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "a97d57eac7dc20b51ed80d5037cdd682518c08f405192148367ec3d07423164b",
@@ -4164,21 +3538,21 @@
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Board and director changes",
-    "theme_id": null,
+    "theme_id": "Board and director changes",
     "cluster_summary": "Entain closes out a dense quarter: routine Q3 trading and BetMGM updates sit alongside UK tax-rise commentary, then an AUSTRAC AML settlement progresses from preliminary agreement to court approval in December, accompanied by board and directorate changes and a share listing update. The AUSTRAC resolution is the substantive thread; the rest is standard FTSE-operator reporting cadence.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
     "cluster_significance": 62,
     "cluster_summary_for": "d8c6ace0e9699f27:cecdc011",
-    "theme_summary": "Leadership turnover concentrates at the Gambling Commission this autumn, with Ruth Evans confirmed as new Chair on 7 September and a separate CEO appointment process underway, while Rank and Entain report routine board and director changes.",
+    "theme_summary": "Entain has filed three separate board-related RNS notices since mid-October, culminating in a directorate change on 17 December, while Rank Group and evoke each announced director moves within the same window. The pace quickens through December, with four of five changes landing in that month alone.",
     "theme_key_points": [
-      "Ruth Evans appointed Gambling Commission Chair on 2026-09-07, welcomed same day by the BGC",
-      "DCMS fielded a parliamentary question on 2026-08-28 about the Gambling Commission CEO appointment timeline",
-      "Entain Holdings (UK) Limited filed officer changes on 2026-09-15, followed by a director declaration on 2026-10-15",
-      "Rank Group disclosed a board update on 2026-08-13, ahead of the regulator's leadership news"
+      "Entain logged three filings in ten weeks: director declaration (15 Oct), board changes (1 Dec), directorate change (17 Dec)",
+      "Rank Group announced a directorate change on 9 December",
+      "evoke, formerly 888/William Hill parent, disclosed board changes on 29 December, the latest in the run",
+      "All five filings cluster between mid-October and year-end, with no gap longer than three weeks after 1 December"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Board and director changes:a5981d6c44da:067ec139"
+    "theme_summary_for": "Board and director changes:7272c95804d3:067ec139"
   },
   {
     "id": "3cc4ea46c077719580180f963565938a5259e1f4c8cec0732f16f4ec11d36682",
@@ -4200,16 +3574,16 @@
     "newsworthiness_score": 30,
     "why_it_matters": "A scheduled trading update from evoke (formerly 888/William Hill group) may signal financial health and strategic direction for a major UK operator.",
     "category": "Financial results",
-    "cluster_id": "bf2e3e6ed1aa967b",
+    "cluster_id": "4aa3c58c05aa1d11",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Financial results",
     "theme_id": "Financial results",
-    "cluster_summary": "Evoke's routine Q3 trading updates in October gave way to a scheme of arrangement process in December, with antitrust conditions and a timetable disclosed, followed by court sanction and delivery of the court order by 17 December. The sequence points to completion of a major corporate restructuring or takeover for the former 888/William Hill group.",
+    "cluster_summary": "Evoke's Q3 trading updates in October gave way to a scheme of arrangement process culminating in court sanction on 14 December and delivery of the court order three days later, with board changes following on 29 December. The sequence points to completion of a major corporate restructuring or change-of-control transaction at the former 888/William Hill group.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 68,
-    "cluster_summary_for": "bf2e3e6ed1aa967b:cecdc011",
+    "cluster_significance": 78,
+    "cluster_summary_for": "4aa3c58c05aa1d11:cecdc011",
     "theme_summary": "Entain, Rank Group and evoke all published Q3 trading updates within ten days of each other in mid-to-late October 2026, with Entain also reporting on its BetMGM joint venture. The clustering reflects the standard autumn reporting calendar rather than any shared stress signal.",
     "theme_key_points": [
       "Entain published its Q3 trading update on 15 October, alongside a separate BetMGM Q3 update on 13 October",
@@ -4973,16 +4347,16 @@
     "newsworthiness_score": 45,
     "why_it_matters": "Trading updates from major operators like evoke signal performance trends and market health for the UK gambling sector.",
     "category": "Financial results",
-    "cluster_id": "bf2e3e6ed1aa967b",
+    "cluster_id": "4aa3c58c05aa1d11",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Financial results",
     "theme_id": "Financial results",
-    "cluster_summary": "Evoke's routine Q3 trading updates in October gave way to a scheme of arrangement process in December, with antitrust conditions and a timetable disclosed, followed by court sanction and delivery of the court order by 17 December. The sequence points to completion of a major corporate restructuring or takeover for the former 888/William Hill group.",
+    "cluster_summary": "Evoke's Q3 trading updates in October gave way to a scheme of arrangement process culminating in court sanction on 14 December and delivery of the court order three days later, with board changes following on 29 December. The sequence points to completion of a major corporate restructuring or change-of-control transaction at the former 888/William Hill group.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 68,
-    "cluster_summary_for": "bf2e3e6ed1aa967b:cecdc011",
+    "cluster_significance": 78,
+    "cluster_summary_for": "4aa3c58c05aa1d11:cecdc011",
     "theme_summary": "Entain, Rank Group and evoke all published Q3 trading updates within ten days of each other in mid-to-late October 2026, with Entain also reporting on its BetMGM joint venture. The clustering reflects the standard autumn reporting calendar rather than any shared stress signal.",
     "theme_key_points": [
       "Entain published its Q3 trading update on 15 October, alongside a separate BetMGM Q3 update on 13 October",
@@ -5049,15 +4423,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "4774be45ff27089f14de89fc3207d2a7bce37201955692bca133717cac2eefd3",
@@ -5290,15 +4664,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "1b3b88cd9371d643e2b73668436d384289999f90fd9df7d4ccfeff40fd82c1d9",
@@ -5330,15 +4704,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "5c573b30cdd0f8c21cf2f3340c2c4ca670fbac855c4f24394dc2f5a44d331376",
@@ -5370,15 +4744,15 @@
     "cluster_coherent": true,
     "cluster_significance": 35,
     "cluster_summary_for": "8d122e4ef213675e:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "24a2d627cf26fa8b1c93f72fc95d0a927f5507f0604c659ca3e395a9c2a5d7e2",
@@ -6450,15 +5824,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "b608567cde6d0c6c:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "88a038ddb808d4a67bd9e6867db0bc277e8a6ee193cb580a9cdc11c98920653d",
@@ -6490,15 +5864,15 @@
     "cluster_coherent": true,
     "cluster_significance": 15,
     "cluster_summary_for": "b608567cde6d0c6c:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "93354ae9de21beb493129c85d99c7ee4607dcd45f3c14056cc26bd992bbce5b4",
@@ -6630,15 +6004,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "b36ad0533035e18f:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "4397adc33d380c39bf3e472fcffbe8ecd6042ad132fd1b011659b7d4526a55c2",
@@ -7338,15 +6712,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "eb7503eb05e7794e932380737c4e5276f1d66496f66d6feec039a6313f814221",
@@ -7682,15 +7056,15 @@
     "cluster_coherent": true,
     "cluster_significance": 30,
     "cluster_summary_for": "31f148808f0e22ce:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "dca16ff30cc6d08b02be02eb95f4312f3cf1c3dd145d796216db8de40d32f192",
@@ -7722,15 +7096,15 @@
     "cluster_coherent": true,
     "cluster_significance": 30,
     "cluster_summary_for": "31f148808f0e22ce:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "de2977a5e11bbca30f6cd14adc150d1ebcb3b8c73e1a8a88bc957ef94467c135",
@@ -8368,12 +7742,21 @@
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Board and director changes",
-    "theme_id": null,
+    "theme_id": "Board and director changes",
     "cluster_summary": "Entain closes out a dense quarter: routine Q3 trading and BetMGM updates sit alongside UK tax-rise commentary, then an AUSTRAC AML settlement progresses from preliminary agreement to court approval in December, accompanied by board and directorate changes and a share listing update. The AUSTRAC resolution is the substantive thread; the rest is standard FTSE-operator reporting cadence.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
     "cluster_significance": 62,
-    "cluster_summary_for": "d8c6ace0e9699f27:cecdc011"
+    "cluster_summary_for": "d8c6ace0e9699f27:cecdc011",
+    "theme_summary": "Entain has filed three separate board-related RNS notices since mid-October, culminating in a directorate change on 17 December, while Rank Group and evoke each announced director moves within the same window. The pace quickens through December, with four of five changes landing in that month alone.",
+    "theme_key_points": [
+      "Entain logged three filings in ten weeks: director declaration (15 Oct), board changes (1 Dec), directorate change (17 Dec)",
+      "Rank Group announced a directorate change on 9 December",
+      "evoke, formerly 888/William Hill parent, disclosed board changes on 29 December, the latest in the run",
+      "All five filings cluster between mid-October and year-end, with no gap longer than three weeks after 1 December"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Board and director changes:7272c95804d3:067ec139"
   },
   {
     "id": "bac27f24cdbd7c7f2d9e135c1c9d148f4372c77372b4f9a7e61b31f350da1fa9",
@@ -8435,16 +7818,16 @@
     "newsworthiness_score": 45,
     "why_it_matters": "Updates on regulatory and antitrust conditions could signal a pending merger or deal affecting evoke's market position.",
     "category": "Corporate filing",
-    "cluster_id": "bf2e3e6ed1aa967b",
+    "cluster_id": "4aa3c58c05aa1d11",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Corporate filing",
     "theme_id": "Corporate filing",
-    "cluster_summary": "Evoke's routine Q3 trading updates in October gave way to a scheme of arrangement process in December, with antitrust conditions and a timetable disclosed, followed by court sanction and delivery of the court order by 17 December. The sequence points to completion of a major corporate restructuring or takeover for the former 888/William Hill group.",
+    "cluster_summary": "Evoke's Q3 trading updates in October gave way to a scheme of arrangement process culminating in court sanction on 14 December and delivery of the court order three days later, with board changes following on 29 December. The sequence points to completion of a major corporate restructuring or change-of-control transaction at the former 888/William Hill group.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 68,
-    "cluster_summary_for": "bf2e3e6ed1aa967b:cecdc011",
+    "cluster_significance": 78,
+    "cluster_summary_for": "4aa3c58c05aa1d11:cecdc011",
     "theme_summary": "Routine corporate filings from Entain, Rank, William Hill and bet365 run alongside a more consequential sequence at evoke, where a scheme of arrangement cleared court sanction and a court order was delivered in December 2026, pointing to a finalised debt restructuring.",
     "theme_key_points": [
       "Entain filed UK accounts (6 Oct) and an additional share listing (17 Dec); Rank's AGM result landed 8 Oct",
@@ -8519,15 +7902,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "35d8a28f0c771548:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "98b49384263a409561d8c4b8203159123643ea03315d04a443710ae4a5f48eda",
@@ -8561,15 +7944,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "35d8a28f0c771548:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "ea0fe290fb2866ca09691d60161131f02d0af8558354052d6b1c5b6898925cce",
@@ -8657,15 +8040,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139",
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139",
     "cluster_summary": "Club Gaming Limited has moved from a winding-up petition on 4 December 2026 to a confirmed winding-up order on 25 December 2026. The three-week gap points to a swift, uncontested insolvency process, raising questions over its UK gambling licence, outstanding creditor claims and player fund protection.",
     "cluster_pattern_type": "escalation",
     "cluster_coherent": true,
@@ -8704,15 +8087,15 @@
     "cluster_coherent": false,
     "cluster_significance": 5,
     "cluster_summary_for": "24396bed9040af5a:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "11659c27ed033ca07f9bccdcb6915a05b173615c2ef4211e7076a93aa7d743ee",
@@ -9343,12 +8726,21 @@
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Board and director changes",
-    "theme_id": null,
+    "theme_id": "Board and director changes",
     "cluster_summary": "Rank Group moves through a string of routine corporate and regulatory milestones: closing a Gambling Commission enforcement settlement, holding its AGM, issuing a Q1 2026/27 trading update, addressing Autumn Budget tax changes, and a board directorate change. No single thread connects them beyond normal listed-company disclosure over three months.",
     "cluster_pattern_type": "routine",
     "cluster_coherent": false,
     "cluster_significance": 35,
-    "cluster_summary_for": "5b5c82c0e84a2268:cecdc011"
+    "cluster_summary_for": "5b5c82c0e84a2268:cecdc011",
+    "theme_summary": "Entain has filed three separate board-related RNS notices since mid-October, culminating in a directorate change on 17 December, while Rank Group and evoke each announced director moves within the same window. The pace quickens through December, with four of five changes landing in that month alone.",
+    "theme_key_points": [
+      "Entain logged three filings in ten weeks: director declaration (15 Oct), board changes (1 Dec), directorate change (17 Dec)",
+      "Rank Group announced a directorate change on 9 December",
+      "evoke, formerly 888/William Hill parent, disclosed board changes on 29 December, the latest in the run",
+      "All five filings cluster between mid-October and year-end, with no gap longer than three weeks after 1 December"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Board and director changes:7272c95804d3:067ec139"
   },
   {
     "id": "972c41118cb7b9d239bad67a783c2c70b814129197f19a5a0fddddac60f57a48",
@@ -9530,16 +8922,16 @@
     "newsworthiness_score": 25,
     "why_it_matters": "Evoke's regulatory filings can signal financial or strategic shifts relevant to its gambling operations, though specifics are unavailable here.",
     "category": "Corporate filing",
-    "cluster_id": "bf2e3e6ed1aa967b",
+    "cluster_id": "4aa3c58c05aa1d11",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Corporate filing",
     "theme_id": "Corporate filing",
-    "cluster_summary": "Evoke's routine Q3 trading updates in October gave way to a scheme of arrangement process in December, with antitrust conditions and a timetable disclosed, followed by court sanction and delivery of the court order by 17 December. The sequence points to completion of a major corporate restructuring or takeover for the former 888/William Hill group.",
+    "cluster_summary": "Evoke's Q3 trading updates in October gave way to a scheme of arrangement process culminating in court sanction on 14 December and delivery of the court order three days later, with board changes following on 29 December. The sequence points to completion of a major corporate restructuring or change-of-control transaction at the former 888/William Hill group.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 68,
-    "cluster_summary_for": "bf2e3e6ed1aa967b:cecdc011",
+    "cluster_significance": 78,
+    "cluster_summary_for": "4aa3c58c05aa1d11:cecdc011",
     "theme_summary": "Routine corporate filings from Entain, Rank, William Hill and bet365 run alongside a more consequential sequence at evoke, where a scheme of arrangement cleared court sanction and a court order was delivered in December 2026, pointing to a finalised debt restructuring.",
     "theme_key_points": [
       "Entain filed UK accounts (6 Oct) and an additional share listing (17 Dec); Rank's AGM result landed 8 Oct",
@@ -9638,16 +9030,16 @@
     "newsworthiness_score": 45,
     "why_it_matters": "Court approval of evoke's scheme likely finalises a debt restructuring, affecting the gambling group's financial position and investors.",
     "category": "Corporate filing",
-    "cluster_id": "bf2e3e6ed1aa967b",
+    "cluster_id": "4aa3c58c05aa1d11",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Corporate filing",
     "theme_id": "Corporate filing",
-    "cluster_summary": "Evoke's routine Q3 trading updates in October gave way to a scheme of arrangement process in December, with antitrust conditions and a timetable disclosed, followed by court sanction and delivery of the court order by 17 December. The sequence points to completion of a major corporate restructuring or takeover for the former 888/William Hill group.",
+    "cluster_summary": "Evoke's Q3 trading updates in October gave way to a scheme of arrangement process culminating in court sanction on 14 December and delivery of the court order three days later, with board changes following on 29 December. The sequence points to completion of a major corporate restructuring or change-of-control transaction at the former 888/William Hill group.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 68,
-    "cluster_summary_for": "bf2e3e6ed1aa967b:cecdc011",
+    "cluster_significance": 78,
+    "cluster_summary_for": "4aa3c58c05aa1d11:cecdc011",
     "theme_summary": "Routine corporate filings from Entain, Rank, William Hill and bet365 run alongside a more consequential sequence at evoke, where a scheme of arrangement cleared court sanction and a court order was delivered in December 2026, pointing to a finalised debt restructuring.",
     "theme_key_points": [
       "Entain filed UK accounts (6 Oct) and an additional share listing (17 Dec); Rank's AGM result landed 8 Oct",
@@ -9976,15 +9368,15 @@
     "cluster_coherent": false,
     "cluster_significance": 8,
     "cluster_summary_for": "9d03a7b284b29eef:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "86c33839ab005b3a92251636e6a5b28e4684940d497dc9ecb827b9701169a6d4",
@@ -10267,16 +9659,16 @@
     "newsworthiness_score": 25,
     "why_it_matters": "Confirms a court order affecting evoke's corporate structure, relevant for shareholders and market tracking of the operator.",
     "category": "Corporate filing",
-    "cluster_id": "bf2e3e6ed1aa967b",
+    "cluster_id": "4aa3c58c05aa1d11",
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Corporate filing",
     "theme_id": "Corporate filing",
-    "cluster_summary": "Evoke's routine Q3 trading updates in October gave way to a scheme of arrangement process in December, with antitrust conditions and a timetable disclosed, followed by court sanction and delivery of the court order by 17 December. The sequence points to completion of a major corporate restructuring or takeover for the former 888/William Hill group.",
+    "cluster_summary": "Evoke's Q3 trading updates in October gave way to a scheme of arrangement process culminating in court sanction on 14 December and delivery of the court order three days later, with board changes following on 29 December. The sequence points to completion of a major corporate restructuring or change-of-control transaction at the former 888/William Hill group.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
-    "cluster_significance": 68,
-    "cluster_summary_for": "bf2e3e6ed1aa967b:cecdc011",
+    "cluster_significance": 78,
+    "cluster_summary_for": "4aa3c58c05aa1d11:cecdc011",
     "theme_summary": "Routine corporate filings from Entain, Rank, William Hill and bet365 run alongside a more consequential sequence at evoke, where a scheme of arrangement cleared court sanction and a court order was delivered in December 2026, pointing to a finalised debt restructuring.",
     "theme_key_points": [
       "Entain filed UK accounts (6 Oct) and an additional share listing (17 Dec); Rank's AGM result landed 8 Oct",
@@ -10343,12 +9735,21 @@
     "status": "seen",
     "sector": "gambling",
     "canonical_category": "Board and director changes",
-    "theme_id": null,
+    "theme_id": "Board and director changes",
     "cluster_summary": "Entain closes out a dense quarter: routine Q3 trading and BetMGM updates sit alongside UK tax-rise commentary, then an AUSTRAC AML settlement progresses from preliminary agreement to court approval in December, accompanied by board and directorate changes and a share listing update. The AUSTRAC resolution is the substantive thread; the rest is standard FTSE-operator reporting cadence.",
     "cluster_pattern_type": "developing_story",
     "cluster_coherent": true,
     "cluster_significance": 62,
-    "cluster_summary_for": "d8c6ace0e9699f27:cecdc011"
+    "cluster_summary_for": "d8c6ace0e9699f27:cecdc011",
+    "theme_summary": "Entain has filed three separate board-related RNS notices since mid-October, culminating in a directorate change on 17 December, while Rank Group and evoke each announced director moves within the same window. The pace quickens through December, with four of five changes landing in that month alone.",
+    "theme_key_points": [
+      "Entain logged three filings in ten weeks: director declaration (15 Oct), board changes (1 Dec), directorate change (17 Dec)",
+      "Rank Group announced a directorate change on 9 December",
+      "evoke, formerly 888/William Hill parent, disclosed board changes on 29 December, the latest in the run",
+      "All five filings cluster between mid-October and year-end, with no gap longer than three weeks after 1 December"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Board and director changes:7272c95804d3:067ec139"
   },
   {
     "id": "fa931e3761a5a75c97dbcdf61f37259524f733adb37756bc55d1e66b51de2e10",
@@ -10375,15 +9776,15 @@
     "sector": "gambling",
     "canonical_category": "Insolvency",
     "theme_id": "Insolvency",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "882e8dc074e51670052a7974807b274149c8d832d53f6f9a4b390f70e617bb3f",
@@ -10551,15 +9952,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "4c449a033e2779ea:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "167bfd6b127d7fe6361954e0f7288b81a976482cbd64c68266f5c3f947101678",
@@ -10591,15 +9992,15 @@
     "cluster_coherent": true,
     "cluster_significance": 20,
     "cluster_summary_for": "4c449a033e2779ea:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "78db004a1afee6023d51dedf67b156c627a9570e56f3d55eeeda60ba02d1d519",
@@ -11335,15 +10736,15 @@
     "cluster_coherent": true,
     "cluster_significance": 55,
     "cluster_summary_for": "dfa190bb4bcd7e60:cecdc011",
-    "theme_summary": "Insolvency filings have run continuously through the UK gambling sector from October to December 2026, touching land-based operators, machine suppliers and gaming developers alike. Casino MK, Luxury Leisure MK, Club Gaming and betting firms Bet St George and Bresbet all entered administration or winding-up, with Club Gaming escalating to a winding-up order by 25 December.",
+    "theme_summary": "Insolvency filings have run almost weekly across UK gambling since October, spanning land-based casinos, betting operators, gaming-machine suppliers and game developers. Club Gaming moved from winding-up petition to winding-up order within three weeks in December, while Bresbet and Bet St George both entered administration as licensed betting operators.",
     "theme_key_points": [
-      "Club Gaming Limited moved from petition (4 Dec) to winding-up order (25 Dec) within three weeks",
-      "Betting operators Bet St George (12 Oct) and Bresbet (10 Nov) both entered administration, scoring 45 and 55",
-      "Multilinea Leeds, formerly Global Gaming Ventures (Leeds), and sister firm Multilinea Developments both liquidated on 1 October",
-      "Gaming developers Chillout Games, Virtual Arts, Raw Power Games, Maze Theory and Games Galaxy all wound up between November and December"
+      "Club Gaming Limited: petition filed 2026-12-04, winding-up order granted 2026-12-25",
+      "Luxury Leisure MK and Multilinea Leeds/VGC Leeds show related group entities liquidating together, suggesting coordinated corporate restructuring",
+      "Bresbet (score 55) and Bet St George entered administration as licensed betting operators, the highest-scored distress signals",
+      "Filings accelerate into December: Team N, Maze Theory Games, Games Galaxy and an Isle of Man operator all added in final three weeks"
     ],
     "theme_direction": "building",
-    "theme_summary_for": "Insolvency:4306f15b7054:067ec139"
+    "theme_summary_for": "Insolvency:5267710c9fcb:067ec139"
   },
   {
     "id": "8c9ecaf2b07d4cbcf3861d6f491f6dc6f8e54595c14b6ef38d25e7839572e2c2",
@@ -11379,5 +10780,45 @@
     ],
     "theme_direction": "building",
     "theme_summary_for": "Corporate filing:d75859b288b9:067ec139"
+  },
+  {
+    "id": "af28373960ce126e375e316603f8098adf269e27474cd3b994061176597d3929",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/evoke-di---evok/board-changes/9947275",
+    "title": "evoke: Board Changes",
+    "raw_summary": "RNS announcement from evoke (EVOK).",
+    "published_at": "2026-12-29T18:02:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-30T07:19:29.155979+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "evoke"
+    ],
+    "canonical_entities": [
+      "William Hill Limited"
+    ],
+    "newsworthiness_score": 45,
+    "why_it_matters": "Board composition changes at evoke (formerly 888/William Hill parent) could signal strategic shifts affecting the wider gambling sector.",
+    "category": "Board and director changes",
+    "cluster_id": "4aa3c58c05aa1d11",
+    "status": "seen",
+    "sector": "gambling",
+    "canonical_category": "Board and director changes",
+    "theme_id": "Board and director changes",
+    "cluster_summary": "Evoke's Q3 trading updates in October gave way to a scheme of arrangement process culminating in court sanction on 14 December and delivery of the court order three days later, with board changes following on 29 December. The sequence points to completion of a major corporate restructuring or change-of-control transaction at the former 888/William Hill group.",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 78,
+    "cluster_summary_for": "4aa3c58c05aa1d11:cecdc011",
+    "theme_summary": "Entain has filed three separate board-related RNS notices since mid-October, culminating in a directorate change on 17 December, while Rank Group and evoke each announced director moves within the same window. The pace quickens through December, with four of five changes landing in that month alone.",
+    "theme_key_points": [
+      "Entain logged three filings in ten weeks: director declaration (15 Oct), board changes (1 Dec), directorate change (17 Dec)",
+      "Rank Group announced a directorate change on 9 December",
+      "evoke, formerly 888/William Hill parent, disclosed board changes on 29 December, the latest in the run",
+      "All five filings cluster between mid-October and year-end, with no gap longer than three weeks after 1 December"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Board and director changes:7272c95804d3:067ec139"
   }
 ]
