@@ -4294,5 +4294,84 @@
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null
+  },
+  {
+    "id": "f087dec27296a625044a6f6a5abb143954ae4d5dccf48fee7060bc4793cccb65",
+    "source": "asa",
+    "source_id": null,
+    "source_url": "https://www.asa.org.uk/rulings/the-monty-bojangles-co-ltd.html",
+    "title": "The Monty Bojangles Co Ltd",
+    "raw_summary": "Not upheld / Social media (paid ad): A paid-for Instagram ad for Monty Bojangles didn’t break the less healthy food rules because it was a small and medium-sized enterprise and was therefore exempt.",
+    "published_at": "2026-09-02T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.595041+00:00",
+    "signal_type": "regulatory",
+    "entities": [
+      "The Monty Bojangles Co Ltd"
+    ],
+    "canonical_entities": [
+      "The Monty Bojangles"
+    ],
+    "newsworthiness_score": 3,
+    "why_it_matters": "An ASA ruling on a confectionery ad has no relevance to UK fintech or payments sector journalists.",
+    "category": "Other",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Other",
+    "theme_id": null
+  },
+  {
+    "id": "a7229ea08bdd702943792a1a7b6d9e750ad9d542479d940f9ec3eb1746c5bb6a",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/gnw/paypoint--pay/holding-s-in-shares/9750151",
+    "title": "PayPoint: Holding(s) in Shares",
+    "raw_summary": "RNS announcement from PayPoint (PAY).",
+    "published_at": "2026-09-01T16:08:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.595168+00:00",
+    "signal_type": "regulatory",
+    "entities": [
+      "PayPoint"
+    ],
+    "canonical_entities": [
+      "PayPoint"
+    ],
+    "newsworthiness_score": 20,
+    "why_it_matters": "A shareholding change in PayPoint could signal investor sentiment shifts relevant to payments sector watchers.",
+    "category": "Shareholding disclosure",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Shareholding disclosure",
+    "theme_id": null,
+    "cluster_summary": "PayPoint ran a Capital Markets Day in late September 2026 setting out its growth strategy, followed by half-year results in November. Two shareholding disclosures either side of these events reflect routine investor position changes rather than any sign of corporate activity.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 25,
+    "cluster_summary_for": "4cbf4fa887df83ed:642be20c"
+  },
+  {
+    "id": "784f69fad51299c72cd656467c7d2e9b0e4d09b42e1a5cc3fa552c9488f7c34e",
+    "source": "parliament",
+    "source_id": "1937424",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-02/26572",
+    "title": "Written question: United Kingdom",
+    "raw_summary": "Q: To ask the Minister for the Cabinet Office, further to the answer of 14 July 2026, to Question HL1786, on the United Kingdom, whether the previous commitment in the Safeguarding the Union command paper to publish a series of papers on the case for the Uni\nA: The Government is continuing to implement the Safeguarding the Union command paper and to support Northern Ireland's place in the Union: this includes the East–West Council meeting again in January 2026; the allocation of £2.25 million for Intertrade UK o...",
+    "published_at": "2026-09-02T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-02T07:18:45.748587+00:00",
+    "signal_type": "policy",
+    "entities": [],
+    "canonical_entities": [],
+    "newsworthiness_score": 3,
+    "why_it_matters": "This concerns UK constitutional union policy, not fintech or payments, so it has negligible relevance to this sector's audience.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Policy and legislation",
+    "theme_id": null
   }
 ]

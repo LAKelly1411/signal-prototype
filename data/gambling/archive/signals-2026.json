@@ -16019,5 +16019,106 @@
     "theme_direction": "building",
     "theme_summary_for": "Illegal gambling:786b6683e350:067ec139",
     "sector": "gambling"
+  },
+  {
+    "id": "f0d2a2caadcd98ee3938da15caa3c893cf1084d1a02907edef712675e7b7f944",
+    "source": "bgc",
+    "source_id": null,
+    "source_url": "https://bettingandgamingcouncil.com/news/the-st-leger-turns-250-the-partnership-supporting-racing-must-be-protected",
+    "title": "The St Leger turns 250. The partnership supporting racing must be protected",
+    "raw_summary": "",
+    "published_at": "2026-09-02T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-09-02T10:18:37.575848+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "BGC"
+    ],
+    "canonical_entities": [
+      "BGC"
+    ],
+    "newsworthiness_score": 35,
+    "why_it_matters": "BGC highlights betting's financial support for horseracing amid ongoing tax and levy policy debates affecting operators and racing funding.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_category": "Policy and legislation",
+    "theme_id": null,
+    "theme_summary": "Parliamentary scrutiny of UK gambling policy intensified through autumn 2026, with written questions clustering around the statutory levy, advertising rules and licensing reform. Government confirmed it will not impose a blanket advertising ban on 20 November, while a consultation to scrap the 'aim to permit' licensing duty moved from announcement in October to repeated confirmation by mid-November.",
+    "theme_key_points": [
+      "Nine separate written questions tabled on 9 October alone, covering illegal gambling, prediction markets and GamReg Consulting oversight",
+      "Aim to permit licensing duty consultation confirmed 15 October, reaffirmed 13 and 18 November as a concrete reform track",
+      "New planning permission rules for adult gaming centres (10 November) and business rates relief cuts (18 November) raise high-street operator costs",
+      "NHS England gambling harms treatment governance questioned repeatedly in late October amid statutory levy rollout delays"
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Policy and legislation:2afa08688b7a:067ec139",
+    "sector": "gambling"
+  },
+  {
+    "id": "e377d4d92c21d8d52d1f3d927b291aa3e3f782d8608927f4952e141104c65f34",
+    "source": "gazette",
+    "source_id": "5202375",
+    "source_url": "https://www.thegazette.co.uk/notice/5202375",
+    "title": "G.C.S. ALARMS 2018 LIMITED",
+    "raw_summary": "Resolutions for Winding-up: G.C.S. ALARMS 2018 LIMITED (Company Number 01783132 ) Trading Name: G.C.S. Alarms 2018 Limited Previous Name of Company: G.C.S. ALARMS LIMITED Registered office: 2 Colchester Road, St Osyth, CO16 8HA…",
+    "published_at": "2026-09-01T17:20:34+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-09-02T14:18:07.808424+00:00",
+    "signal_type": "insolvency",
+    "entities": [
+      "G.C.S. ALARMS 2018 LIMITED"
+    ],
+    "canonical_entities": [
+      "G.C.S. ALARMS 2018"
+    ],
+    "newsworthiness_score": 3,
+    "why_it_matters": "This alarms company insolvency notice has no apparent connection to the UK gambling and gaming sector.",
+    "category": "Insolvency",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_category": "Insolvency",
+    "theme_id": null,
+    "cluster_summary": "G.C.S. Alarms 2018 Limited appears in two insolvency-related gazette notices, a creditors meeting followed by formal insolvency proceedings. This is an alarms company with no connection to gambling, betting or gaming operations.",
+    "cluster_pattern_type": "unrelated",
+    "cluster_coherent": false,
+    "cluster_significance": 2,
+    "cluster_summary_for": "905c17b019bd5aee:cecdc011",
+    "sector": "gambling"
+  },
+  {
+    "id": "4aea3c3fd08cff230669c91380709833e34a2b85424ffd3af333525086a431b9",
+    "source": "bgc",
+    "source_id": null,
+    "source_url": "https://bettingandgamingcouncil.com/news/parliament-celebrates-250-years-of-the-st-leger",
+    "title": "Parliament celebrates 250 years of the St Leger",
+    "raw_summary": "",
+    "published_at": "2026-09-02T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-09-02T14:18:07.808923+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "BGC",
+      "Parliament",
+      "St Leger"
+    ],
+    "canonical_entities": [
+      "BGC",
+      "Parliament",
+      "St Leger"
+    ],
+    "newsworthiness_score": 8,
+    "why_it_matters": "A ceremonial celebration of horse racing history offers little actionable regulatory or commercial insight for gambling industry professionals.",
+    "category": "Other",
+    "cluster_id": null,
+    "status": "seen",
+    "canonical_category": "Other",
+    "theme_id": null,
+    "cluster_summary": "BGC marked the St Leger's 250th anniversary with a Parliamentary celebration, then followed up with warnings that illegal bookmakers are targeting the event for black-market betting. The two releases form a coordinated PR push around the same anniversary, pairing celebration with an industry safety message.",
+    "cluster_pattern_type": "developing_story",
+    "cluster_coherent": true,
+    "cluster_significance": 15,
+    "cluster_summary_for": "7dfedc23199a57cf:cecdc011",
+    "sector": "gambling"
   }
 ]
