@@ -1001,32 +1001,6 @@
     "theme_summary_for": "Policy and legislation:b13ff47b6e9c:4975febf"
   },
   {
-    "id": "0735281b2609732c0dcdf582f7ad64d788118af76afb20d60c6fb780b869076d",
-    "source": "dcms",
-    "source_id": null,
-    "source_url": "https://www.gov.uk/government/collections/enforcement-of-financial-sanctions",
-    "title": "Financial sanctions enforcement: decisions and monetary penalties imposed",
-    "raw_summary": "Actions taken by the Office of Financial Sanctions Implementation (OFSI) to enforce financial sanctions. ",
-    "published_at": "2026-09-02T09:12:38+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-10-09T14:19:13.594619+00:00",
-    "signal_type": "enforcement",
-    "entities": [
-      "Office of Financial Sanctions Implementation (OFSI)"
-    ],
-    "canonical_entities": [
-      "Office of Financial Sanctions Implementation"
-    ],
-    "newsworthiness_score": 45,
-    "why_it_matters": "Financial sanctions penalties signal compliance risk for UK fintechs and payment firms handling cross-border transactions.",
-    "category": "Enforcement action",
-    "cluster_id": null,
-    "status": "seen",
-    "sector": "fintech",
-    "canonical_category": "Enforcement action",
-    "theme_id": null
-  },
-  {
     "id": "2ce7be2ede43abd2ea6bdc36343eadcd7839ac37e12026eb869c007f7437ac9c",
     "source": "dcms",
     "source_id": null,
