@@ -1,7 +1,7 @@
 {
   "sector": "fintech",
-  "started_at": "2027-01-01T07:17:24.515821+00:00",
-  "finished_at": "2027-01-01T07:18:09.130494+00:00",
+  "started_at": "2027-01-01T11:17:28.729380+00:00",
+  "finished_at": "2027-01-01T11:18:45.938381+00:00",
   "sources": {
     "CompaniesHouseCollector": {
       "items": 64,
@@ -14,12 +14,12 @@
       "error": false
     },
     "DCMSCollector": {
-      "items": 42,
+      "items": 43,
       "ok": true,
       "error": false
     },
     "ParliamentCollector": {
-      "items": 90,
+      "items": 75,
       "ok": true,
       "error": false
     },
@@ -41,9 +41,9 @@
   },
   "healthy_sources": 6,
   "total_sources": 7,
-  "raw_items": 328,
+  "raw_items": 314,
   "new_signals": 1,
   "unscored": 0,
-  "live_signals": 2230,
+  "live_signals": 2231,
   "clusters": 84
 }
