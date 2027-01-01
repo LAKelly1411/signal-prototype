@@ -1,7 +1,7 @@
 {
   "sector": "fintech",
-  "started_at": "2026-12-31T15:17:36.894269+00:00",
-  "finished_at": "2026-12-31T15:18:51.168308+00:00",
+  "started_at": "2027-01-01T07:17:24.515821+00:00",
+  "finished_at": "2027-01-01T07:18:09.130494+00:00",
   "sources": {
     "CompaniesHouseCollector": {
       "items": 64,
@@ -42,8 +42,8 @@
   "healthy_sources": 6,
   "total_sources": 7,
   "raw_items": 328,
-  "new_signals": 22,
+  "new_signals": 1,
   "unscored": 0,
-  "live_signals": 2232,
+  "live_signals": 2230,
   "clusters": 84
 }

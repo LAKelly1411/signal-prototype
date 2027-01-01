@@ -4399,5 +4399,108 @@
     "sector": "fintech",
     "canonical_category": "Enforcement action",
     "theme_id": null
+  },
+  {
+    "id": "c718ce2622f01321ba1df8ca8c73a8506a531aee08015e53b42b23119172fe89",
+    "source": "lse_rns",
+    "source_id": null,
+    "source_url": "https://www.investegate.co.uk/announcement/rns/wise-class-a--wise/notice-of-results/9752729",
+    "title": "Wise: Notice of Results",
+    "raw_summary": "RNS announcement from Wise (WISE).",
+    "published_at": "2026-09-02T17:29:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-10-09T14:19:13.595103+00:00",
+    "signal_type": "corporate_filing",
+    "entities": [
+      "Wise"
+    ],
+    "canonical_entities": [
+      "Wise Payments Limited"
+    ],
+    "newsworthiness_score": 35,
+    "why_it_matters": "A notice of upcoming results from Wise signals investor-relevant timing for one of the UK's largest fintech payments firms.",
+    "category": "Financial results",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Financial results",
+    "theme_id": null,
+    "cluster_summary": "Wise moves through its regular corporate calendar: AGM, accounts, a Q2 FY27 trading update and H1 FY27 results, alongside routine Companies House officer filings and a director change. The addition of a Euro Medium Term Note Programme in November marks a new financing tool, broadening Wise's funding options beyond its usual disclosures.",
+    "cluster_pattern_type": "routine",
+    "cluster_coherent": true,
+    "cluster_significance": 35,
+    "cluster_summary_for": "5a377386f97b2002:642be20c",
+    "theme_summary": "Wise moved through its scheduled reporting calendar from a September results notice to an October trading statement and November half-year figures, while PayPoint published half-year results on 19 November and NS&I filed its 2025-26 annual accounts days later.",
+    "theme_key_points": [
+      "Wise's H1 FY27 results landed 13 November, following a Q2 trading statement on 16 October",
+      "PayPoint's half-year results for the six months to 30 September appeared on 19 November",
+      "NS&I's annual report and accounts for 2025-26 filed 24 November, the lowest-scored signal at 20",
+      "All three releases fall within a single nine-week window from September to late November 2026"
+    ],
+    "theme_direction": "steady",
+    "theme_summary_for": "Financial results:944393d2d1f5:4975febf"
+  },
+  {
+    "id": "3b87b91225eece4905c3fa6f9bd4d69c3d151a81641d0f72d95dd5de292f8e85",
+    "source": "parliament",
+    "source_id": "1938041",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/27008",
+    "title": "Written question: National Housing Bank",
+    "raw_summary": "Q: To ask the Secretary of State for Housing, Communities and Local Government, whether the Government funding announcement to establish a new National Housing Bank (£16 billion) will be allocated to the Devolved Administrations via the Barnett formula.\nA: The National Housing Bank provides loans, equity investment and guarantees to support housing delivery and regeneration across England. Devolved governments receive an aggregate Financial Transactions allocation as part of the block grant. Between 2026-27...",
+    "published_at": "2026-09-03T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-11-06T15:19:27.608196+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "National Housing Bank"
+    ],
+    "canonical_entities": [
+      "National Housing Bank"
+    ],
+    "newsworthiness_score": 20,
+    "why_it_matters": "A £16bn National Housing Bank could reshape housing finance funding flows, relevant to lenders and investors tracking UK public finance policy.",
+    "category": "Policy and legislation",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Policy and legislation",
+    "theme_id": null,
+    "theme_summary": "Westminster's attention to banking access, AML enforcement and payments infrastructure intensified through autumn 2026, culminating in the Treasury's Access to Banking Services Review and five new Critical Third Party designations in mid-November. Budget 2026 on 28 October brought a cluster of Treasury remit letters, a £2bn British Business Bank funding boost and debt-respite extensions, while the digital gilt pilot moved from early steps in October to a confirmed next phase by 2 November.",
+    "theme_key_points": [
+      "Over a dozen written questions on bank branch closures and hubs (Yeovil, Pendle, Kidsgrove, Shropshire, rural areas) logged between 20-23 November alone.",
+      "Capita's civil service pension administration drew three separate written questions on 17 November plus a further one on 23 November.",
+      "Digital gilt project score rose from 58 (6 Oct) to 65 (2 Nov) as the Bank of England and Treasury moved toward a live pilot.",
+      "Ofcom ordered tech platforms on 1 December to curb financial scams, following a £500m AML officer recruitment drive announced 15 September."
+    ],
+    "theme_direction": "building",
+    "theme_summary_for": "Policy and legislation:d3701925846a:4975febf"
+  },
+  {
+    "id": "999d5dffd2d010cbe461ffd063423c42cd6f777253fac53aee50ee524f6855c2",
+    "source": "parliament",
+    "source_id": "1937897",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26930",
+    "title": "Written question: Cabinet Office: Expenditure",
+    "raw_summary": "Q: To ask the Minister for Women and Equalities, with reference to the publication, Expenditure Over £25,000 - July 2026 (Cabinet Office Core), 27 August 2026, what the transaction, EFT Programme, G4S GAOS CCC EQUALITY ADVISORY AND SUPPORT SERVICES, Ref: 103\nA: The spend is for the contract to deliver the Equality Advisory Support Service (EASS). EASS is a Government funded helpline and support service which provides free bespoke information, advice and in-depth support to individuals with discrimination concern...",
+    "published_at": "2026-09-03T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2026-12-15T07:18:07.475179+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Cabinet Office",
+      "G4S"
+    ],
+    "canonical_entities": [
+      "Cabinet Office",
+      "G4S"
+    ],
+    "newsworthiness_score": 2,
+    "why_it_matters": "Minor government spending disclosure with no direct relevance to UK fintech or payments.",
+    "category": "Other",
+    "cluster_id": null,
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Other",
+    "theme_id": null
   }
 ]

@@ -1946,46 +1946,6 @@
     "theme_summary_for": "Corporate filing:6f0375841661:4975febf"
   },
   {
-    "id": "c718ce2622f01321ba1df8ca8c73a8506a531aee08015e53b42b23119172fe89",
-    "source": "lse_rns",
-    "source_id": null,
-    "source_url": "https://www.investegate.co.uk/announcement/rns/wise-class-a--wise/notice-of-results/9752729",
-    "title": "Wise: Notice of Results",
-    "raw_summary": "RNS announcement from Wise (WISE).",
-    "published_at": "2026-09-02T17:29:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-10-09T14:19:13.595103+00:00",
-    "signal_type": "corporate_filing",
-    "entities": [
-      "Wise"
-    ],
-    "canonical_entities": [
-      "Wise Payments Limited"
-    ],
-    "newsworthiness_score": 35,
-    "why_it_matters": "A notice of upcoming results from Wise signals investor-relevant timing for one of the UK's largest fintech payments firms.",
-    "category": "Financial results",
-    "cluster_id": null,
-    "status": "seen",
-    "sector": "fintech",
-    "canonical_category": "Financial results",
-    "theme_id": null,
-    "cluster_summary": "Wise moves through its regular corporate calendar: AGM, accounts, a Q2 FY27 trading update and H1 FY27 results, alongside routine Companies House officer filings and a director change. The addition of a Euro Medium Term Note Programme in November marks a new financing tool, broadening Wise's funding options beyond its usual disclosures.",
-    "cluster_pattern_type": "routine",
-    "cluster_coherent": true,
-    "cluster_significance": 35,
-    "cluster_summary_for": "5a377386f97b2002:642be20c",
-    "theme_summary": "Wise moved through its scheduled reporting calendar from a September results notice to an October trading statement and November half-year figures, while PayPoint published half-year results on 19 November and NS&I filed its 2025-26 annual accounts days later.",
-    "theme_key_points": [
-      "Wise's H1 FY27 results landed 13 November, following a Q2 trading statement on 16 October",
-      "PayPoint's half-year results for the six months to 30 September appeared on 19 November",
-      "NS&I's annual report and accounts for 2025-26 filed 24 November, the lowest-scored signal at 20",
-      "All three releases fall within a single nine-week window from September to late November 2026"
-    ],
-    "theme_direction": "steady",
-    "theme_summary_for": "Financial results:944393d2d1f5:4975febf"
-  },
-  {
     "id": "fcc01c8fedc54c8c636fbd5c235253dd2ac01ee3f3f0b2a9a29c96018e7d568c",
     "source": "lse_rns",
     "source_id": null,
@@ -3058,16 +3018,16 @@
     "newsworthiness_score": 2,
     "why_it_matters": "This is a farming subsidy query unrelated to UK fintech or payments markets.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "4bc4d18712b75e984d8705030d50af92eb83fe1f5af3779ec0fa6ef9e351039f",
@@ -7418,41 +7378,6 @@
     "sector": "fintech",
     "canonical_category": "Policy and legislation",
     "theme_id": null
-  },
-  {
-    "id": "3b87b91225eece4905c3fa6f9bd4d69c3d151a81641d0f72d95dd5de292f8e85",
-    "source": "parliament",
-    "source_id": "1938041",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/27008",
-    "title": "Written question: National Housing Bank",
-    "raw_summary": "Q: To ask the Secretary of State for Housing, Communities and Local Government, whether the Government funding announcement to establish a new National Housing Bank (£16 billion) will be allocated to the Devolved Administrations via the Barnett formula.\nA: The National Housing Bank provides loans, equity investment and guarantees to support housing delivery and regeneration across England. Devolved governments receive an aggregate Financial Transactions allocation as part of the block grant. Between 2026-27...",
-    "published_at": "2026-09-03T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-11-06T15:19:27.608196+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "National Housing Bank"
-    ],
-    "canonical_entities": [
-      "National Housing Bank"
-    ],
-    "newsworthiness_score": 20,
-    "why_it_matters": "A £16bn National Housing Bank could reshape housing finance funding flows, relevant to lenders and investors tracking UK public finance policy.",
-    "category": "Policy and legislation",
-    "cluster_id": null,
-    "status": "seen",
-    "sector": "fintech",
-    "canonical_category": "Policy and legislation",
-    "theme_id": null,
-    "theme_summary": "Westminster's attention to banking access, AML enforcement and payments infrastructure intensified through autumn 2026, culminating in the Treasury's Access to Banking Services Review and five new Critical Third Party designations in mid-November. Budget 2026 on 28 October brought a cluster of Treasury remit letters, a £2bn British Business Bank funding boost and debt-respite extensions, while the digital gilt pilot moved from early steps in October to a confirmed next phase by 2 November.",
-    "theme_key_points": [
-      "Over a dozen written questions on bank branch closures and hubs (Yeovil, Pendle, Kidsgrove, Shropshire, rural areas) logged between 20-23 November alone.",
-      "Capita's civil service pension administration drew three separate written questions on 17 November plus a further one on 23 November.",
-      "Digital gilt project score rose from 58 (6 Oct) to 65 (2 Nov) as the Bank of England and Treasury moved toward a live pilot.",
-      "Ofcom ordered tech platforms on 1 December to curb financial scams, following a £500m AML officer recruitment drive announced 15 September."
-    ],
-    "theme_direction": "building",
-    "theme_summary_for": "Policy and legislation:d3701925846a:4975febf"
   },
   {
     "id": "7d272adaa4a0aadb81f3cf52865eed4c08b36a4faaca21e4b945c5e153241868",
@@ -15189,16 +15114,16 @@
     "newsworthiness_score": 3,
     "why_it_matters": "Not relevant to UK fintech and payments; concerns postal worker surveillance policy, not financial services.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "a11e2a37b5ab6148b75bf1452c488e24ade610d767b844e34512b63daf52d6cd",
@@ -15850,16 +15775,16 @@
     "newsworthiness_score": 2,
     "why_it_matters": "This concerns agricultural subsidy administration, not UK fintech or payments industry activity.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "b124046e688ab00275bb4ff04fd831dae3fad041725340248914679015a3087c",
@@ -16454,16 +16379,16 @@
     "newsworthiness_score": 8,
     "why_it_matters": "Not fintech or payments related; concerns postal service standards and has no relevance to UK payments journalism.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "549ee03b6260c135eb6aa84ed8fca43e97d731971cde267ac0a272b85973683f",
@@ -16485,16 +16410,16 @@
     "newsworthiness_score": 5,
     "why_it_matters": "Not directly relevant to UK fintech or payments but reflects government scrutiny of Royal Mail service standards.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "e962610e151a910839eb05670743a5d5118eb3234ffcfc6ddffaff573c0551de",
@@ -31060,16 +30985,16 @@
     "newsworthiness_score": 8,
     "why_it_matters": "Deposit Return Scheme governance has minimal direct relevance to UK fintech and payments firms despite touching producer payment mechanics.",
     "category": "Policy and legislation",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Policy and legislation",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "3d9d3a0c25c426b18a7117c1df7ee82ddbc5f5c709fe84c430e71c970357b4f7",
@@ -31113,16 +31038,16 @@
     "newsworthiness_score": 3,
     "why_it_matters": "Unrelated to fintech or payments; concerns environmental deposit return scheme governance, not financial services.",
     "category": "Policy and legislation",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Policy and legislation",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "6d5c82a84ee5283a108625ea66db50704e879ff7d36a357142f4587eb9947e74",
@@ -31188,16 +31113,16 @@
     "newsworthiness_score": 2,
     "why_it_matters": "Irrelevant to UK fintech and payments; concerns agricultural subsidy data, not financial services.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "076ec0b60fe53b19b774113f2454f072967d427c88d318cceacf197164e623f5",
@@ -31665,16 +31590,16 @@
     "newsworthiness_score": 2,
     "why_it_matters": "Irrelevant to UK fintech and payments; concerns Defra's farmer communication channels, not financial services.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "ee3cb657a1adcc87077801a18afb928062a568c9210ee52f5698b44d95bbd72f",
@@ -33879,16 +33804,16 @@
     "newsworthiness_score": 2,
     "why_it_matters": "This concerns agricultural subsidy policy, not UK fintech or payments industry developments.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "99a7a6fc0a022c6deff4099b4c7ada090a90d045c9718757742c0b82ef4e8c55",
@@ -40541,34 +40466,6 @@
     "theme_id": null
   },
   {
-    "id": "999d5dffd2d010cbe461ffd063423c42cd6f777253fac53aee50ee524f6855c2",
-    "source": "parliament",
-    "source_id": "1937897",
-    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-09-03/26930",
-    "title": "Written question: Cabinet Office: Expenditure",
-    "raw_summary": "Q: To ask the Minister for Women and Equalities, with reference to the publication, Expenditure Over £25,000 - July 2026 (Cabinet Office Core), 27 August 2026, what the transaction, EFT Programme, G4S GAOS CCC EQUALITY ADVISORY AND SUPPORT SERVICES, Ref: 103\nA: The spend is for the contract to deliver the Equality Advisory Support Service (EASS). EASS is a Government funded helpline and support service which provides free bespoke information, advice and in-depth support to individuals with discrimination concern...",
-    "published_at": "2026-09-03T00:00:00+00:00",
-    "published_at_estimated": false,
-    "ingested_at": "2026-12-15T07:18:07.475179+00:00",
-    "signal_type": "policy",
-    "entities": [
-      "Cabinet Office",
-      "G4S"
-    ],
-    "canonical_entities": [
-      "Cabinet Office",
-      "G4S"
-    ],
-    "newsworthiness_score": 2,
-    "why_it_matters": "Minor government spending disclosure with no direct relevance to UK fintech or payments.",
-    "category": "Other",
-    "cluster_id": null,
-    "status": "seen",
-    "sector": "fintech",
-    "canonical_category": "Other",
-    "theme_id": null
-  },
-  {
     "id": "b03ccab308508fba0bb870e229c44f7eb2ff83a7a824c86cd7d94ee827f7cb9d",
     "source": "parliament",
     "source_id": "1970270",
@@ -41259,16 +41156,16 @@
     "newsworthiness_score": 8,
     "why_it_matters": "Not fintech/payments-relevant; concerns Royal Mail worker surveillance and data protection, outside the sector's scope.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "f52a491b49d1652c9646cfca117c68ac7e05feda9dd4186b8449b0769bd98dd0",
@@ -49680,16 +49577,16 @@
     "newsworthiness_score": 3,
     "why_it_matters": "Minor parliamentary exchange on postal service quality has no relevance to UK fintech or payments industry.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "0e60415ae789fdb104ba1369c478380ec442926e09911b72e9f032290543e69d",
@@ -49711,16 +49608,16 @@
     "newsworthiness_score": 5,
     "why_it_matters": "Minor parliamentary question on workplace surveillance policy, not directly relevant to UK fintech or payments.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "69b296d869453acb2e896cef025f92d0ab15978a184795a62e37a9d55d835ca1",
@@ -51574,16 +51471,16 @@
     "newsworthiness_score": 2,
     "why_it_matters": "Unrelated to UK fintech or payments; concerns Defra press release records, not financial services.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "ce69fb98f5cce91359fcb521d87f3e409d4466eb7ff1cb30c3b4879aa8523b83",
@@ -57011,16 +56908,16 @@
     "newsworthiness_score": 2,
     "why_it_matters": "Irrelevant to UK fintech and payments; concerns Defra's AI sourcing policy, not financial services.",
     "category": "Other",
-    "cluster_id": "e44f225cb4e79bda",
+    "cluster_id": "1c2e9766dbb76dd4",
     "status": "seen",
     "sector": "fintech",
     "canonical_category": "Other",
     "theme_id": null,
-    "cluster_summary": "This cluster is a grab-bag of UK parliamentary written questions on farming subsidies, Royal Mail surveillance and postal standards, Defra AI policy, and deposit return schemes. None touch fintech or payments; the grouping appears to be a mechanical artefact rather than a real company-linked story.",
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
     "cluster_pattern_type": "unrelated",
     "cluster_coherent": false,
     "cluster_significance": 2,
-    "cluster_summary_for": "e44f225cb4e79bda:642be20c"
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   },
   {
     "id": "756953ad7eba3be20e4763fc12aa5ca472c483bc48bb2829dc40ded8520eb055",
@@ -59221,5 +59118,36 @@
     "cluster_coherent": false,
     "cluster_significance": 0,
     "cluster_summary_for": "22591e9442825eda:642be20c"
+  },
+  {
+    "id": "2025d4c427849cafc4ee29e8f9bc67d380666b4e7b8d670a985d17f6c39e1d55",
+    "source": "parliament",
+    "source_id": "1972260",
+    "source_url": "https://questions-statements.parliament.uk/written-questions/detail/2026-12-15/53405",
+    "title": "Written question: Agriculture: Fires",
+    "raw_summary": "Q: To ask the Secretary of State for Environment, Food and Rural Affairs, further to the Answer of 19 November 20206 to Question 39956 on Agriculture: Fires, if she will publish a list of the environmental land management scheme actions which slow or stop th\nA: Environmental Land Management schemes support wildfire prevention through actions including fire belts and fire and fuel breaks (see Grant finder for more details), but we have no plans to publish payment totals by action at this time. The Government has ...",
+    "published_at": "2026-12-15T00:00:00+00:00",
+    "published_at_estimated": false,
+    "ingested_at": "2027-01-01T07:18:06.284066+00:00",
+    "signal_type": "policy",
+    "entities": [
+      "Department for Environment, Food and Rural Affairs"
+    ],
+    "canonical_entities": [
+      "Department for Environment, Food and Rural Affairs"
+    ],
+    "newsworthiness_score": 2,
+    "why_it_matters": "This parliamentary question on agricultural wildfire prevention schemes has no relevance to UK fintech or payments.",
+    "category": "Other",
+    "cluster_id": "1c2e9766dbb76dd4",
+    "status": "seen",
+    "sector": "fintech",
+    "canonical_category": "Other",
+    "theme_id": null,
+    "cluster_summary": "These are UK parliamentary written questions on farming subsidies, Royal Mail surveillance, postal standards and deposit return schemes, grouped only because they share a name match with no connection to fintech or payments. None concern financial services companies or regulation.",
+    "cluster_pattern_type": "unrelated",
+    "cluster_coherent": false,
+    "cluster_significance": 2,
+    "cluster_summary_for": "1c2e9766dbb76dd4:642be20c"
   }
 ]
